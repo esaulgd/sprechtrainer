@@ -510,31 +510,94 @@
   },
   "Bann": {
    "ipa": "ban",
-   "azure": "rules/azure/9b23f059c0ad.mp3"
+   "azure": "rules/azure/9b23f059c0ad.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/2017f95aa663.mp3",
+    "source": "De-Bann.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Bann.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 94
+   }
   },
   "Wahn": {
    "ipa": "vaːn",
-   "azure": "rules/azure/a97da3388326.mp3"
+   "azure": "rules/azure/a97da3388326.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/751e779d748b.mp3",
+    "source": "De-Wahn.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Wahn.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 98
+   }
   },
   "wann": {
    "ipa": "van",
-   "azure": "rules/azure/7504ade9fe3f.mp3"
+   "azure": "rules/azure/7504ade9fe3f.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/234848c3f163.mp3",
+    "source": "De-wann.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-wann.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 97
+   }
   },
   "kam": {
    "ipa": "kaːm",
-   "azure": "rules/azure/5fe6168a7f08.mp3"
+   "azure": "rules/azure/5fe6168a7f08.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/216bf5fa7049.mp3",
+    "source": "De-kam.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-kam.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "Kamm": {
    "ipa": "kam",
-   "azure": "rules/azure/0a2a8dab60a8.mp3"
+   "azure": "rules/azure/0a2a8dab60a8.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/11b052c2a2e5.mp3",
+    "source": "De-Kamm.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Kamm.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "Haken": {
    "ipa": "ˈhaːkn̩",
-   "azure": "rules/azure/be3ca65f0059.mp3"
+   "azure": "rules/azure/be3ca65f0059.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/3c81cf150302.mp3",
+    "source": "De-Haken.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Haken.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 93
+   }
   },
   "hacken": {
    "ipa": "ˈhakn̩",
-   "azure": "rules/azure/71cf6de0cfb4.mp3"
+   "azure": "rules/azure/71cf6de0cfb4.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/e8e7ba05dd1a.mp3",
+    "source": "De-hacken.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-hacken.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 93
+   }
   },
   "Hase": {
    "ipa": "ˈhaːzə",

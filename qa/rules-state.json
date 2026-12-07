@@ -2666,7 +2666,19 @@
   "cands": [
    "De-Bann.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Bann.ogg": "ok: 94"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/2017f95aa663.mp3",
+   "source": "De-Bann.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Bann.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 94
+  },
+  "native_done": true
  },
  "Wahn": {
   "ipa": "vaːn",
@@ -2676,7 +2688,19 @@
   "cands": [
    "De-Wahn.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Wahn.ogg": "ok: 98"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/751e779d748b.mp3",
+   "source": "De-Wahn.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Wahn.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 98
+  },
+  "native_done": true
  },
  "wann": {
   "ipa": "van",
@@ -2687,7 +2711,19 @@
    "De-wann.ogg",
    "LL-Q188 (deu)-Lucas Werkmeister-wann.wav"
   ],
-  "tried": {}
+  "tried": {
+   "De-wann.ogg": "ok: 97"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/234848c3f163.mp3",
+   "source": "De-wann.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-wann.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 97
+  },
+  "native_done": true
  },
  "kam": {
   "ipa": "kaːm",
@@ -2697,7 +2733,19 @@
   "cands": [
    "De-kam.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-kam.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/216bf5fa7049.mp3",
+   "source": "De-kam.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-kam.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Kamm": {
   "ipa": "kam",
@@ -2708,7 +2756,19 @@
    "De-Kamm.ogg",
    "De-at-Kamm.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Kamm.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/11b052c2a2e5.mp3",
+   "source": "De-Kamm.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Kamm.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Haken": {
   "ipa": "ˈhaːkn̩",
@@ -2720,7 +2780,19 @@
    "De-Haken2.ogg",
    "De-at-Haken.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Haken.ogg": "ok: 93"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/3c81cf150302.mp3",
+   "source": "De-Haken.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Haken.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 93
+  },
+  "native_done": true
  },
  "hacken": {
   "ipa": "ˈhakn̩",
@@ -2731,7 +2803,19 @@
    "De-hacken.ogg",
    "De-hacken2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-hacken.ogg": "ok: 93"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/e8e7ba05dd1a.mp3",
+   "source": "De-hacken.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-hacken.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 93
+  },
+  "native_done": true
  },
  "hasse": {
   "ipa": "ˈhasə",
