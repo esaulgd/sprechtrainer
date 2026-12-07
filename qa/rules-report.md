@@ -1,6 +1,6 @@
 # Rules module word data
 
-271 of 271 words usable. 208 have a native recording, 0 have none on Commons (Azure only), 63 still pending.
+271 of 271 words usable. 214 have a native recording, 0 have none on Commons (Azure only), 57 still pending.
 
 ## Dropped words
 
@@ -217,12 +217,12 @@
 | gute | ˈɡuːtə | german 95 |
 | Blume | ˈbluːmə | german 100 |
 | Tube | ˈtuːbə | german 99 |
-| Hafen | ˈhaːfn̩ | pending |
-| schlafen | ˈʃlaːfn̩ | pending |
-| Käse | ˈkɛːzə | pending |
-| müde | ˈmyːdə | pending |
-| böse | ˈbøːzə | pending |
-| Löwe | ˈløːvə | pending |
+| Hafen | ˈhaːfn̩ | german 98 |
+| schlafen | ˈʃlaːfn̩ | german 98 |
+| Käse | ˈkɛːzə | german 100 |
+| müde | ˈmyːdə | german 100 |
+| böse | ˈbøːzə | german 100 |
+| Löwe | ˈløːvə | german 100 |
 | Hand | hant | pending |
 | Land | lant | pending |
 | Wand | vant | pending |

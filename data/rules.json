@@ -2707,27 +2707,81 @@
   },
   "Hafen": {
    "ipa": "ˈhaːfn̩",
-   "azure": "rules/azure/3ae887f16910.mp3"
+   "azure": "rules/azure/3ae887f16910.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/b809cb50675b.mp3",
+    "source": "De-Hafen.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Hafen.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 98
+   }
   },
   "schlafen": {
    "ipa": "ˈʃlaːfn̩",
-   "azure": "rules/azure/106e84739071.mp3"
+   "azure": "rules/azure/106e84739071.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/17c229c98255.mp3",
+    "source": "De-schlafen.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-schlafen.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 98
+   }
   },
   "Käse": {
    "ipa": "ˈkɛːzə",
-   "azure": "rules/azure/ed5ee8949881.mp3"
+   "azure": "rules/azure/ed5ee8949881.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/43d43a1207db.mp3",
+    "source": "De-Käse.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-K%C3%A4se.ogg",
+    "artist": "Bleibein",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   },
   "müde": {
    "ipa": "ˈmyːdə",
-   "azure": "rules/azure/bc77149edee4.mp3"
+   "azure": "rules/azure/bc77149edee4.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/b742ce803bae.mp3",
+    "source": "De-müde.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-m%C3%BCde.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   },
   "böse": {
    "ipa": "ˈbøːzə",
-   "azure": "rules/azure/28ab2fe8c9b1.mp3"
+   "azure": "rules/azure/28ab2fe8c9b1.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/7bee9e13f2f4.mp3",
+    "source": "De-böse.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-b%C3%B6se.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   },
   "Löwe": {
    "ipa": "ˈløːvə",
-   "azure": "rules/azure/45334b678307.mp3"
+   "azure": "rules/azure/45334b678307.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/673c523a8186.mp3",
+    "source": "De-Löwe.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-L%C3%B6we.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   },
   "Hand": {
    "ipa": "hant",

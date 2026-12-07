@@ -3042,7 +3042,19 @@
    "De-Hafen.ogg",
    "De-Hafen2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Hafen.ogg": "ok: 98"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/b809cb50675b.mp3",
+   "source": "De-Hafen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Hafen.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 98
+  },
+  "native_done": true
  },
  "schlafen": {
   "ipa": "ˈʃlaːfn̩",
@@ -3054,7 +3066,19 @@
    "De-schlafen2.ogg",
    "De-at-schlafen.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-schlafen.ogg": "ok: 98"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/17c229c98255.mp3",
+   "source": "De-schlafen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-schlafen.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 98
+  },
+  "native_done": true
  },
  "Käse": {
   "ipa": "ˈkɛːzə",
@@ -3066,7 +3090,19 @@
    "De-Käse2.ogg",
    "De-Käse3.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Käse.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/43d43a1207db.mp3",
+   "source": "De-Käse.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-K%C3%A4se.ogg",
+   "artist": "Bleibein",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "müde": {
   "ipa": "ˈmyːdə",
@@ -3078,7 +3114,19 @@
    "De-müde2.ogg",
    "De-at-müde.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-müde.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/b742ce803bae.mp3",
+   "source": "De-müde.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-m%C3%BCde.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "böse": {
   "ipa": "ˈbøːzə",
@@ -3089,7 +3137,19 @@
    "De-böse.ogg",
    "De-böse2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-böse.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/7bee9e13f2f4.mp3",
+   "source": "De-böse.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-b%C3%B6se.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Löwe": {
   "ipa": "ˈløːvə",
@@ -3100,7 +3160,19 @@
    "De-Löwe.ogg",
    "De-Löwe2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Löwe.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/673c523a8186.mp3",
+   "source": "De-Löwe.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-L%C3%B6we.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Hand": {
   "ipa": "hant",
