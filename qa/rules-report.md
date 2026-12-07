@@ -1,6 +1,6 @@
 # Rules module word data
 
-271 of 271 words usable. 33 have a native recording, 0 have none on Commons (Azure only), 238 still pending.
+271 of 271 words usable. 39 have a native recording, 0 have none on Commons (Azure only), 232 still pending.
 
 ## Dropped words
 
@@ -42,12 +42,12 @@
 | ihn | iːn | german 100 |
 | in | ɪn | german 100 |
 | den | deːn | german 100 |
-| denn | dɛn | pending |
-| wen | veːn | pending |
-| wenn | vɛn | pending |
-| Stil | ʃtiːl | pending |
-| still | ʃtɪl | pending |
-| Bahn | baːn | pending |
+| denn | dɛn | german 99 |
+| wen | veːn | german 94 |
+| wenn | vɛn | german 100 |
+| Stil | ʃtiːl | german 100 |
+| still | ʃtɪl | german 100 |
+| Bahn | baːn | german 95 |
 | Bann | ban | pending |
 | Wahn | vaːn | pending |
 | wann | van | pending |

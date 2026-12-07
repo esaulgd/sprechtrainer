@@ -432,27 +432,81 @@
   },
   "denn": {
    "ipa": "dɛn",
-   "azure": "rules/azure/31d9b8725586.mp3"
+   "azure": "rules/azure/31d9b8725586.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/9e22247d7607.mp3",
+    "source": "De-denn.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-denn.ogg",
+    "artist": "Association Shtooka, Katrin Boxberger",
+    "license": "CC BY 3.0 us",
+    "score": 99
+   }
   },
   "wen": {
    "ipa": "veːn",
-   "azure": "rules/azure/14a55e661a89.mp3"
+   "azure": "rules/azure/14a55e661a89.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/26f5baf9b8a2.mp3",
+    "source": "De-wen.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-wen.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 94
+   }
   },
   "wenn": {
    "ipa": "vɛn",
-   "azure": "rules/azure/9b752d2072f2.mp3"
+   "azure": "rules/azure/9b752d2072f2.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/58b572c91edc.mp3",
+    "source": "De-wenn.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-wenn.ogg",
+    "artist": "Dinock90",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "Stil": {
    "ipa": "ʃtiːl",
-   "azure": "rules/azure/853e7609c6ab.mp3"
+   "azure": "rules/azure/853e7609c6ab.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/a9603fceb7e0.mp3",
+    "source": "De-Stil.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Stil.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "still": {
    "ipa": "ʃtɪl",
-   "azure": "rules/azure/196a41a64614.mp3"
+   "azure": "rules/azure/196a41a64614.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/42c312f1e140.mp3",
+    "source": "De-still.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-still.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "Bahn": {
    "ipa": "baːn",
-   "azure": "rules/azure/93a4a47c91d0.mp3"
+   "azure": "rules/azure/93a4a47c91d0.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/9610045ec69c.mp3",
+    "source": "De-Bahn.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Bahn.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 95
+   }
   },
   "Bann": {
    "ipa": "ban",

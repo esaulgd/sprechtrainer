@@ -761,7 +761,19 @@
    "De-denn.ogg",
    "De-denn2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-denn.ogg": "ok: 99"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/9e22247d7607.mp3",
+   "source": "De-denn.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-denn.ogg",
+   "artist": "Association Shtooka, Katrin Boxberger",
+   "license": "CC BY 3.0 us",
+   "score": 99
+  },
+  "native_done": true
  },
  "wen": {
   "ipa": "veːn",
@@ -771,7 +783,19 @@
   "cands": [
    "De-wen.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-wen.ogg": "ok: 94"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/26f5baf9b8a2.mp3",
+   "source": "De-wen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-wen.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 94
+  },
+  "native_done": true
  },
  "wenn": {
   "ipa": "vɛn",
@@ -783,7 +807,19 @@
    "De-wenn2.ogg",
    "De-at-wenn.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-wenn.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/58b572c91edc.mp3",
+   "source": "De-wenn.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-wenn.ogg",
+   "artist": "Dinock90",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Stil": {
   "ipa": "ʃtiːl",
@@ -794,7 +830,19 @@
    "De-Stil.ogg",
    "De-Stil2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Stil.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/a9603fceb7e0.mp3",
+   "source": "De-Stil.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Stil.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "still": {
   "ipa": "ʃtɪl",
@@ -804,7 +852,19 @@
   "cands": [
    "De-still.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-still.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/42c312f1e140.mp3",
+   "source": "De-still.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-still.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "kommen": {
   "ipa": "ˈkɔmən",
@@ -1118,7 +1178,19 @@
    "De-Bahn.ogg",
    "De-at-Bahn.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Bahn.ogg": "ok: 95"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/9610045ec69c.mp3",
+   "source": "De-Bahn.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Bahn.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 95
+  },
+  "native_done": true
  },
  "sehr": {
   "ipa": "zeːɐ̯",
