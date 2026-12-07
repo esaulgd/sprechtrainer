@@ -2239,27 +2239,81 @@
   },
   "hier": {
    "ipa": "hiːɐ̯",
-   "azure": "rules/azure/564ef584f2a1.mp3"
+   "azure": "rules/azure/564ef584f2a1.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/0574bc558106.mp3",
+    "source": "De-hier.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-hier.ogg",
+    "artist": "Dinock90",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "Tier": {
    "ipa": "tiːɐ̯",
-   "azure": "rules/azure/4582a733aa4f.mp3"
+   "azure": "rules/azure/4582a733aa4f.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/cbbbba4b656c.mp3",
+    "source": "De-Tier.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Tier.ogg",
+    "artist": "Pill",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   },
   "fliegen": {
    "ipa": "ˈfliːɡn̩",
-   "azure": "rules/azure/163cc0fdb4f8.mp3"
+   "azure": "rules/azure/163cc0fdb4f8.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/92877ef1cece.mp3",
+    "source": "De-fliegen.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-fliegen.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 95
+   }
   },
   "Wiese": {
    "ipa": "ˈviːzə",
-   "azure": "rules/azure/f9b825015b73.mp3"
+   "azure": "rules/azure/f9b825015b73.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/546c850f2d8c.mp3",
+    "source": "De-Wiese.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Wiese.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 98
+   }
   },
   "tief": {
    "ipa": "tiːf",
-   "azure": "rules/azure/0c2477b7deb5.mp3"
+   "azure": "rules/azure/0c2477b7deb5.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/ea61d96aeae7.mp3",
+    "source": "De-tief.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-tief.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "Dieb": {
    "ipa": "diːp",
-   "azure": "rules/azure/ee7e0310ebfc.mp3"
+   "azure": "rules/azure/ee7e0310ebfc.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/297f2791e881.mp3",
+    "source": "De-Dieb.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Dieb.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 99
+   }
   },
   "Meer": {
    "ipa": "meːɐ̯",

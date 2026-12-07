@@ -2135,7 +2135,19 @@
    "De-hier2.ogg",
    "De-at-hier.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-hier.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/0574bc558106.mp3",
+   "source": "De-hier.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-hier.ogg",
+   "artist": "Dinock90",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Tier": {
   "ipa": "tiːɐ̯",
@@ -2146,7 +2158,19 @@
    "De-Tier.ogg",
    "De-Tier2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Tier.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/cbbbba4b656c.mp3",
+   "source": "De-Tier.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Tier.ogg",
+   "artist": "Pill",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "fliegen": {
   "ipa": "ˈfliːɡn̩",
@@ -2160,7 +2184,19 @@
    "LL-Q188 (deu)-Sebastian Wallroth-fliegen.wav",
    "De-at-fliegen.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-fliegen.ogg": "ok: 95"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/92877ef1cece.mp3",
+   "source": "De-fliegen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-fliegen.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 95
+  },
+  "native_done": true
  },
  "Wiese": {
   "ipa": "ˈviːzə",
@@ -2170,7 +2206,19 @@
   "cands": [
    "De-Wiese.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Wiese.ogg": "ok: 98"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/546c850f2d8c.mp3",
+   "source": "De-Wiese.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Wiese.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 98
+  },
+  "native_done": true
  },
  "Lied": {
   "ipa": "liːt",
@@ -2203,7 +2251,19 @@
   "cands": [
    "De-tief.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-tief.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/ea61d96aeae7.mp3",
+   "source": "De-tief.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-tief.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Dieb": {
   "ipa": "diːp",
@@ -2214,7 +2274,19 @@
    "De-Dieb.ogg",
    "LL-Q188 (deu)-Sebastian Wallroth-Dieb.wav"
   ],
-  "tried": {}
+  "tried": {
+   "De-Dieb.ogg": "ok: 99"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/297f2791e881.mp3",
+   "source": "De-Dieb.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Dieb.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "Meer": {
   "ipa": "meːɐ̯",
