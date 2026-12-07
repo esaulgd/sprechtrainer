@@ -92,6 +92,8 @@ def find_audio(words):
 class Blocked(Exception):
     pass
 
+WAIT = [0]   # longest Retry-After Wikimedia asked for in this run (seconds)
+
 PACE = float(os.environ.get("PACE", "3"))   # seconds between downloads
 _last_dl = [0.0]
 
@@ -110,6 +112,7 @@ def download_once(url):
             ra = e.headers.get("Retry-After")
             wait = int(ra) if ra and ra.isdigit() else 999
             if wait > 30 or attempt == 4:
+                WAIT[0] = max(WAIT[0], wait if wait < 999 else 600)
                 raise Blocked(f"HTTP {e.code}, Retry-After {ra}")
             time.sleep(wait + 2 + attempt * 3)
 
@@ -161,8 +164,11 @@ def main():
     state = json.load(open(STATE, encoding="utf-8")) if os.path.exists(STATE) else {}
     state = {w: v for w, v in state.items() if w in words}
 
-    # 1. IPA (cheap: re-checked every run, so Wiktionary fixes come through)
-    ipas = lookup_ipa(words)
+    # 1. IPA (re-checked on each new run, so Wiktionary fixes come through; reused within a run's loop)
+    if os.environ.get("REUSE_IPA") and all(state.get(w, {}).get("ipa") for w in words):
+        ipas = {w: state[w]["ipa"] for w in words}
+    else:
+        ipas = lookup_ipa(words)
     for w, exp in words.items():
         st = state.setdefault(w, {})
         st["ipa"] = ipas.get(w)
@@ -233,6 +239,7 @@ def main():
     print("\n".join(lines[:3]), flush=True)
     with open(os.environ.get("GITHUB_OUTPUT", os.devnull), "a") as gh:
         gh.write(f"pending={len(pending)}\n")
+    open("/tmp/rules_status", "w").write(f"{len(pending)} {WAIT[0]}\n")   # for the workflow's loop
 
 if __name__ == "__main__":
     main()

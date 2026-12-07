@@ -1,19 +1,19 @@
 # Builds the Rules module's word data: Wiktionary IPA (checked against each rule), Azure audio
 # for every word, and native recordings from Wikimedia Commons, checked with Azure scoring.
-# Wikimedia rate-limits downloads from GitHub's servers, so the job stops at the first refusal
-# and the schedule (every 20 minutes, longer than the 10-minute pause Wikimedia asks for) picks up where it left off until every word is settled.
+# Wikimedia lets a few downloads through, then asks for a pause (Retry-After, ~10 minutes).
+# One run keeps going: build, save progress, wait the pause Wikimedia asked for, repeat, until
+# every word is settled. Near GitHub's job time limit it starts a fresh run to carry on.
 name: Build rules data
 
 on:
   push:
     branches: [main]
     paths: ["index.html", "tools/build_rules.py", ".github/workflows/rules.yml"]
-  schedule:
-    - cron: "8,28,48 * * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: rules
@@ -22,36 +22,42 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 340
     steps:
       - uses: actions/checkout@v5
 
-      - name: Skip if nothing is pending
-        id: check
-        run: |
-          if [ "${{ github.event_name }}" = "schedule" ] && [ -f qa/rules-report.md ] && grep -q " 0 still pending" qa/rules-report.md; then
-            echo "skip=true" >> "$GITHUB_OUTPUT"; echo "All words settled; nothing to do."
-          fi
-
       - name: Install ffmpeg
-        if: steps.check.outputs.skip != 'true'
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
 
-      - name: Build
-        if: steps.check.outputs.skip != 'true'
+      - name: Build, then keep collecting recordings at Wikimedia's pace
         env:
           AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
           AZURE_SPEECH_REGION: japaneast
-          TIME_BUDGET: "1200"
-        run: python3 -u tools/build_rules.py
-
-      - name: Commit
-        if: always() && steps.check.outputs.skip != 'true'
+          TIME_BUDGET: "900"
+          GH_TOKEN: ${{ github.token }}
         run: |
-          git add data/rules.json audio/rules qa/rules-state.json qa/rules-report.md
-          if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Update rules data"
-          git pull --rebase -q origin main
-          git push
+          save() {
+            git add data/rules.json audio/rules qa/rules-state.json qa/rules-report.md
+            git diff --cached --quiet && return 0
+            git commit -q -m "Update rules data"
+            for i in 1 2 3; do git pull -q --rebase origin main && git push -q && return 0; sleep 5; done
+          }
+          start=$(date +%s); round=0
+          while :; do
+            round=$((round + 1)); echo "::group::Round $round"
+            if [ $round -gt 1 ]; then export REUSE_IPA=1; fi
+            python3 -u tools/build_rules.py || true
+            echo "::endgroup::"
+            save
+            read pending wait < /tmp/rules_status
+            echo "Round $round: $pending words pending; Wikimedia asked to wait $wait s"
+            [ "$pending" = "0" ] && { echo "All words settled."; break; }
+            [ "$wait" -lt 60 ] && wait=60
+            if [ $(( $(date +%s) - start + wait + 1200 )) -gt 18600 ]; then
+              echo "Near the time limit: starting a new run to carry on."
+              gh workflow run rules.yml --ref main; break
+            fi
+            sleep $((wait + 30))
+          done
