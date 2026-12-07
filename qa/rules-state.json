@@ -4095,7 +4095,19 @@
   "cands": [
    "De-Komma.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Komma.ogg": "ok: 96"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/155d972819ee.mp3",
+   "source": "De-Komma.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Komma.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 96
+  },
+  "native_done": true
  },
  "Ruhm": {
   "ipa": "ʁuːm",
@@ -4105,7 +4117,19 @@
   "cands": [
    "De-Ruhm.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Ruhm.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/b7d88f4a67bd.mp3",
+   "source": "De-Ruhm.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Ruhm.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Rum": {
   "ipa": "ʁʊm",
@@ -4115,7 +4139,19 @@
   "cands": [
    "De-Rum.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Rum.ogg": "ok: 99"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/672592726d5c.mp3",
+   "source": "De-Rum.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Rum.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "Buße": {
   "ipa": "ˈbuːsə",
@@ -4125,7 +4161,19 @@
   "cands": [
    "De-Buße.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Buße.ogg": "ok: 96"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/e611a209411c.mp3",
+   "source": "De-Buße.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Bu%C3%9Fe.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 96
+  },
+  "native_done": true
  },
  "Busse": {
   "ipa": "ˈbʊsə",
@@ -4136,7 +4184,19 @@
    "De-Busse.ogg",
    "De-Busse2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Busse.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/70e8369441eb.mp3",
+   "source": "De-Busse.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Busse.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "spuken": {
   "ipa": "ˈʃpuːkn̩",
@@ -4147,7 +4207,19 @@
    "De-spuken.ogg",
    "De-spuken2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-spuken.ogg": "ok: 95"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/07bbf0eb8d02.mp3",
+   "source": "De-spuken.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-spuken.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 95
+  },
+  "native_done": true
  },
  "spucken": {
   "ipa": "ˈʃpʊkn̩",

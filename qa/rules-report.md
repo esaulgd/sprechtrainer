@@ -1,6 +1,6 @@
 # Rules module word data
 
-271 of 271 words usable. 105 have a native recording, 0 have none on Commons (Azure only), 166 still pending.
+271 of 271 words usable. 111 have a native recording, 0 have none on Commons (Azure only), 160 still pending.
 
 ## Dropped words
 
@@ -114,12 +114,12 @@
 | rote | ˈʁoːtə | german 96 |
 | Rotte | ˈʁɔtə | german 94 |
 | Koma | ˈkoːma | german 98 |
-| Komma | ˈkɔma | pending |
-| Ruhm | ʁuːm | pending |
-| Rum | ʁʊm | pending |
-| Buße | ˈbuːsə | pending |
-| Busse | ˈbʊsə | pending |
-| spuken | ˈʃpuːkn̩ | pending |
+| Komma | ˈkɔma | german 96 |
+| Ruhm | ʁuːm | german 100 |
+| Rum | ʁʊm | german 99 |
+| Buße | ˈbuːsə | german 96 |
+| Busse | ˈbʊsə | german 100 |
+| spuken | ˈʃpuːkn̩ | german 95 |
 | spucken | ˈʃpʊkn̩ | pending |
 | Pute | ˈpuːtə | pending |
 | Putte | ˈpʊtə | pending |

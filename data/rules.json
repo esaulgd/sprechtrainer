@@ -1368,27 +1368,81 @@
   },
   "Komma": {
    "ipa": "ˈkɔma",
-   "azure": "rules/azure/261c73aa93fa.mp3"
+   "azure": "rules/azure/261c73aa93fa.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/155d972819ee.mp3",
+    "source": "De-Komma.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Komma.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 96
+   }
   },
   "Ruhm": {
    "ipa": "ʁuːm",
-   "azure": "rules/azure/d7d70508aaac.mp3"
+   "azure": "rules/azure/d7d70508aaac.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/b7d88f4a67bd.mp3",
+    "source": "De-Ruhm.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Ruhm.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "Rum": {
    "ipa": "ʁʊm",
-   "azure": "rules/azure/e06cae43414b.mp3"
+   "azure": "rules/azure/e06cae43414b.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/672592726d5c.mp3",
+    "source": "De-Rum.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Rum.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 99
+   }
   },
   "Buße": {
    "ipa": "ˈbuːsə",
-   "azure": "rules/azure/19413b62034e.mp3"
+   "azure": "rules/azure/19413b62034e.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/e611a209411c.mp3",
+    "source": "De-Buße.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Bu%C3%9Fe.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 96
+   }
   },
   "Busse": {
    "ipa": "ˈbʊsə",
-   "azure": "rules/azure/ec77b194737c.mp3"
+   "azure": "rules/azure/ec77b194737c.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/70e8369441eb.mp3",
+    "source": "De-Busse.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Busse.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   },
   "spuken": {
    "ipa": "ˈʃpuːkn̩",
-   "azure": "rules/azure/e7a0ccb82b0d.mp3"
+   "azure": "rules/azure/e7a0ccb82b0d.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/07bbf0eb8d02.mp3",
+    "source": "De-spuken.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-spuken.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 95
+   }
   },
   "spucken": {
    "ipa": "ˈʃpʊkn̩",
