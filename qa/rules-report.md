@@ -1,6 +1,6 @@
 # Rules module word data
 
-271 of 271 words usable. 184 have a native recording, 0 have none on Commons (Azure only), 87 still pending.
+271 of 271 words usable. 190 have a native recording, 0 have none on Commons (Azure only), 81 still pending.
 
 ## Dropped words
 
@@ -193,12 +193,12 @@
 | leer | leːɐ̯ | german 100 |
 | Klee | kleː | german 100 |
 | Boot | boːt | german 98 |
-| Moos | moːs | pending |
-| Haar | haːɐ̯ | pending |
-| Paar | paːɐ̯ | pending |
-| Saal | zaːl | pending |
-| Name | ˈnaːmə | pending |
-| Nase | ˈnaːzə | pending |
+| Moos | moːs | german 95 |
+| Haar | haːɐ̯ | german 96 |
+| Paar | paːɐ̯ | german 100 |
+| Saal | zaːl | german 100 |
+| Name | ˈnaːmə | german 100 |
+| Nase | ˈnaːzə | german 100 |
 | Tage | ˈtaːɡə | pending |
 | Wagen | ˈvaːɡn̩ | pending |
 | malen | ˈmaːlən | pending |

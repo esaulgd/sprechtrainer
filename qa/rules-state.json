@@ -2438,7 +2438,19 @@
    "De-Moos.ogg",
    "De-Moos2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Moos.OGG": "ok: 95"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/021fdb1a4468.mp3",
+   "source": "De-Moos.OGG",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Moos.ogg",
+   "artist": "T.Voekler",
+   "license": "CC BY-SA 3.0",
+   "score": 95
+  },
+  "native_done": true
  },
  "Haar": {
   "ipa": "haːɐ̯",
@@ -2451,7 +2463,19 @@
    "De-Haar3.ogg",
    "De-at-Haar.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Haar.ogg": "ok: 96"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/f04f9dffc373.mp3",
+   "source": "De-Haar.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Haar.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 96
+  },
+  "native_done": true
  },
  "Paar": {
   "ipa": "paːɐ̯",
@@ -2462,7 +2486,19 @@
    "De-Paar.ogg",
    "De-at-Paar.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Paar.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/9d263cc04264.mp3",
+   "source": "De-Paar.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Paar.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Saal": {
   "ipa": "zaːl",
@@ -2472,7 +2508,19 @@
   "cands": [
    "De-Saal.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Saal.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/e5463ee6e52b.mp3",
+   "source": "De-Saal.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Saal.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Name": {
   "ipa": "ˈnaːmə",
@@ -2484,7 +2532,19 @@
    "De-Name.ogg",
    "De-Name2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Name.OGG": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/80d7ae6bdeb3.mp3",
+   "source": "De-Name.OGG",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Name.ogg",
+   "artist": "T.Voekler",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Nase": {
   "ipa": "ˈnaːzə",
@@ -2496,7 +2556,19 @@
    "De-Nase2.ogg",
    "De-at-Nase.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Nase.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/90693c49d526.mp3",
+   "source": "De-Nase.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Nase.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Hase": {
   "ipa": "ˈhaːzə",

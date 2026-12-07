@@ -2395,27 +2395,81 @@
   },
   "Moos": {
    "ipa": "moːs",
-   "azure": "rules/azure/6638b7889e88.mp3"
+   "azure": "rules/azure/6638b7889e88.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/021fdb1a4468.mp3",
+    "source": "De-Moos.OGG",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Moos.ogg",
+    "artist": "T.Voekler",
+    "license": "CC BY-SA 3.0",
+    "score": 95
+   }
   },
   "Haar": {
    "ipa": "haːɐ̯",
-   "azure": "rules/azure/b295be9db688.mp3"
+   "azure": "rules/azure/b295be9db688.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/f04f9dffc373.mp3",
+    "source": "De-Haar.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Haar.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 96
+   }
   },
   "Paar": {
    "ipa": "paːɐ̯",
-   "azure": "rules/azure/b554905d1a69.mp3"
+   "azure": "rules/azure/b554905d1a69.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/9d263cc04264.mp3",
+    "source": "De-Paar.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Paar.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "Saal": {
    "ipa": "zaːl",
-   "azure": "rules/azure/ae646d38eb13.mp3"
+   "azure": "rules/azure/ae646d38eb13.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/e5463ee6e52b.mp3",
+    "source": "De-Saal.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Saal.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "Name": {
    "ipa": "ˈnaːmə",
-   "azure": "rules/azure/7e5b4cbfe480.mp3"
+   "azure": "rules/azure/7e5b4cbfe480.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/80d7ae6bdeb3.mp3",
+    "source": "De-Name.OGG",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Name.ogg",
+    "artist": "T.Voekler",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   },
   "Nase": {
    "ipa": "ˈnaːzə",
-   "azure": "rules/azure/a419f27d8f38.mp3"
+   "azure": "rules/azure/a419f27d8f38.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/90693c49d526.mp3",
+    "source": "De-Nase.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Nase.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   },
   "Tage": {
    "ipa": "ˈtaːɡə",
