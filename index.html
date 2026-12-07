@@ -559,6 +559,243 @@ VOCAB_RAW.split("\n").forEach(line => {
 });
 const GROUPS = [...new Set(CARDS.map(c => c.group))];
 
+/* ==================== RULES MODULE DATA ====================
+   Spelling → sound rules, taught one at a time, with their own schedule (separate from the words).
+   expect: the length of the stressed vowel every word of the rule must have in its Wiktionary IPA
+   ("sz" = long before ß, short before ss). Words that don't match are dropped by tools/build_rules.py.
+   RULE_WORDS_RAW lines:  rule | word with the [rule's letters] in brackets | English
+                          pair | long word | short word | English (long) | English (short)
+   tools/build_rules.py reads this block to fetch the IPA and the recordings. */
+const RULES = [
+  { id: "hear", kind: "hear", title: "Hear long and short",
+    short: "Every German vowel has a long and a short version.",
+    lesson: `Spanish vowels all have the same length. German has a <b>long</b> and a <b>short</b> version of every vowel, and swapping them changes the word: <i>Staat</i> (state) vs <i>Stadt</i> (city).
+      <br><br>Long vowels are held about twice as long, and they sound <b>tighter and purer</b>. Short vowels are quick and <b>looser</b>. Spanish vowels sit in between, so at first both German versions sound a little off. That's normal.
+      <br><br>Before reading the rules, train your ear: listen to the pairs, then pick which one you hear.` },
+  { id: "dbl", kind: "read", expect: "short", title: "Double consonant → short",
+    short: "A doubled consonant after a vowel makes it short. ck counts as double k.",
+    lesson: `When a vowel is followed by a <b>double consonant</b>, the vowel is <b>short</b>: <i>Mitte, Bett, kommen</i>. <b>ck</b> counts as a double k: <i>Decke, backen</i>.
+      <br><br>The consonant itself is <b>not</b> held longer. Unlike Italian, <i>Bett</i> is just "bet". The doubling is only a spelling signal for the vowel.` },
+  { id: "h", kind: "read", expect: "long", title: "h after a vowel → long",
+    short: "An h right after a vowel is silent and makes the vowel long.",
+    lesson: `An <b>h right after a vowel</b> isn't pronounced. It only tells you the vowel is <b>long</b>: <i>Sohn, fahren, Uhr</i>.
+      <br><br>Only at the start of a syllable is h a real breath, like a soft Spanish j: <i>Haus, hören</i>.` },
+  { id: "ie", kind: "read", expect: "long", title: "ie and doubled vowels → long",
+    short: "ie is a long i. aa, ee, oo are long a, e, o.",
+    lesson: `<b>ie</b> is always one long i, never "i-e": <i>Liebe, Bier, viel</i>.
+      <br><br>A <b>doubled vowel</b> is long: <i>Meer, Boot, Haar</i>. Only a, e and o are ever doubled.
+      <br><br>Long e and o are tighter than in Spanish: <i>See</i> leans toward i, <i>Boot</i> toward u.` },
+  { id: "open", kind: "read", expect: "long", title: "One consonant, then a vowel → long",
+    short: "Vowel + one consonant + another vowel: the first vowel is long.",
+    lesson: `When a vowel is followed by <b>one consonant and then another vowel</b>, the first vowel is <b>long</b>: <i>Name, leben, Ofen</i>.
+      <br><br>Tip: short words like <i>Tag, gut, Brot</i> are long too, because their longer forms are: <i>Ta-ge, gu-te, Bro-te</i>.
+      <br><br>Small everyday words such as <i>mit, das, in, an, bis</i> are short, though. You'll hear them constantly.` },
+  { id: "cluster", kind: "read", expect: "short", title: "Two or more consonants → short",
+    short: "A vowel before two or more different consonants is usually short.",
+    lesson: `A vowel followed by <b>two or more different consonants</b> is usually <b>short</b>: <i>Hand, Kind, Welt, Luft</i>.
+      <br><br>Short vowels are loose: the i in <i>Kind</i> leans toward e, the u in <i>Hund</i> toward o.` },
+  { id: "sz", kind: "read", expect: "sz", title: "ß after long, ss after short",
+    short: "ß follows a long vowel; ss follows a short one.",
+    lesson: `<b>ß</b> comes after a <b>long</b> vowel: <i>Straße, Fuß, groß</i>. <b>ss</b> comes after a <b>short</b> one: <i>Fluss, Wasser, muss</i>.
+      <br><br>Both sound like a sharp Spanish s. So the spelling tells you the length: <i>Fuß</i> (long u) vs <i>Fluss</i> (short u).` }
+];
+const RULE_WORDS_RAW = `pair|Staat|Stadt|state|city
+pair|Beet|Bett|flowerbed|bed
+pair|Miete|Mitte|rent|middle
+pair|Ofen|offen|oven|open
+pair|Hüte|Hütte|hats|hut
+pair|Saat|satt|seed|full (after eating)
+pair|Wahl|Wall|choice|rampart
+pair|bieten|bitten|to offer|to ask
+pair|Schal|Schall|scarf|sound
+pair|Kahn|kann|rowing boat|can
+pair|Höhle|Hölle|cave|hell
+pair|Rate|Ratte|instalment|rat
+pair|lahm|Lamm|lame|lamb
+pair|fühlen|füllen|to feel|to fill
+pair|Mus|muss|purée|must
+pair|ihn|in|him|in
+pair|den|denn|the|because
+pair|wen|wenn|whom|if
+pair|Stil|still|style|quiet
+dbl|M[itt]e|middle
+dbl|B[ett]|bed
+dbl|k[omm]en|to come
+dbl|S[onn]e|sun
+dbl|M[utt]er|mother
+dbl|B[utt]er|butter
+dbl|W[ass]er|water
+dbl|[ess]en|to eat
+dbl|b[itt]e|please
+dbl|M[ann]|man
+dbl|d[enn]|because
+dbl|w[enn]|if
+dbl|T[ass]e|cup
+dbl|K[off]er|suitcase
+dbl|H[imm]el|sky
+dbl|S[upp]e|soup
+dbl|T[ell]er|plate
+dbl|v[oll]|full
+dbl|d[ünn]|thin
+dbl|H[ütt]e|hut
+dbl|L[öff]el|spoon
+dbl|K[iss]en|pillow
+dbl|[off]en|open
+dbl|D[eck]e|blanket
+dbl|b[ack]en|to bake
+dbl|S[ock]e|sock
+dbl|Br[ück]e|bridge
+dbl|R[ock]|skirt
+dbl|L[ipp]e|lip
+dbl|H[amm]er|hammer
+h|S[oh]n|son
+h|f[ah]ren|to drive
+h|[Uh]r|clock
+h|B[ah]n|railway
+h|s[eh]r|very
+h|[ih]n|him
+h|w[oh]nen|to live
+h|K[uh]|cow
+h|Sch[uh]|shoe
+h|J[ah]r|year
+h|n[eh]men|to take
+h|L[eh]rer|teacher
+h|St[uh]l|chair
+h|H[uh]n|hen
+h|[Oh]r|ear
+h|m[eh]r|more
+h|k[üh]l|cool
+h|F[eh]ler|mistake
+h|M[eh]l|flour
+h|fr[üh]|early
+h|B[oh]ne|bean
+h|S[ah]ne|cream
+h|S[öh]ne|sons
+h|w[äh]len|to choose
+ie|L[ie]be|love
+ie|B[ie]r|beer
+ie|Br[ie]f|letter
+ie|v[ie]l|much
+ie|s[ie]ben|seven
+ie|w[ie]|how
+ie|n[ie]|never
+ie|h[ie]r|here
+ie|T[ie]r|animal
+ie|fl[ie]gen|to fly
+ie|W[ie]se|meadow
+ie|L[ie]d|song
+ie|t[ie]f|deep
+ie|D[ie]b|thief
+ie|M[ee]r|sea
+ie|S[ee]|lake
+ie|T[ee]|tea
+ie|l[ee]r|empty
+ie|B[ee]t|flowerbed
+ie|Kl[ee]|clover
+ie|B[oo]t|boat
+ie|M[oo]s|moss
+ie|H[aa]r|hair
+ie|P[aa]r|pair
+ie|S[aa]l|hall
+open|N[ame]|name
+open|N[ase]|nose
+open|H[ase]|hare
+open|T[age]|days
+open|W[agen]|car
+open|m[alen]|to paint
+open|s[agen]|to say
+open|H[ose]|trousers
+open|R[ose]|rose
+open|D[ose]|tin
+open|l[oben]|to praise
+open|[Ofen]|oven
+open|[oben]|above
+open|g[eben]|to give
+open|l[eben]|to live
+open|l[esen]|to read
+open|R[egen]|rain
+open|B[esen]|broom
+open|[Igel]|hedgehog
+open|K[ino]|cinema
+open|g[ute]|good
+open|Bl[ume]|flower
+open|T[ube]|tube
+open|H[afen]|harbour
+open|schl[afen]|to sleep
+open|K[äse]|cheese
+open|m[üde]|tired
+open|b[öse]|angry
+open|L[öwe]|lion
+cluster|H[and]|hand
+cluster|L[and]|country
+cluster|W[and]|wall
+cluster|K[ind]|child
+cluster|W[ind]|wind
+cluster|B[ild]|picture
+cluster|H[und]|dog
+cluster|M[und]|mouth
+cluster|W[elt]|world
+cluster|G[eld]|money
+cluster|F[eld]|field
+cluster|G[old]|gold
+cluster|[alt]|old
+cluster|k[alt]|cold
+cluster|h[alt]en|to hold
+cluster|f[ind]en|to find
+cluster|[End]e|end
+cluster|[Ent]e|duck
+cluster|L[amp]e|lamp
+cluster|T[ant]e|aunt
+cluster|H[emd]|shirt
+cluster|W[olk]e|cloud
+cluster|G[ift]|poison
+cluster|L[uft]|air
+cluster|H[eft]|notebook
+cluster|[oft]|often
+cluster|S[aft]|juice
+cluster|S[enf]|mustard
+cluster|f[ünf]|five
+cluster|H[ilf]e|help
+cluster|G[ast]|guest
+cluster|N[est]|nest
+cluster|F[est]|party
+cluster|K[ist]e|box
+cluster|P[ost]|post
+sz|Str[aße]|street
+sz|F[uß]|foot
+sz|gr[oß]|big
+sz|Gr[uß]|greeting
+sz|s[üß]|sweet
+sz|S[oße]|sauce
+sz|Gr[üße]|greetings
+sz|F[üße]|feet
+sz|bl[oß]|only
+sz|Fl[oß]|raft
+sz|M[aß]|measure
+sz|Fl[uss]|river
+sz|m[uss]|must
+sz|K[uss]|kiss
+sz|N[uss]|nut
+sz|P[ass]|passport
+sz|n[ass]|wet
+sz|F[ass]|barrel
+sz|l[ass]en|to let
+sz|Kl[ass]e|class
+sz|b[ess]er|better
+sz|w[iss]en|to know
+sz|M[ess]er|knife
+sz|Schl[oss]|castle
+sz|Sch[üss]el|bowl`;
+const RULE_WORDS = {}, RULE_PAIRS = [];
+RULE_WORDS_RAW.split("\n").forEach(line => {
+  const p = line.split("|").map(s => s.trim());
+  if (p[0] === "pair"){ if (p.length >= 5) RULE_PAIRS.push({ long: p[1], short: p[2], longEn: p[3], shortEn: p[4] }); return; }
+  if (p.length < 3) return;
+  const m = p[1].match(/^(.*)\[(.+)\](.*)$/);
+  if (!m) return;
+  (RULE_WORDS[p[0]] = RULE_WORDS[p[0]] || []).push({ word: m[1] + m[2] + m[3], pre: m[1], hl: m[2], post: m[3], en: p[2] });
+});
+
 /* ==================== LOGIC (pure functions) ==================== */
 const DAY_MS = 86400000;
 // Day number in local time, with the day rolling over at 4 am.

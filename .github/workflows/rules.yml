@@ -1,0 +1,57 @@
+# Builds the Rules module's word data: Wiktionary IPA (checked against each rule), Azure audio
+# for every word, and native recordings from Wikimedia Commons, checked with Azure scoring.
+# Wikimedia rate-limits downloads from GitHub's servers, so the job stops at the first refusal
+# and the hourly schedule picks up where it left off until every word is settled.
+name: Build rules data
+
+on:
+  push:
+    branches: [main]
+    paths: ["index.html", "tools/build_rules.py", ".github/workflows/rules.yml"]
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rules
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Skip if nothing is pending
+        id: check
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && [ -f qa/rules-report.md ] && grep -q " 0 still pending" qa/rules-report.md; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"; echo "All words settled; nothing to do."
+          fi
+
+      - name: Install ffmpeg
+        if: steps.check.outputs.skip != 'true'
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - name: Build
+        if: steps.check.outputs.skip != 'true'
+        env:
+          AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+          AZURE_SPEECH_REGION: japaneast
+          TIME_BUDGET: "1200"
+        run: python3 -u tools/build_rules.py
+
+      - name: Commit
+        if: always() && steps.check.outputs.skip != 'true'
+        run: |
+          git add data/rules.json audio/rules qa/rules-state.json qa/rules-report.md
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update rules data"
+          git pull --rebase -q origin main
+          git push
