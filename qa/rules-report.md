@@ -1,6 +1,6 @@
 # Rules module word data
 
-271 of 271 words usable. 190 have a native recording, 0 have none on Commons (Azure only), 81 still pending.
+271 of 271 words usable. 196 have a native recording, 0 have none on Commons (Azure only), 75 still pending.
 
 ## Dropped words
 
@@ -199,12 +199,12 @@
 | Saal | zaːl | german 100 |
 | Name | ˈnaːmə | german 100 |
 | Nase | ˈnaːzə | german 100 |
-| Tage | ˈtaːɡə | pending |
-| Wagen | ˈvaːɡn̩ | pending |
-| malen | ˈmaːlən | pending |
-| sagen | ˈzaːɡn̩ | pending |
-| Hose | ˈhoːzə | pending |
-| Dose | ˈdoːzə | pending |
+| Tage | ˈtaːɡə | german 99 |
+| Wagen | ˈvaːɡn̩ | german 94 |
+| malen | ˈmaːlən | german 95 |
+| sagen | ˈzaːɡn̩ | german 98 |
+| Hose | ˈhoːzə | german 99 |
+| Dose | ˈdoːzə | german 87 |
 | loben | ˈloːbn̩ | pending |
 | oben | ˈoːbn̩ | pending |
 | geben | ˈɡeːbn̩ | pending |

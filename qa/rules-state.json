@@ -2601,7 +2601,19 @@
    "De-Tage.ogg",
    "De-Tage2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Tage.ogg": "ok: 99"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/21ea3b22bc61.mp3",
+   "source": "De-Tage.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Tage.ogg",
+   "artist": "Pill",
+   "license": "CC BY-SA 3.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "Wagen": {
   "ipa": "ˈvaːɡn̩",
@@ -2612,7 +2624,19 @@
    "De-Wagen.ogg",
    "De-at-wagen.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Wagen.ogg": "ok: 94"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/33dec52ff134.mp3",
+   "source": "De-Wagen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Wagen.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 94
+  },
+  "native_done": true
  },
  "malen": {
   "ipa": "ˈmaːlən",
@@ -2623,7 +2647,19 @@
    "De-malen.ogg",
    "De-malen2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-malen.ogg": "ok: 95"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/8b2853dfbc59.mp3",
+   "source": "De-malen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-malen.ogg",
+   "artist": "myself",
+   "license": "CC BY-SA 3.0",
+   "score": 95
+  },
+  "native_done": true
  },
  "sagen": {
   "ipa": "ˈzaːɡn̩",
@@ -2635,7 +2671,19 @@
    "De-sagen2.ogg",
    "De-sagen3.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-sagen.ogg": "ok: 98"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/cd72ca535da4.mp3",
+   "source": "De-sagen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-sagen.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 98
+  },
+  "native_done": true
  },
  "Hose": {
   "ipa": "ˈhoːzə",
@@ -2647,7 +2695,19 @@
    "De-Hose2.ogg",
    "De-at-Hose.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Hose.ogg": "ok: 99"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/98b9439e6281.mp3",
+   "source": "De-Hose.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Hose.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "Rose": {
   "ipa": "ˈʁoːzə",
@@ -2680,7 +2740,19 @@
   "cands": [
    "De-Dose.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Dose.ogg": "ok: 87"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/e022b00fed4e.mp3",
+   "source": "De-Dose.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Dose.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 87
+  },
+  "native_done": true
  },
  "loben": {
   "ipa": "ˈloːbn̩",
