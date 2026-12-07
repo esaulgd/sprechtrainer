@@ -1455,7 +1455,19 @@
    "LL-Q188 (deu)-Sebastian Wallroth-fahren.wav",
    "De-at-fahren.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-fahren.ogg": "ok: 97"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/0b66cc9bd001.mp3",
+   "source": "De-fahren.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-fahren.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 97
+  },
+  "native_done": true
  },
  "Uhr": {
   "ipa": "uːɐ̯",
@@ -1467,7 +1479,19 @@
    "De-Uhr2.ogg",
    "De-at-Uhr.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Uhr.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/2272877efcf5.mp3",
+   "source": "De-Uhr.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Uhr.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Bahn": {
   "ipa": "baːn",
@@ -1502,7 +1526,19 @@
    "De-sehr2.ogg",
    "De-at-sehr.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-sehr.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/04e65a2c8006.mp3",
+   "source": "De-sehr.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-sehr.ogg",
+   "artist": "Dinock90",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "wohnen": {
   "ipa": "ˈvoːnən",
@@ -1514,7 +1550,19 @@
    "De-wohnen2.ogg",
    "De-at-wohnen.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-wohnen.ogg": "ok: 95"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/59dd891ca298.mp3",
+   "source": "De-wohnen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-wohnen.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 95
+  },
+  "native_done": true
  },
  "Kuh": {
   "ipa": "kuː",
@@ -1525,7 +1573,19 @@
    "De-Kuh.ogg",
    "De-Kuh2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Kuh.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/29558d3cfefd.mp3",
+   "source": "De-Kuh.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Kuh.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Schuh": {
   "ipa": "ʃuː",
@@ -1538,7 +1598,19 @@
    "LL-Q188 (deu)-Sebastian Wallroth-Schuh.wav",
    "De-at-Schuh.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Schuh.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/4bd3a33fd688.mp3",
+   "source": "De-Schuh.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Schuh.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Jahr": {
   "ipa": "jaːɐ̯",
@@ -1549,7 +1621,19 @@
    "De-Jahr.ogg",
    "De-Jahr2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Jahr.ogg": "ok: 94"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/fae2a28bb7ae.mp3",
+   "source": "De-Jahr.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Jahr.ogg",
+   "artist": "unknown",
+   "license": "Public domain",
+   "score": 94
+  },
+  "native_done": true
  },
  "nehmen": {
   "ipa": "ˈneːmən",

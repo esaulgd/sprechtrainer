@@ -1,6 +1,6 @@
 # Rules module word data
 
-271 of 271 words usable. 145 have a native recording, 0 have none on Commons (Azure only), 126 still pending.
+271 of 271 words usable. 152 have a native recording, 0 have none on Commons (Azure only), 119 still pending.
 
 ## Dropped words
 
@@ -154,13 +154,13 @@
 | Lippe | ˈlɪpə | german 100 |
 | Hammer | ˈhamɐ | german 99 |
 | Sohn | zoːn | german 100 |
-| fahren | ˈfaːʁən | pending |
-| Uhr | uːɐ̯ | pending |
-| sehr | zeːɐ̯ | pending |
-| wohnen | ˈvoːnən | pending |
-| Kuh | kuː | pending |
-| Schuh | ʃuː | pending |
-| Jahr | jaːɐ̯ | pending |
+| fahren | ˈfaːʁən | german 97 |
+| Uhr | uːɐ̯ | german 100 |
+| sehr | zeːɐ̯ | german 100 |
+| wohnen | ˈvoːnən | german 95 |
+| Kuh | kuː | german 100 |
+| Schuh | ʃuː | german 100 |
+| Jahr | jaːɐ̯ | german 94 |
 | nehmen | ˈneːmən | pending |
 | Lehrer | ˈleːʁɐ | pending |
 | Stuhl | ʃtuːl | pending |

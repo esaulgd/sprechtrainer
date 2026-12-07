@@ -1888,31 +1888,94 @@
   },
   "fahren": {
    "ipa": "ˈfaːʁən",
-   "azure": "rules/azure/ac7b35afffaa.mp3"
+   "azure": "rules/azure/ac7b35afffaa.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/0b66cc9bd001.mp3",
+    "source": "De-fahren.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-fahren.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 97
+   }
   },
   "Uhr": {
    "ipa": "uːɐ̯",
-   "azure": "rules/azure/42b96369e345.mp3"
+   "azure": "rules/azure/42b96369e345.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/2272877efcf5.mp3",
+    "source": "De-Uhr.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Uhr.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   },
   "sehr": {
    "ipa": "zeːɐ̯",
-   "azure": "rules/azure/1a4004aaddd9.mp3"
+   "azure": "rules/azure/1a4004aaddd9.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/04e65a2c8006.mp3",
+    "source": "De-sehr.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-sehr.ogg",
+    "artist": "Dinock90",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "wohnen": {
    "ipa": "ˈvoːnən",
-   "azure": "rules/azure/867885c3647f.mp3"
+   "azure": "rules/azure/867885c3647f.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/59dd891ca298.mp3",
+    "source": "De-wohnen.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-wohnen.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 95
+   }
   },
   "Kuh": {
    "ipa": "kuː",
-   "azure": "rules/azure/817d1481f504.mp3"
+   "azure": "rules/azure/817d1481f504.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/29558d3cfefd.mp3",
+    "source": "De-Kuh.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Kuh.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   },
   "Schuh": {
    "ipa": "ʃuː",
-   "azure": "rules/azure/a57a4fd48c36.mp3"
+   "azure": "rules/azure/a57a4fd48c36.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/4bd3a33fd688.mp3",
+    "source": "De-Schuh.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Schuh.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   },
   "Jahr": {
    "ipa": "jaːɐ̯",
-   "azure": "rules/azure/a4ed8e153966.mp3"
+   "azure": "rules/azure/a4ed8e153966.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/fae2a28bb7ae.mp3",
+    "source": "De-Jahr.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Jahr.ogg",
+    "artist": "unknown",
+    "license": "Public domain",
+    "score": 94
+   }
   },
   "nehmen": {
    "ipa": "ˈneːmən",
