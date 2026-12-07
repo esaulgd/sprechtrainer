@@ -1056,27 +1056,81 @@
   },
   "wirr": {
    "ipa": "vɪʁ",
-   "azure": "rules/azure/4f05e52eac96.mp3"
+   "azure": "rules/azure/4f05e52eac96.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/0521c12d79ee.mp3",
+    "source": "De-wirr.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-wirr.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "Stiele": {
    "ipa": "ˈʃtiːlə",
-   "azure": "rules/azure/62bf9243d24d.mp3"
+   "azure": "rules/azure/62bf9243d24d.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/f54192bc7792.mp3",
+    "source": "De-Stiele.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Stiele.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "Stille": {
    "ipa": "ˈʃtɪlə",
-   "azure": "rules/azure/14cf8f52bc6b.mp3"
+   "azure": "rules/azure/14cf8f52bc6b.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/29ecf22e2996.mp3",
+    "source": "De-Stille.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Stille.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "Riese": {
    "ipa": "ˈʁiːzə",
-   "azure": "rules/azure/ab2490b93a58.mp3"
+   "azure": "rules/azure/ab2490b93a58.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/735c5ce83671.mp3",
+    "source": "De-Riese.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Riese.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 98
+   }
   },
   "Risse": {
    "ipa": "ˈʁɪsə",
-   "azure": "rules/azure/d94fde1663cf.mp3"
+   "azure": "rules/azure/d94fde1663cf.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/f07dd3865743.mp3",
+    "source": "De-Risse.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Risse.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 98
+   }
   },
   "Wiesen": {
    "ipa": "ˈviːzn̩",
-   "azure": "rules/azure/8dba0233fbe6.mp3"
+   "azure": "rules/azure/8dba0233fbe6.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/c021a262acf7.mp3",
+    "source": "De-Wiesen.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Wiesen.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 95
+   }
   },
   "wissen": {
    "ipa": "ˈvɪsn̩",

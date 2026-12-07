@@ -1,6 +1,6 @@
 # Rules module word data
 
-271 of 271 words usable. 81 have a native recording, 0 have none on Commons (Azure only), 190 still pending.
+271 of 271 words usable. 87 have a native recording, 0 have none on Commons (Azure only), 184 still pending.
 
 ## Dropped words
 
@@ -90,12 +90,12 @@
 | ihm | iːm | german 100 |
 | im | ɪm | german 99 |
 | wir | viːɐ̯ | german 100 |
-| wirr | vɪʁ | pending |
-| Stiele | ˈʃtiːlə | pending |
-| Stille | ˈʃtɪlə | pending |
-| Riese | ˈʁiːzə | pending |
-| Risse | ˈʁɪsə | pending |
-| Wiesen | ˈviːzn̩ | pending |
+| wirr | vɪʁ | german 100 |
+| Stiele | ˈʃtiːlə | german 100 |
+| Stille | ˈʃtɪlə | german 100 |
+| Riese | ˈʁiːzə | german 98 |
+| Risse | ˈʁɪsə | german 98 |
+| Wiesen | ˈviːzn̩ | german 95 |
 | wissen | ˈvɪsn̩ | pending |
 | Schote | ˈʃoːtə | pending |
 | Schotte | ˈʃɔtə | pending |

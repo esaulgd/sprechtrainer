@@ -3593,7 +3593,19 @@
   "cands": [
    "De-wirr.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-wirr.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/0521c12d79ee.mp3",
+   "source": "De-wirr.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-wirr.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Stiele": {
   "ipa": "ˈʃtiːlə",
@@ -3603,7 +3615,19 @@
   "cands": [
    "De-Stiele.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Stiele.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/f54192bc7792.mp3",
+   "source": "De-Stiele.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Stiele.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Stille": {
   "ipa": "ˈʃtɪlə",
@@ -3613,7 +3637,19 @@
   "cands": [
    "De-Stille.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Stille.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/29ecf22e2996.mp3",
+   "source": "De-Stille.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Stille.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Riese": {
   "ipa": "ˈʁiːzə",
@@ -3623,7 +3659,19 @@
   "cands": [
    "De-Riese.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Riese.ogg": "ok: 98"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/735c5ce83671.mp3",
+   "source": "De-Riese.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Riese.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 98
+  },
+  "native_done": true
  },
  "Risse": {
   "ipa": "ˈʁɪsə",
@@ -3633,7 +3681,19 @@
   "cands": [
    "De-Risse.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Risse.ogg": "ok: 98"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/f07dd3865743.mp3",
+   "source": "De-Risse.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Risse.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 98
+  },
+  "native_done": true
  },
  "Wiesen": {
   "ipa": "ˈviːzn̩",
@@ -3643,7 +3703,19 @@
   "cands": [
    "De-Wiesen.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Wiesen.ogg": "ok: 95"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/c021a262acf7.mp3",
+   "source": "De-Wiesen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Wiesen.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 95
+  },
+  "native_done": true
  },
  "Schote": {
   "ipa": "ˈʃoːtə",
