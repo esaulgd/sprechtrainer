@@ -1818,7 +1818,19 @@
    "De-Rose.ogg",
    "De-Rose2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Rose.ogg": "ok: 99"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/b48d6f8612b3.mp3",
+   "source": "De-Rose.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Rose.ogg",
+   "artist": "User:Tosca",
+   "license": "CC BY-SA 3.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "Dose": {
   "ipa": "ˈdoːzə",
@@ -2659,7 +2671,19 @@
    "DE-wissen.ogg",
    "De-wissen.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "DE-wissen.ogg": "ok: 95"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/7c5d854ae870.mp3",
+   "source": "DE-wissen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:DE-wissen.ogg",
+   "artist": "No machine-readable author provided. Redlinux assumed (based on copyright claims).",
+   "license": "Public domain",
+   "score": 95
+  },
+  "native_done": true
  },
  "Messer": {
   "ipa": "ˈmɛsɐ",
@@ -3725,7 +3749,19 @@
   "cands": [
    "De-Schote.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Schote.ogg": "ok: 93"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/2235d16a0c19.mp3",
+   "source": "De-Schote.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Schote.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 93
+  },
+  "native_done": true
  },
  "Schotte": {
   "ipa": "ˈʃɔtə",
@@ -3735,7 +3771,19 @@
   "cands": [
    "De-Schotte.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Schotte.ogg": "ok: 96"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/dc6e09582f79.mp3",
+   "source": "De-Schotte.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Schotte.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 96
+  },
+  "native_done": true
  },
  "Rosse": {
   "ipa": "ˈʁɔsə",
@@ -3745,7 +3793,19 @@
   "cands": [
    "De-Rosse.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Rosse.ogg": "ok: 96"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/ea39e8ee4b72.mp3",
+   "source": "De-Rosse.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Rosse.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 96
+  },
+  "native_done": true
  },
  "Polen": {
   "ipa": "ˈpoːlən",
@@ -3757,7 +3817,19 @@
    "De-Polen2.ogg",
    "De-at-Polen.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Polen.ogg": "ok: 96"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/ed6f72e4e3cf.mp3",
+   "source": "De-Polen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Polen.ogg",
+   "artist": "Hedwig von Ebbel",
+   "license": "CC BY 3.0",
+   "score": 96
+  },
+  "native_done": true
  },
  "Pollen": {
   "ipa": "ˈpɔlən",

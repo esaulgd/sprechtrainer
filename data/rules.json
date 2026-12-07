@@ -1134,27 +1134,81 @@
   },
   "wissen": {
    "ipa": "ˈvɪsn̩",
-   "azure": "rules/azure/e25e5216b7ff.mp3"
+   "azure": "rules/azure/e25e5216b7ff.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/7c5d854ae870.mp3",
+    "source": "DE-wissen.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:DE-wissen.ogg",
+    "artist": "No machine-readable author provided. Redlinux assumed (based on copyright claims).",
+    "license": "Public domain",
+    "score": 95
+   }
   },
   "Schote": {
    "ipa": "ˈʃoːtə",
-   "azure": "rules/azure/b53698038827.mp3"
+   "azure": "rules/azure/b53698038827.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/2235d16a0c19.mp3",
+    "source": "De-Schote.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Schote.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 93
+   }
   },
   "Schotte": {
    "ipa": "ˈʃɔtə",
-   "azure": "rules/azure/f6cb0b2288ea.mp3"
+   "azure": "rules/azure/f6cb0b2288ea.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/dc6e09582f79.mp3",
+    "source": "De-Schotte.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Schotte.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 96
+   }
   },
   "Rose": {
    "ipa": "ˈʁoːzə",
-   "azure": "rules/azure/decb0c3099af.mp3"
+   "azure": "rules/azure/decb0c3099af.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/b48d6f8612b3.mp3",
+    "source": "De-Rose.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Rose.ogg",
+    "artist": "User:Tosca",
+    "license": "CC BY-SA 3.0",
+    "score": 99
+   }
   },
   "Rosse": {
    "ipa": "ˈʁɔsə",
-   "azure": "rules/azure/314b64f01be1.mp3"
+   "azure": "rules/azure/314b64f01be1.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/ea39e8ee4b72.mp3",
+    "source": "De-Rosse.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Rosse.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 96
+   }
   },
   "Polen": {
    "ipa": "ˈpoːlən",
-   "azure": "rules/azure/1a9a611fbabc.mp3"
+   "azure": "rules/azure/1a9a611fbabc.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/ed6f72e4e3cf.mp3",
+    "source": "De-Polen.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Polen.ogg",
+    "artist": "Hedwig von Ebbel",
+    "license": "CC BY 3.0",
+    "score": 96
+   }
   },
   "Pollen": {
    "ipa": "ˈpɔlən",
