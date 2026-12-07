@@ -215,6 +215,13 @@ nav.tabs button{white-space:nowrap}
 .rq-choices button small{font-family:var(--body);font-size:12px;font-weight:600;color:var(--muted)}
 .rq-choices button.right{border-color:var(--good);background:var(--good-soft)}
 .rq-choices button.wrong{border-color:var(--accent);background:var(--accent-soft)}
+.rq-choices button .rq-more{display:flex;flex-direction:column;align-items:center;gap:2px}
+.rq-ipa{font-family:"Doulos SIL","Charis SIL","Noto Sans",var(--body);font-weight:400;font-size:20px;color:var(--ink)}
+.rq-ipa .tv{color:var(--accent);background:var(--accent-soft);border-radius:5px;padding:0 2px}
+.rq-ipa .br{color:var(--muted)}
+.rq-word{font-size:22px}
+.rside{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.rprac{padding:4px 12px;font-size:13px;border-radius:999px}
 .rq-result{text-align:center;font-size:15px;min-height:24px;margin:14px 0 0}
 .refseg{margin-top:14px;align-self:flex-start;display:inline-flex}
 .rref{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-top:12px}
@@ -381,7 +388,7 @@ input[type=checkbox]{width:20px;height:20px;accent-color:var(--accent)}
 
     <div class="card" id="r-quiz" hidden>
       <div class="meta"><span id="rq-rule"></span><span class="badge" id="rq-step"></span></div>
-      <p class="rq-ask">Which word do you hear?</p>
+      <p class="rq-ask" id="rq-ask">Which word do you hear?</p>
       <button type="button" class="rq-play" id="rq-play" aria-label="Play the word again">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
       <div class="rq-choices" id="rq-choices"></div>
@@ -427,6 +434,7 @@ input[type=checkbox]{width:20px;height:20px;accent-color:var(--accent)}
       <p id="rd-text"></p>
       <div class="btnrow">
         <button type="button" class="btn" id="rd-next">Next rule</button>
+        <button type="button" class="btn ghost" id="rd-more">Practise more</button>
         <button type="button" class="btn ghost" id="rd-home">Back to the rules</button>
       </div>
     </div>
@@ -541,7 +549,7 @@ input[type=checkbox]{width:20px;height:20px;accent-color:var(--accent)}
    Compiled to roughly follow Duolingo German Section 1 (units 1–4) and the
    free Memrise German lessons up to "Saying How Long You're Staying".
    The German text is the card's id: fixing a typo resets that card. */
-const APP_VERSION = "0.15";
+const APP_VERSION = "0.16";
 
 const VOCAB_RAW = `Café|hallo|hello
 Café|tschüss|bye
@@ -750,6 +758,47 @@ pair|ihn|in|him|in
 pair|den|denn|the|because
 pair|wen|wenn|whom|if
 pair|Stil|still|style|quiet
+pair|Bahn|Bann|railway|spell (magic)
+pair|Wahn|wann|delusion|when
+pair|kam|Kamm|came|comb
+pair|Haken|hacken|hook|to chop
+pair|Hase|hasse|hare|(I) hate
+pair|Maße|Masse|measurements|mass
+pair|fahl|Fall|pale|case
+pair|Stahl|Stall|steel|stable
+pair|Aal|all|eel|all
+pair|Schlaf|schlaff|sleep|limp
+pair|stehlen|stellen|to steal|to put
+pair|fehlen|fällen|to be missing|to fell
+pair|Wesen|wessen|being|whose
+pair|Heer|Herr|army|gentleman
+pair|Kehle|Kelle|throat|ladle
+pair|beten|betten|to pray|to bed down
+pair|wählen|Wellen|to choose|waves
+pair|Lied|litt|song|suffered
+pair|riet|Ritt|advised|ride
+pair|schief|Schiff|crooked|ship
+pair|ihm|im|him|in the
+pair|wir|wirr|we|confused
+pair|Stiele|Stille|stalks|silence
+pair|Riese|Risse|giant|cracks
+pair|Wiesen|wissen|meadows|to know
+pair|Schote|Schotte|pod|Scotsman
+pair|Rose|Rosse|rose|steeds
+pair|Polen|Pollen|Poland|pollen
+pair|Robe|Robbe|robe|seal
+pair|bog|Bock|bent|billy goat
+pair|Schoß|schoss|lap|shot
+pair|Floß|floss|raft|flowed
+pair|rote|Rotte|red|pack (of animals)
+pair|Koma|Komma|coma|comma
+pair|Ruhm|Rum|fame|rum
+pair|Buße|Busse|penance|buses
+pair|spuken|spucken|to haunt|to spit
+pair|Pute|Putte|turkey|cherub
+pair|Zug|zuck|train|twitch
+pair|Düne|dünne|dune|thin
+pair|Wüste|wüsste|desert|would know
 dbl|M[itt]e|middle
 dbl|B[ett]|bed
 dbl|k[omm]en|to come
@@ -1967,7 +2016,8 @@ function updateTabBadges(){
 let rulesData = { words: {} }, rulesDataLoaded = false;
 const RULE_NEW_GAP = 3;      // days
 const RULE_HIDE_IV = 7;      // from this interval on, the rule's letters stay hidden until you've spoken
-const ROUND_WORDS = 3, ROUND_QUIZ = 4;
+const ROUND_WORDS = 3, ROUND_QUIZ = 6;            // review rounds (the quiz: half pairs, half long-or-short)
+const PRACTICE_WORDS = 5, PRACTICE_QUIZ = 10;     // free practice rounds: don't change the schedule
 const RULE_RUBRIC = {
   1: "Wrong length.",
   2: "Not sure, or it wobbled.",
@@ -2074,6 +2124,7 @@ function rulesHome(){
     else parts.push(`Next up: <b>${ns.rule.title}</b>. It unlocks once each rule you know has held for ${RULE_NEW_GAP}+ days between reviews, so after your next good review of: ${ns.weak.map(r => r.title).join(", ")}.`);
   }
   if (!ns.rule) parts.push("You've started every rule so far. More rule sets are coming.");
+  if (startedRules().length) parts.push("Practise any started rule as often as you like: practice doesn't change the schedule.");
   txt.innerHTML = parts.join(" ");
   const path = document.getElementById("rpath");
   path.innerHTML = "";
@@ -2087,7 +2138,14 @@ function rulesHome(){
       note = d <= 0 ? "Due now" : d === 1 ? "Review tomorrow" : `Review in ${d} days`;
     } else if (ns.rule === r) note = ns.ready ? "Ready to start" : "Next";
     li.className = cls;
-    li.innerHTML = `<span class="num">${i + 1}</span><span><b>${r.title}</b><small>${r.short}</small></span><span class="pill ${s ? (s.due <= today ? "due" : "later") : "new"}">${note}</span>`;
+    li.innerHTML = `<span class="num">${i + 1}</span><span><b>${r.title}</b><small>${r.short}</small></span><span class="rside"><span class="pill ${s ? (s.due <= today ? "due" : "later") : "new"}">${note}</span></span>`;
+    if (s && ruleReady(r)){
+      const b = document.createElement("button");
+      b.type = "button"; b.className = "pbtn rprac"; b.textContent = "Practise";
+      b.title = "Extra practice any time. It doesn't change the review schedule.";
+      b.onclick = () => startRound(r, false, true);
+      li.querySelector(".rside").appendChild(b);
+    }
     path.appendChild(li);
   });
   updateTabBadges();
@@ -2118,13 +2176,31 @@ function startLesson(rule){
 }
 
 /* ---- a review round ---- */
-function startRound(rule, isNew){
+/* every word with IPA, for "long or short?" questions: all rule words plus the pair words */
+function lsPool(){
+  const out = new Map();
+  for (const list of Object.values(RULE_WORDS)) for (const w of list) if (!out.has(w.word)) out.set(w.word, w.en);
+  for (const p of RULE_PAIRS){ if (!out.has(p.long)) out.set(p.long, p.longEn); if (!out.has(p.short)) out.set(p.short, p.shortEn); }
+  const items = [];
+  for (const [word, en] of out){
+    const d = wordData(word);
+    if (!d || !d.ipa) continue;
+    const sym = ruleIpa(d.ipa).sym;
+    if (sym) items.push({ type: "ls", word, en, kind: /ː/.test(sym) ? "long" : "short" });
+  }
+  return items;
+}
+function startRound(rule, isNew, practice){
   rulesDayRoll();
   const seen = (store.rules[rule.id] && store.rules[rule.id].seen) || {};
-  const items = rule.kind === "hear"
-    ? pickFresh(usablePairs(), p => p.long, seen, ROUND_QUIZ)
-    : pickFresh(usableWords(rule), w => w.word, seen, ROUND_WORDS);
-  rcur = { rule, isNew: !!isNew, items, i: 0, scores: [] };
+  let items;
+  if (rule.kind === "hear"){
+    const n = practice ? PRACTICE_QUIZ : ROUND_QUIZ, np = Math.ceil(n / 2);
+    const pairs = pickFresh(usablePairs(), p => p.long, seen, np).map(p => ({ type: "pair", pair: p }));
+    const ls = pickFresh(lsPool(), w => "ls:" + w.word, seen, n - pairs.length);
+    items = shuffle([...pairs, ...ls]);
+  } else items = pickFresh(usableWords(rule), w => w.word, seen, practice ? PRACTICE_WORDS : ROUND_WORDS);
+  rcur = { rule, isNew: !!isNew, practice: !!practice, items, i: 0, scores: [] };
   showItem();
 }
 function showItem(){
@@ -2132,12 +2208,12 @@ function showItem(){
   if (rMyUrl){ URL.revokeObjectURL(rMyUrl); rMyUrl = null; rMyAudio = null; }
   const { rule, items, i } = rcur;
   const step = `${i + 1} of ${items.length}`;
-  if (rule.kind === "hear") return showQuiz(items[i], step);
+  if (rule.kind === "hear") return showQuiz(items[i], step);   // a pair, or a single word: long or short?
   const w = items[i];
   rcur.item = w; rcur.recorded = 0; rcur.revealed = false; rcur.rating = 0; rcur.last = null;
   showRulePane("r-card");
   document.getElementById("rc-rule").textContent = rule.title;
-  document.getElementById("rc-step").textContent = (rcur.isNew ? "New · " : "") + step;
+  document.getElementById("rc-step").textContent = (rcur.practice ? "Practice · " : rcur.isNew ? "New · " : "") + step;
   rcur.style = hlStyle(rule);
   const wEl = document.getElementById("rc-word");
   wEl.innerHTML = ruleWordHtml(w, rcur.style === "hidden" ? "none" : "hl");
@@ -2246,19 +2322,27 @@ function rNext(){
   if (rcur.i < rcur.items.length) showItem(); else finishRound();
 }
 
-/* ---- the hearing quiz ---- */
-function showQuiz(pair, step){
-  rcur.item = null; rcur.pair = pair; rcur.answered = undefined;
-  rcur.target = Math.random() < 0.5 ? "long" : "short";
+/* ---- the hearing quiz: "which word?" (pairs) and "long or short?" (single words) ---- */
+function quizIpa(word){
+  const d = wordData(word);
+  return d && d.ipa ? `<span class="rq-ipa">${ruleIpa(d.ipa).html}</span>` : "";
+}
+function showQuiz(item, step){
+  rcur.item = null; rcur.q = item; rcur.answered = undefined;
+  const pairQ = item.type === "pair";
+  rcur.target = pairQ ? (Math.random() < 0.5 ? "long" : "short") : item.kind;
+  rcur.playWord = pairQ ? item.pair[rcur.target] : item.word;
   showRulePane("r-quiz");
   document.getElementById("rq-rule").textContent = rcur.rule.title;
-  document.getElementById("rq-step").textContent = (rcur.isNew ? "New · " : "") + step;
+  document.getElementById("rq-step").textContent = (rcur.practice ? "Practice · " : rcur.isNew ? "New · " : "") + step;
+  document.getElementById("rq-ask").textContent = pairQ ? "Which word do you hear?" : "Is the stressed vowel long or short?";
   const box = document.getElementById("rq-choices");
   box.innerHTML = "";
   for (const kind of ["long", "short"]){
     const b = document.createElement("button");
-    b.type = "button"; b.dataset.kind = kind; b.lang = "de";
-    b.innerHTML = `${pair[kind]}<small></small>`;
+    b.type = "button"; b.dataset.kind = kind;
+    if (pairQ){ b.lang = "de"; b.innerHTML = `<span>${item.pair[kind]}</span><span class="rq-more"></span>`; }
+    else b.innerHTML = `<span>${kind === "long" ? "Long" : "Short"}</span><span class="rq-more"></span>`;
     b.onclick = () => answerQuiz(kind);
     box.appendChild(b);
   }
@@ -2272,30 +2356,36 @@ async function playQuiz(){
   stopPlayback();
   const id = ++playId, btn = document.getElementById("rq-play");
   btn.classList.add("playing");
-  await playWord(rcur.pair[rcur.target]);
+  await playWord(rcur.playWord);
   if (id === playId) btn.classList.remove("playing");
 }
 function answerQuiz(kind){
-  if (rcur.answered !== undefined){ stopPlayback(); playWord(rcur.pair[kind]); return; }   // after answering, tap to compare
+  const q = rcur.q, pairQ = q.type === "pair";
+  if (rcur.answered !== undefined){       // after answering, tap a choice to hear it
+    stopPlayback();
+    if (pairQ) playWord(q.pair[kind]); else if (kind === rcur.target) playWord(q.word);
+    return;
+  }
   rcur.answered = kind === rcur.target;
-  const p = rcur.pair;
   document.querySelectorAll("#rq-choices button").forEach(b => {
     const k = b.dataset.kind;
-    b.querySelector("small").textContent = `${k} · ${k === "long" ? p.longEn : p.shortEn} · tap to hear`;
+    b.querySelector(".rq-more").innerHTML = pairQ
+      ? `${quizIpa(q.pair[k])}<small>${k} · ${k === "long" ? q.pair.longEn : q.pair.shortEn} · tap to hear</small>`
+      : (k === rcur.target ? `<span lang="de" class="rq-word">${q.word}</span>${quizIpa(q.word)}<small>${q.en} · tap to hear</small>` : "");
     b.classList.toggle("right", k === rcur.target);
     b.classList.toggle("wrong", k === kind && !rcur.answered);
   });
-  document.getElementById("rq-result").innerHTML = rcur.answered
-    ? `<b style="color:var(--good)">Right.</b> That was <b>${p[rcur.target]}</b>, with a ${rcur.target} vowel.`
-    : `<b style="color:var(--accent)">Not quite.</b> That was <b>${p[rcur.target]}</b>, with a ${rcur.target} vowel. Tap both to compare.`;
+  const what = pairQ ? `That was <b lang="de">${rcur.playWord}</b>, with a ${rcur.target} vowel.` : `<b lang="de">${q.word}</b> has a ${rcur.target} vowel.`;
+  document.getElementById("rq-result").innerHTML = (rcur.answered ? `<b style="color:var(--good)">Right.</b> ` : `<b style="color:var(--accent)">Not quite.</b> `) +
+    what + (pairQ && !rcur.answered ? " Tap both to compare." : "");
   document.getElementById("rq-next").disabled = false;
 }
 
 /* ---- end of a round: one rating for the rule ---- */
 function roundRating(scores, quiz){
   if (quiz){
-    const right = scores.filter(s => s === 5).length, n = scores.length;
-    return right === n ? 5 : right === n - 1 ? 4 : right * 2 >= n ? 2 : 1;
+    const f = scores.filter(s => s === 5).length / scores.length;
+    return f === 1 ? 5 : f >= 0.8 ? 4 : f >= 0.6 ? 3 : f >= 0.4 ? 2 : 1;
   }
   const avg = scores.reduce((a, b) => a + b, 0) / scores.length;
   let r = Math.round(avg);
@@ -2305,27 +2395,36 @@ function roundRating(scores, quiz){
 function finishRound(){
   abortRecording(); stopPlayback();
   rulesDayRoll();
-  const { rule, isNew, items, scores } = rcur;
+  const { rule, isNew, practice, items, scores } = rcur;
   const quiz = rule.kind === "hear";
   const rating = roundRating(scores, quiz);
   const prev = store.rules[rule.id];
-  const res = schedule(prev && { iv: prev.iv, ease: prev.ease, reps: prev.reps, lapses: prev.lapses, due: prev.due, last: prev.last },
-                       rating, today, !!(prev && prev.iv === 0));
   const seen = { ...((prev && prev.seen) || {}) };
-  for (const it of items) seen[quiz ? it.long : it.word] = today;
-  store.rules[rule.id] = { ...res.state, seen };
-  if (isNew && !prev) store.rulesDaily.introduced++;
-  save();
-  if (persisted === null) askPersist();
-  updateBanner();
+  for (const it of items) seen[quiz ? (it.type === "pair" ? it.pair.long : "ls:" + it.word) : it.word] = today;
+  let res = null;
+  if (practice){
+    if (prev){ store.rules[rule.id] = { ...prev, seen }; save(); }   // practice only remembers which words you've had
+  } else {
+    res = schedule(prev && { iv: prev.iv, ease: prev.ease, reps: prev.reps, lapses: prev.lapses, due: prev.due, last: prev.last },
+                   rating, today, !!(prev && prev.iv === 0));
+    store.rules[rule.id] = { ...res.state, seen };
+    if (isNew && !prev) store.rulesDaily.introduced++;
+    save();
+    if (persisted === null) askPersist();
+    updateBanner();
+  }
   rcur = null;
   showRulePane("r-done");
   document.getElementById("rd-title").textContent = rating >= 4 ? "Gut gemacht!" : rating === 3 ? "Nicht schlecht!" : "Weiter üben!";
   const got = quiz ? `${scores.filter(s => s === 5).length} of ${scores.length} heard right` : `average ${(scores.reduce((a, b) => a + b, 0) / scores.length).toFixed(1)}`;
-  document.getElementById("rd-text").innerHTML = `<b>${rule.title}</b>: ${got}, rated ${rating}. ` +
-    (res.again ? "It comes back later today." : `Next review ${fmtInterval(res.state.iv)}.`);
-  const due = dueRules().filter(r => r.id !== rule.id || !res.again);
-  const nb = document.getElementById("rd-next");
+  document.getElementById("rd-text").innerHTML = `<b>${rule.title}</b>: ${got}` + (practice
+    ? ". Practice doesn't change your review schedule."
+    : `, rated ${rating}. ` + (res.again ? "It comes back later today." : `Next review ${fmtInterval(res.state.iv)}.`));
+  const nb = document.getElementById("rd-next"), more = document.getElementById("rd-more");
+  more.hidden = false;
+  more.textContent = practice ? "Keep practising" : "Practise more";
+  more.onclick = () => startRound(rule, false, true);
+  const due = dueRules().filter(r => r.id !== rule.id || (res && !res.again));
   nb.hidden = !due.length;
   nb.textContent = `Next due rule: ${due.length ? due[0].title : ""}`;
   nb.onclick = () => startRound(due[0], false);
