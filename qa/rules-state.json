@@ -4187,7 +4187,19 @@
   "cands": [
    "De-bloß.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-bloß.ogg": "ok: 98"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/a0f20d32f552.mp3",
+   "source": "De-bloß.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-blo%C3%9F.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 98
+  },
+  "native_done": true
  },
  "Floß": {
   "ipa": "floːs",
@@ -4219,7 +4231,19 @@
   "cands": [
    "De-Maß.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Maß.ogg": "ok: 99"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/7b2c800aaa1c.mp3",
+   "source": "De-Maß.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Ma%C3%9F.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "Fluss": {
   "ipa": "flʊs",
@@ -4231,7 +4255,19 @@
    "De-Fluss2.ogg",
    "De-at-Fluß.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Fluss.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/cf5906fbe911.mp3",
+   "source": "De-Fluss.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Fluss.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Kuss": {
   "ipa": "kʊs",
@@ -4242,7 +4278,19 @@
    "De-Kuss.ogg",
    "De-Kuss2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Kuss.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/b499403d8c18.mp3",
+   "source": "De-Kuss.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Kuss.ogg",
+   "artist": "Holunder Gabriel",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Nuss": {
   "ipa": "nʊs",
@@ -4252,7 +4300,19 @@
   "cands": [
    "De-Nuss.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Nuss.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/e4aad1a7b849.mp3",
+   "source": "De-Nuss.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Nuss.ogg",
+   "artist": "Gbeckmann",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Pass": {
   "ipa": "pas",
@@ -4262,7 +4322,19 @@
   "cands": [
    "De-Pass.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Pass.ogg": "ok: 98"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/dc049cc63a8f.mp3",
+   "source": "De-Pass.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Pass.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 98
+  },
+  "native_done": true
  },
  "nass": {
   "ipa": "nas",

@@ -1,6 +1,6 @@
 # Rules module word data
 
-271 of 271 words usable. 257 have a native recording, 0 have none on Commons (Azure only), 14 still pending.
+271 of 271 words usable. 263 have a native recording, 0 have none on Commons (Azure only), 8 still pending.
 
 ## Dropped words
 
@@ -266,12 +266,12 @@
 | Soße | ˈzoːsə | german 98 |
 | Grüße | ˈɡʁyːsə | german 99 |
 | Füße | ˈfyːsə | german 100 |
-| bloß | bloːs | pending |
-| Maß | maːs | pending |
-| Fluss | flʊs | pending |
-| Kuss | kʊs | pending |
-| Nuss | nʊs | pending |
-| Pass | pas | pending |
+| bloß | bloːs | german 98 |
+| Maß | maːs | german 99 |
+| Fluss | flʊs | german 100 |
+| Kuss | kʊs | german 100 |
+| Nuss | nʊs | german 100 |
+| Pass | pas | german 98 |
 | nass | nas | pending |
 | Fass | fas | pending |
 | lassen | ˈlasn̩ | pending |
