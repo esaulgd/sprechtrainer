@@ -92,14 +92,26 @@ def find_audio(words):
 class Blocked(Exception):
     pass
 
+PACE = float(os.environ.get("PACE", "3"))   # seconds between downloads
+_last_dl = [0.0]
+
 def download_once(url):
-    """One try, no waiting: a refusal means Wikimedia is rate-limiting this server for now."""
-    try:
-        with urllib.request.urlopen(urllib.request.Request(url, headers=fetch_native.UA), timeout=30) as r:
-            return r.read()
-    except urllib.error.HTTPError as e:
-        if e.code in (429, 403, 503): raise Blocked(f"HTTP {e.code}, Retry-After {e.headers.get('Retry-After')}")
-        raise
+    """Polite download: paced, and short Retry-After waits (up to 30 s) are honoured.
+    A long wait means Wikimedia is rate-limiting this server for now: give up until the next run."""
+    for attempt in range(5):
+        gap = PACE - (time.time() - _last_dl[0])
+        if gap > 0: time.sleep(gap)
+        _last_dl[0] = time.time()
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=fetch_native.UA), timeout=30) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 403, 503): raise
+            ra = e.headers.get("Retry-After")
+            wait = int(ra) if ra and ra.isdigit() else 999
+            if wait > 30 or attempt == 4:
+                raise Blocked(f"HTTP {e.code}, Retry-After {ra}")
+            time.sleep(wait + 2 + attempt * 3)
 
 def pick_native(word, st, info, key, region, blocked):
     """Try candidates in order until one passes. Returns True if it hit the rate limit."""
