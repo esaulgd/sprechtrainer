@@ -1,6 +1,6 @@
 # Rules module word data
 
-271 of 271 words usable. 123 have a native recording, 0 have none on Commons (Azure only), 148 still pending.
+271 of 271 words usable. 133 have a native recording, 0 have none on Commons (Azure only), 138 still pending.
 
 ## Dropped words
 
@@ -132,16 +132,16 @@
 | kommen | ˈkɔmən | german 96 |
 | Sonne | ˈzɔnə | german 99 |
 | Mutter | ˈmʊtɐ | german 99 |
-| Butter | ˈbʊtɐ | pending |
-| Wasser | ˈvasɐ | pending |
-| essen | ˈɛsn̩ | pending |
-| bitte | ˈbɪtə | pending |
-| Mann | man | pending |
-| Tasse | ˈtasə | pending |
-| Koffer | ˈkɔfɐ | pending |
-| Himmel | ˈhɪml̩ | pending |
-| Suppe | ˈzʊpə | pending |
-| Teller | ˈtɛlɐ | pending |
+| Butter | ˈbʊtɐ | german 98 |
+| Wasser | ˈvasɐ | german 99 |
+| essen | ˈɛsn̩ | german 96 |
+| bitte | ˈbɪtə | german 94 |
+| Mann | man | german 99 |
+| Tasse | ˈtasə | german 100 |
+| Koffer | ˈkɔfɐ | german 100 |
+| Himmel | ˈhɪml̩ | german 100 |
+| Suppe | ˈzʊpə | german 100 |
+| Teller | ˈtɛlɐ | german 100 |
 | voll | fɔl | pending |
 | dünn | dʏn | pending |
 | Löffel | ˈlœfl̩ | pending |

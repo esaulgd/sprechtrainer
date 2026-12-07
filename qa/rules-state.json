@@ -947,7 +947,19 @@
   "cands": [
    "De-Butter.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Butter.ogg": "ok: 98"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/d67ac0f761af.mp3",
+   "source": "De-Butter.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Butter.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 98
+  },
+  "native_done": true
  },
  "Wasser": {
   "ipa": "ˈvasɐ",
@@ -959,7 +971,19 @@
    "De-Wasser2.ogg",
    "De-Wasser3.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Wasser.ogg": "ok: 99"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/8f4b4e6539d3.mp3",
+   "source": "De-Wasser.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Wasser.ogg",
+   "artist": "Tosca",
+   "license": "CC BY-SA 3.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "essen": {
   "ipa": "ˈɛsn̩",
@@ -972,7 +996,19 @@
    "LL-Q188 (deu)-Sebastian Wallroth-essen.wav",
    "De-at-essen.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-essen.ogg": "ok: 96"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/44dd63fbd288.mp3",
+   "source": "De-essen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-essen.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 96
+  },
+  "native_done": true
  },
  "bitte": {
   "ipa": "ˈbɪtə",
@@ -983,7 +1019,19 @@
    "De-bitte.ogg",
    "De-bitte2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-bitte.ogg": "ok: 94"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/ddaf13dc93da.mp3",
+   "source": "De-bitte.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-bitte.ogg",
+   "artist": "Bleibein",
+   "license": "CC BY-SA 3.0",
+   "score": 94
+  },
+  "native_done": true
  },
  "Mann": {
   "ipa": "man",
@@ -994,7 +1042,19 @@
    "De-Mann.ogg",
    "De-Mann2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Mann.ogg": "ok: 99"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/e50a9c7fb8bb.mp3",
+   "source": "De-Mann.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Mann.ogg",
+   "artist": "joni",
+   "license": "CC BY-SA 3.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "Tasse": {
   "ipa": "ˈtasə",
@@ -1006,7 +1066,19 @@
    "De-Tasse2.ogg",
    "De-at-Tasse.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Tasse.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/0d66e6fae2c6.mp3",
+   "source": "De-Tasse.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Tasse.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Koffer": {
   "ipa": "ˈkɔfɐ",
@@ -1016,7 +1088,19 @@
   "cands": [
    "De-Koffer.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Koffer.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/8384fa815e64.mp3",
+   "source": "De-Koffer.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Koffer.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Himmel": {
   "ipa": "ˈhɪml̩",
@@ -1026,7 +1110,19 @@
   "cands": [
    "De-Himmel.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Himmel.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/38f816afcab3.mp3",
+   "source": "De-Himmel.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Himmel.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Suppe": {
   "ipa": "ˈzʊpə",
@@ -1038,7 +1134,19 @@
    "De-Suppe2.ogg",
    "De-at-Suppe.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Suppe.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/a275b2fa5763.mp3",
+   "source": "De-Suppe.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Suppe.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Teller": {
   "ipa": "ˈtɛlɐ",
@@ -1048,7 +1156,19 @@
   "cands": [
    "De-Teller.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Teller.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/ba2c36ef6cbc.mp3",
+   "source": "De-Teller.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Teller.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "voll": {
   "ipa": "fɔl",
