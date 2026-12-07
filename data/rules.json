@@ -1212,27 +1212,81 @@
   },
   "Pollen": {
    "ipa": "ˈpɔlən",
-   "azure": "rules/azure/a49c322f4f69.mp3"
+   "azure": "rules/azure/a49c322f4f69.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/982d1268e75c.mp3",
+    "source": "De-Pollen.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Pollen.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 93
+   }
   },
   "Robe": {
    "ipa": "ˈʁoːbə",
-   "azure": "rules/azure/96494349decb.mp3"
+   "azure": "rules/azure/96494349decb.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/64b30319cd45.mp3",
+    "source": "De-Robe.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Robe.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "Robbe": {
    "ipa": "ˈʁɔbə",
-   "azure": "rules/azure/f8597f15acdb.mp3"
+   "azure": "rules/azure/f8597f15acdb.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/75b79dadd7ac.mp3",
+    "source": "De-Robbe.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Robbe.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "bog": {
    "ipa": "boːk",
-   "azure": "rules/azure/83e38dece32d.mp3"
+   "azure": "rules/azure/83e38dece32d.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/344aa6a59bd2.mp3",
+    "source": "De-bog.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-bog.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "Bock": {
    "ipa": "bɔk",
-   "azure": "rules/azure/2bc82d33bbbc.mp3"
+   "azure": "rules/azure/2bc82d33bbbc.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/698b0a1e210c.mp3",
+    "source": "De-Bock.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Bock.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "Schoß": {
    "ipa": "ʃoːs",
-   "azure": "rules/azure/84d6b1b0b17f.mp3"
+   "azure": "rules/azure/84d6b1b0b17f.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/cbd79db46d45.mp3",
+    "source": "De-Schoß.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Scho%C3%9F.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 97
+   }
   },
   "schoss": {
    "ipa": "ʃɔs",

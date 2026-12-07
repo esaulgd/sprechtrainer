@@ -1,6 +1,6 @@
 # Rules module word data
 
-271 of 271 words usable. 93 have a native recording, 0 have none on Commons (Azure only), 178 still pending.
+271 of 271 words usable. 99 have a native recording, 0 have none on Commons (Azure only), 172 still pending.
 
 ## Dropped words
 
@@ -102,12 +102,12 @@
 | Rose | ˈʁoːzə | german 99 |
 | Rosse | ˈʁɔsə | german 96 |
 | Polen | ˈpoːlən | german 96 |
-| Pollen | ˈpɔlən | pending |
-| Robe | ˈʁoːbə | pending |
-| Robbe | ˈʁɔbə | pending |
-| bog | boːk | pending |
-| Bock | bɔk | pending |
-| Schoß | ʃoːs | pending |
+| Pollen | ˈpɔlən | german 93 |
+| Robe | ˈʁoːbə | german 100 |
+| Robbe | ˈʁɔbə | german 100 |
+| bog | boːk | german 100 |
+| Bock | bɔk | german 100 |
+| Schoß | ʃoːs | german 97 |
 | schoss | ʃɔs | pending |
 | Floß | floːs | pending |
 | floss | flɔs | pending |

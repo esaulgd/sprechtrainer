@@ -3840,7 +3840,19 @@
    "De-Pollen.ogg",
    "De-at-Pollen.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Pollen.ogg": "ok: 93"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/982d1268e75c.mp3",
+   "source": "De-Pollen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Pollen.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 93
+  },
+  "native_done": true
  },
  "Robe": {
   "ipa": "ˈʁoːbə",
@@ -3850,7 +3862,19 @@
   "cands": [
    "De-Robe.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Robe.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/64b30319cd45.mp3",
+   "source": "De-Robe.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Robe.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Robbe": {
   "ipa": "ˈʁɔbə",
@@ -3860,7 +3884,19 @@
   "cands": [
    "De-Robbe.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Robbe.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/75b79dadd7ac.mp3",
+   "source": "De-Robbe.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Robbe.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "bog": {
   "ipa": "boːk",
@@ -3871,7 +3907,19 @@
    "De-bog.ogg",
    "De-at-bog.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-bog.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/344aa6a59bd2.mp3",
+   "source": "De-bog.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-bog.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Bock": {
   "ipa": "bɔk",
@@ -3881,7 +3929,19 @@
   "cands": [
    "De-Bock.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Bock.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/698b0a1e210c.mp3",
+   "source": "De-Bock.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Bock.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Schoß": {
   "ipa": "ʃoːs",
@@ -3891,7 +3951,19 @@
   "cands": [
    "De-Schoß.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Schoß.ogg": "ok: 97"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/cbd79db46d45.mp3",
+   "source": "De-Schoß.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Scho%C3%9F.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 97
+  },
+  "native_done": true
  },
  "schoss": {
   "ipa": "ʃɔs",
