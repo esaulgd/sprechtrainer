@@ -1,6 +1,6 @@
 # Rules module word data
 
-271 of 271 words usable. 58 have a native recording, 0 have none on Commons (Azure only), 213 still pending.
+271 of 271 words usable. 63 have a native recording, 0 have none on Commons (Azure only), 208 still pending.
 
 ## Dropped words
 
@@ -67,11 +67,11 @@
 | all | al | german 100 |
 | Schlaf | ʃlaːf | german 100 |
 | schlaff | ʃlaf | german 100 |
-| stehlen | ˈʃteːlən | pending |
-| stellen | ˈʃtɛlən | pending |
-| fehlen | ˈfeːlən | pending |
-| fällen | ˈfɛlən | pending |
-| Wesen | ˈveːzn̩ | pending |
+| stehlen | ˈʃteːlən | german 98 |
+| stellen | ˈʃtɛlən | german 98 |
+| fehlen | ˈfeːlən | german 95 |
+| fällen | ˈfɛlən | german 95 |
+| Wesen | ˈveːzn̩ | german 95 |
 | wessen | ˈvɛsn̩ | pending |
 | Heer | heːɐ̯ | pending |
 | Herr | hɛʁ | pending |

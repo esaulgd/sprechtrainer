@@ -3087,7 +3087,19 @@
    "De-stehlen.ogg",
    "De-stehlen2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-stehlen.ogg": "ok: 98"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/3ccf42a116cf.mp3",
+   "source": "De-stehlen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-stehlen.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 98
+  },
+  "native_done": true
  },
  "stellen": {
   "ipa": "ˈʃtɛlən",
@@ -3099,7 +3111,19 @@
    "De-stellen2.ogg",
    "De-at-stellen.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-stellen.ogg": "ok: 98"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/a07b44501976.mp3",
+   "source": "De-stellen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-stellen.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 98
+  },
+  "native_done": true
  },
  "fehlen": {
   "ipa": "ˈfeːlən",
@@ -3111,7 +3135,20 @@
    "De-fehlen2.ogg",
    "De-at-fehlen.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-fehlen.ogg": "rejected: score 64",
+   "De-fehlen2.ogg": "ok: 95"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/4a7435b4d9aa.mp3",
+   "source": "De-fehlen2.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-fehlen2.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 95
+  },
+  "native_done": true
  },
  "fällen": {
   "ipa": "ˈfɛlən",
@@ -3121,7 +3158,19 @@
   "cands": [
    "De-fällen.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-fällen.ogg": "ok: 95"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/3b6f7ab03461.mp3",
+   "source": "De-fällen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-f%C3%A4llen.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 95
+  },
+  "native_done": true
  },
  "Wesen": {
   "ipa": "ˈveːzn̩",
@@ -3132,7 +3181,19 @@
    "De-Wesen.ogg",
    "LL-Q188 (deu)-Sebastian Wallroth-Wesen.wav"
   ],
-  "tried": {}
+  "tried": {
+   "De-Wesen.ogg": "ok: 95"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/dd0b5171b927.mp3",
+   "source": "De-Wesen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Wesen.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 95
+  },
+  "native_done": true
  },
  "wessen": {
   "ipa": "ˈvɛsn̩",

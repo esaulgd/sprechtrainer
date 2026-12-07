@@ -757,23 +757,68 @@
   },
   "stehlen": {
    "ipa": "ˈʃteːlən",
-   "azure": "rules/azure/46c513d92882.mp3"
+   "azure": "rules/azure/46c513d92882.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/3ccf42a116cf.mp3",
+    "source": "De-stehlen.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-stehlen.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 98
+   }
   },
   "stellen": {
    "ipa": "ˈʃtɛlən",
-   "azure": "rules/azure/a4b6373d2c70.mp3"
+   "azure": "rules/azure/a4b6373d2c70.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/a07b44501976.mp3",
+    "source": "De-stellen.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-stellen.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 98
+   }
   },
   "fehlen": {
    "ipa": "ˈfeːlən",
-   "azure": "rules/azure/02f178325410.mp3"
+   "azure": "rules/azure/02f178325410.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/4a7435b4d9aa.mp3",
+    "source": "De-fehlen2.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-fehlen2.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 95
+   }
   },
   "fällen": {
    "ipa": "ˈfɛlən",
-   "azure": "rules/azure/98b3209526bc.mp3"
+   "azure": "rules/azure/98b3209526bc.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/3b6f7ab03461.mp3",
+    "source": "De-fällen.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-f%C3%A4llen.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 95
+   }
   },
   "Wesen": {
    "ipa": "ˈveːzn̩",
-   "azure": "rules/azure/8aee1f709735.mp3"
+   "azure": "rules/azure/8aee1f709735.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/dd0b5171b927.mp3",
+    "source": "De-Wesen.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Wesen.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 95
+   }
   },
   "wessen": {
    "ipa": "ˈvɛsn̩",
