@@ -1,7 +1,7 @@
 # Builds the Rules module's word data: Wiktionary IPA (checked against each rule), Azure audio
 # for every word, and native recordings from Wikimedia Commons, checked with Azure scoring.
 # Wikimedia rate-limits downloads from GitHub's servers, so the job stops at the first refusal
-# and the hourly schedule picks up where it left off until every word is settled.
+# and the schedule (every 20 minutes, longer than the 10-minute pause Wikimedia asks for) picks up where it left off until every word is settled.
 name: Build rules data
 
 on:
@@ -9,7 +9,7 @@ on:
     branches: [main]
     paths: ["index.html", "tools/build_rules.py", ".github/workflows/rules.yml"]
   schedule:
-    - cron: "23 * * * *"
+    - cron: "8,28,48 * * * *"
   workflow_dispatch:
 
 permissions:

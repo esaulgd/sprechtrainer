@@ -179,6 +179,51 @@ section.view{padding:6px 0 40px}
 .btn.ghost{background:none;color:var(--ink);border:1px solid var(--line)}
 .btnrow{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
 
+/* tabs badges, rules module */
+.tbadge{display:inline-block;min-width:18px;margin-left:5px;padding:0 5px;border-radius:999px;background:var(--accent);color:#fff;font-size:11px;line-height:18px;font-weight:800;vertical-align:.12em;font-variant-numeric:tabular-nums}
+.tbadge.dot{min-width:8px;width:8px;height:8px;padding:0;margin-left:4px;vertical-align:.35em;line-height:0;font-size:0}
+nav.tabs button{white-space:nowrap}
+.rhead p{margin-bottom:12px}
+.rpath{list-style:none;margin:14px 0 0;padding:0;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.rpath li{display:grid;grid-template-columns:30px 1fr auto;gap:10px;align-items:center;padding:11px 14px;border-top:1px solid var(--line)}
+.rpath li:first-child{border-top:0}
+.rpath .num{width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px;background:var(--line);color:var(--muted)}
+.rpath li.started .num{background:var(--accent);color:#fff}
+.rpath li.known .num{background:var(--good);color:#fff}
+.rpath li.locked{color:var(--muted)}
+.rpath b{display:block;font-size:15px;line-height:1.25}
+.rpath small{font-size:13px;color:var(--muted)}
+.rtitle{font-family:var(--display);font-weight:800;font-size:26px;line-height:1.15;margin:14px 0 10px}
+.rlesson{font-size:16px}
+.rlesson i{font-style:normal;font-weight:700;color:var(--accent)}
+.rex{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.rex .src{font-size:16px;padding:7px 14px}
+.rex .pairrow{display:flex;gap:8px;width:100%;justify-content:center}
+.rex .pairrow .src{flex:1;justify-content:center}
+.rex .src em{font-style:normal;font-size:11px;color:var(--muted);font-weight:600}
+.hl{color:var(--accent);background:var(--accent-soft);border-radius:8px;padding:0 .06em}
+.hl.u{color:inherit;background:none;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:4px;text-underline-offset:6px}
+.ipa .tv{color:var(--accent);background:var(--accent-soft);border-radius:6px;padding:0 2px}
+.rverdict{text-align:center;font-size:15px;margin:2px 0 0}
+.rverdict b{color:var(--accent)}
+.rq-ask{text-align:center;font-weight:700;color:var(--muted);margin:22px 0 10px}
+.rq-play{display:flex;align-items:center;justify-content:center;width:88px;height:88px;margin:0 auto;border-radius:50%;border:0;background:var(--ink);color:var(--bg);cursor:pointer}
+.rq-play svg{width:38px;height:38px}
+.rq-play.playing{outline:4px solid var(--accent);outline-offset:3px}
+.rq-choices{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+.rq-choices button{border:2px solid var(--line);background:var(--surface);border-radius:14px;padding:14px 8px;font-family:var(--display);font-weight:800;font-size:24px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px}
+.rq-choices button small{font-family:var(--body);font-size:12px;font-weight:600;color:var(--muted)}
+.rq-choices button.right{border-color:var(--good);background:var(--good-soft)}
+.rq-choices button.wrong{border-color:var(--accent);background:var(--accent-soft)}
+.rq-result{text-align:center;font-size:15px;min-height:24px;margin:14px 0 0}
+.refseg{margin-top:14px;align-self:flex-start;display:inline-flex}
+.rref{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-top:12px}
+.rref h3{font-family:var(--display);font-weight:600;font-size:18px;margin:0 0 6px;display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.rref h3 .pill{font-family:var(--body)}
+.rref .rlesson{font-size:15px}
+.rref .rex{justify-content:flex-start;margin-top:10px}
+.rref .rex .src{font-size:14px;padding:5px 11px}
+
 /* words */
 .wsum{display:flex;gap:16px;margin:14px 0 0;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
 .wsum b{color:var(--ink)}
@@ -230,16 +275,16 @@ input[type=checkbox]{width:20px;height:20px;accent-color:var(--accent)}
   <div class="wrap">
     <div class="titlebar">
       <h1>Sprech<span>trainer</span> <small class="ver" id="ver"></small></h1>
-      <div class="counts" aria-label="Cards left today">
+      <div class="counts" id="counts" aria-label="Cards left today">
         <span class="c-due" title="Reviews due"><span id="n-due">0</span><small>due</small></span>
         <span class="c-new" title="New cards"><span id="n-new">0</span><small>new</small></span>
         <span class="c-again" title="Cards to repeat"><span id="n-again">0</span><small>again</small></span>
       </div>
     </div>
     <nav class="tabs" role="tablist">
-      <button type="button" role="tab" id="tab-study" aria-selected="true" data-view="study">Study</button>
-      <button type="button" role="tab" id="tab-words" aria-selected="false" data-view="words">Words</button>
-      <button type="button" role="tab" id="tab-sounds" aria-selected="false" data-view="sounds">Sounds</button>
+      <button type="button" role="tab" id="tab-study" aria-selected="true" data-view="study">Words<span class="tbadge" id="tb-study" hidden></span></button>
+      <button type="button" role="tab" id="tab-rules" aria-selected="false" data-view="rules">Rules<span class="tbadge" id="tb-rules" hidden></span></button>
+      <button type="button" role="tab" id="tab-ref" aria-selected="false" data-view="ref">Reference</button>
       <button type="button" role="tab" id="tab-settings" aria-selected="false" data-view="settings">Settings</button>
     </nav>
   </div>
@@ -309,16 +354,103 @@ input[type=checkbox]{width:20px;height:20px;accent-color:var(--accent)}
     </div>
   </section>
 
-  <!-- WORDS -->
-  <section class="view" id="view-words" hidden>
-    <div class="wsum" id="wsum"></div>
-    <div id="wlist"></div>
+  <!-- RULES -->
+  <section class="view" id="view-rules" hidden>
+    <div id="rules-home">
+      <div class="panel rhead">
+        <h2 id="rh-title">Spelling rules</h2>
+        <p class="status" id="rh-text"></p>
+        <div class="btnrow" style="justify-content:flex-start">
+          <button type="button" class="btn" id="rh-review" hidden>Review</button>
+          <button type="button" class="btn" id="rh-new" hidden>New rule</button>
+          <button type="button" class="danger" id="rh-force" hidden>Start the next rule anyway</button>
+        </div>
+      </div>
+      <ol class="rpath" id="rpath"></ol>
+    </div>
+
+    <div class="card" id="r-lesson" hidden>
+      <div class="meta"><span>New rule</span><span class="badge" id="rl-step"></span></div>
+      <h2 class="rtitle" id="rl-title"></h2>
+      <div class="rlesson" id="rl-text"></div>
+      <p class="ratehead" id="rl-exhead">Examples: tap to hear</p>
+      <div class="rex" id="rl-ex"></div>
+      <button type="button" class="next" id="rl-start">Start practising</button>
+      <button type="button" class="listenfirst" id="rl-back">Back to the rules</button>
+    </div>
+
+    <div class="card" id="r-quiz" hidden>
+      <div class="meta"><span id="rq-rule"></span><span class="badge" id="rq-step"></span></div>
+      <p class="rq-ask">Which word do you hear?</p>
+      <button type="button" class="rq-play" id="rq-play" aria-label="Play the word again">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
+      <div class="rq-choices" id="rq-choices"></div>
+      <p class="rq-result" id="rq-result" aria-live="polite"></p>
+      <button type="button" class="next" id="rq-next" disabled>Next</button>
+    </div>
+
+    <div class="card" id="r-card" hidden>
+      <div class="meta"><span id="rc-rule"></span><span class="badge" id="rc-step"></span></div>
+      <p class="prompt" id="rc-word" lang="de"></p>
+      <p class="ipa" id="rc-ipa" hidden></p>
+      <p class="phtip" id="rc-tip" hidden></p>
+      <p class="meaning" id="rc-meaning" style="margin-top:6px"></p>
+      <div class="recrow">
+        <button type="button" class="rec" id="r-rec" aria-label="Record your pronunciation">
+          <svg class="mic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-3.08A7 7 0 0 0 19 11h-2z"/></svg>
+          <svg class="stop" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>
+        </button>
+        <div class="recstatus" id="r-recstatus" aria-live="polite">Read it aloud, then tap to record</div>
+      </div>
+      <div class="plays">
+        <button type="button" class="pbtn" id="r-play-me" disabled>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Me</button>
+        <button type="button" class="pbtn compare" id="r-play-compare" disabled>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 7h10v3l4-4-4-4v3H5v6h2V7zm10 10H7v-3l-4 4 4 4v-3h12v-6h-2v4z"/></svg><span id="r-cmp-label">Compare</span></button>
+      </div>
+      <div class="sources" id="r-sources" aria-label="Model recordings"></div>
+      <button type="button" class="listenfirst" id="r-listen-first">Can't speak right now? Listen to the model first</button>
+      <p class="ratehead">How was the vowel length?</p>
+      <div class="rates" id="r-rates">
+        <button type="button" class="rate" data-r="1" aria-pressed="false"><b>1</b><span>Wrong</span></button>
+        <button type="button" class="rate" data-r="2" aria-pressed="false"><b>2</b><span>Unsure</span></button>
+        <button type="button" class="rate" data-r="3" aria-pressed="false"><b>3</b><span>OK</span></button>
+        <button type="button" class="rate" data-r="4" aria-pressed="false"><b>4</b><span>Good</span></button>
+        <button type="button" class="rate" data-r="5" aria-pressed="false"><b>5</b><span>Native</span></button>
+      </div>
+      <p class="rubric" id="r-rubric"></p>
+      <button type="button" class="next" id="r-next" disabled>Next word</button>
+    </div>
+
+    <div class="card done" id="r-done" hidden>
+      <h2 id="rd-title">Gut gemacht!</h2>
+      <p id="rd-text"></p>
+      <div class="btnrow">
+        <button type="button" class="btn" id="rd-next">Next rule</button>
+        <button type="button" class="btn ghost" id="rd-home">Back to the rules</button>
+      </div>
+    </div>
   </section>
 
-  <!-- SOUNDS -->
-  <section class="view" id="view-sounds" hidden>
-    <p class="status" style="margin:14px 0 0">The IPA symbols you'll meet in German, compared to Spanish. Tap an example to hear it. IPA is from Wiktionary.</p>
-    <div id="sounds-list"></div>
+  <!-- REFERENCE -->
+  <section class="view" id="view-ref" hidden>
+    <div class="seg refseg" role="group" aria-label="Reference">
+      <button type="button" data-ref="list" aria-pressed="true">Word list</button>
+      <button type="button" data-ref="rules" aria-pressed="false">Rules</button>
+      <button type="button" data-ref="sounds" aria-pressed="false">Sounds</button>
+    </div>
+    <div id="ref-list">
+      <div class="wsum" id="wsum"></div>
+      <div id="wlist"></div>
+    </div>
+    <div id="ref-rules" hidden>
+      <p class="status" style="margin:14px 0 0">The spelling rules the Rules tab teaches, in order. Tap a word to hear it.</p>
+      <div id="rules-ref"></div>
+    </div>
+    <div id="ref-sounds" hidden>
+      <p class="status" style="margin:14px 0 0">The IPA symbols you'll meet in German, compared to Spanish. Tap an example to hear it. IPA is from Wiktionary.</p>
+      <div id="sounds-list"></div>
+    </div>
   </section>
 
   <!-- SETTINGS -->
@@ -392,7 +524,7 @@ input[type=checkbox]{width:20px;height:20px;accent-color:var(--accent)}
 
     <div class="panel">
       <h2>Keyboard shortcuts</h2>
-      <p class="status" style="margin:0">R record · M play me · O play the native or Azure model · C compare · 1–5 rate · Enter next</p>
+      <p class="status" style="margin:0">R record · M play me · O play the native or Azure model · C compare · 1–5 rate · Enter next (Words and Rules)</p>
     </div>
 
     <p class="foot">
@@ -409,7 +541,7 @@ input[type=checkbox]{width:20px;height:20px;accent-color:var(--accent)}
    Compiled to roughly follow Duolingo German Section 1 (units 1–4) and the
    free Memrise German lessons up to "Saying How Long You're Staying".
    The German text is the card's id: fixing a typo resets that card. */
-const APP_VERSION = "0.14";
+const APP_VERSION = "0.15";
 
 const VOCAB_RAW = `Café|hallo|hello
 Café|tschüss|bye
@@ -1114,6 +1246,8 @@ const DEFAULT_STORE = () => ({
   app: "sprechtrainer", version: 1,
   cards: {},
   daily: { day: -1, newDone: 0, extra: 0 },
+  rules: {},                                  // Rules module: schedule per rule, plus words seen
+  rulesDaily: { day: -1, introduced: 0 },
   settings: { newPerDay: 10, autoplay: true, slow: false, trim: true, score: true, scoreUrl: "", scorePass: "" },
   lastBackup: null
 });
@@ -1127,7 +1261,8 @@ function load(){
       if (parsed && parsed.app === "sprechtrainer"){
         store = { ...DEFAULT_STORE(), ...parsed,
           settings: { ...DEFAULT_STORE().settings, ...(parsed.settings || {}) },
-          daily: { ...DEFAULT_STORE().daily, ...(parsed.daily || {}) } };
+          daily: { ...DEFAULT_STORE().daily, ...(parsed.daily || {}) },
+          rules: parsed.rules || {}, rulesDaily: { ...DEFAULT_STORE().rulesDaily, ...(parsed.rulesDaily || {}) } };
       }
     }
   }catch(e){ storageOk = false; }
@@ -1147,7 +1282,7 @@ async function askPersist(){
   renderStoreStatus();
 }
 const isStandalone = () => (window.matchMedia && matchMedia("(display-mode: standalone)").matches) || navigator.standalone === true;
-const hasProgress = () => Object.keys(store.cards).length > 0;
+const hasProgress = () => Object.keys(store.cards).length > 0 || Object.keys(store.rules).length > 0;
 
 /* ==================== SPEECH (model voice) ==================== */
 const synth = window.speechSynthesis;
@@ -1186,6 +1321,13 @@ async function loadModelAudio(){
     const r3 = await fetch("data/ipa.json", { cache: "no-cache" });
     if (r3.ok) ipaCards = (await r3.json()).cards || {};
   }catch(e){}
+  try{
+    const r4 = await fetch("data/rules.json", { cache: "no-cache" });
+    if (r4.ok) rulesData = await r4.json();
+  }catch(e){}
+  rulesDataLoaded = true;
+  if (!document.getElementById("view-rules").hidden && !rcur) rulesHome();
+  updateTabBadges();
   if (cur && cur.revealed) renderIpa();
   await loadScoreBaseline();
   renderCredits();
@@ -1246,10 +1388,14 @@ function renderCredits(){
   for (const [card, n] of Object.entries(nativeCards))
     for (const id of ["german", "swiss", "austrian"]) if (n[id])
       rows.push(`<li>${n.word} (${SOURCE_LABEL[id]}): ${n[id].artist}, <a href="${n[id].page}">${n[id].license}</a></li>`);
+  let rn = 0;
+  for (const [w, d] of Object.entries((rulesData && rulesData.words) || {})) if (d.native){
+    rn++; rows.push(`<li>${w} (Rules, ${SOURCE_LABEL[d.native.origin] || "Native"}): ${d.native.artist}, <a href="${d.native.page}">${d.native.license}</a></li>`);
+  }
   list.innerHTML = rows.join("");
   const c = Object.keys(nativeCards).length;
-  document.getElementById("native-summary").textContent = c
-    ? `${c} cards have a recording by a native speaker from Wiktionary / Wikimedia Commons, used under these licenses:`
+  document.getElementById("native-summary").textContent = c || rn
+    ? `${c} cards and ${rn} rule words have a recording by a native speaker from Wiktionary / Wikimedia Commons, used under these licenses:`
     : "No native recordings loaded yet.";
 }
 function preloadModel(text){
@@ -1304,8 +1450,11 @@ function pickMime(){
 }
 const canRecord = () => !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder);
 
-async function startRecording(){
+/* ctx: { btn, status(text, isError), owner() (what the take belongs to), onTake(result) }.
+   The Words module uses WORDS_REC; the Rules module passes its own. */
+async function startRecording(ctx = WORDS_REC){
   stopPlayback();
+  const setRecStatus = ctx.status, recBtn = ctx.btn();
   if (!canRecord()){ setRecStatus("Recording isn't supported here. Open the app in Safari or Chrome over https.", true); return; }
   try{
     recStream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } });
@@ -1328,20 +1477,11 @@ async function startRecording(){
     const blob = new Blob(chunks, { type: (mediaRec && mediaRec.mimeType) || mime || "audio/webm" });
     mediaRec = null;
     if (!blob.size){ setRecStatus("Nothing was recorded. Try again.", true); return; }
-    const forCard = cur;
+    const owner = ctx.owner();
     setRecStatus("Processing…");
-    prepareRecording(blob).then(({ playable, trimmed, silent, pcm, sr }) => {
-      if (cur !== forCard) return;           // moved on to another card meanwhile
-      if (myUrl) URL.revokeObjectURL(myUrl);
-      myUrl = URL.createObjectURL(playable);
-      myAudio = new Audio(myUrl);
-      cur.recorded = (cur.recorded || 0) + 1;
-      const take = cur.recorded > 1 ? `Take ${cur.recorded}. ` : "";
-      if (silent) setRecStatus(`${take}That sounded silent. Check your mic, or tap to try again.`, true);
-      else setRecStatus(`${take}${trimmed ? "Silence trimmed. " : ""}Tap the mic to try again.`);
-      unlockPlays();
-      if (store.settings.autoplay) runSeq(["me", autoSource(cur.card)]);
-      if (scoringOn() && pcm && !silent) scoreTake(pcm, sr, forCard);
+    prepareRecording(blob).then(res => {
+      if (ctx.owner() !== owner) return;     // moved on to another card meanwhile
+      ctx.onTake(res);
     });
   };
   mediaRec.start();
@@ -1354,6 +1494,20 @@ async function startRecording(){
     if (Date.now() - recStart >= MAX_REC_MS) stopRecording();
   };
   tick(); recTimer = setInterval(tick, 100);
+}
+/* What the Words module does with a finished take. */
+function onWordsTake({ playable, trimmed, silent, pcm, sr }){
+      const forCard = cur;
+      if (myUrl) URL.revokeObjectURL(myUrl);
+      myUrl = URL.createObjectURL(playable);
+      myAudio = new Audio(myUrl);
+      cur.recorded = (cur.recorded || 0) + 1;
+      const take = cur.recorded > 1 ? `Take ${cur.recorded}. ` : "";
+      if (silent) setRecStatus(`${take}That sounded silent. Check your mic, or tap to try again.`, true);
+      else setRecStatus(`${take}${trimmed ? "Silence trimmed. " : ""}Tap the mic to try again.`);
+      unlockPlays();
+      if (store.settings.autoplay) runSeq(["me", autoSource(cur.card)]);
+      if (scoringOn() && pcm && !silent) scoreTake(pcm, sr, forCard);
 }
 /* Decode the recording, cut the silence before and after speech, and re-encode as WAV.
    If anything fails, the original recording is used unchanged. */
@@ -1491,7 +1645,7 @@ function abortRecording(){
   mediaRec = null;
   if (recStream){ recStream.getTracks().forEach(t => t.stop()); recStream = null; }
   clearInterval(recTimer);
-  recBtn.classList.remove("on");
+  document.querySelectorAll(".rec.on").forEach(b => b.classList.remove("on"));
 }
 
 /* ==================== PLAYBACK ==================== */
@@ -1499,27 +1653,27 @@ let playId = 0;
 function stopPlayback(){
   playId++;
   try{ synth && synth.cancel(); }catch(e){}
-  if (myAudio){ try{ myAudio.pause(); myAudio.currentTime = 0; }catch(e){} }
+  for (const a of [myAudio, rMyAudio]) if (a){ try{ a.pause(); a.currentTime = 0; }catch(e){} }
   try{ modelEl.pause(); }catch(e){}
   try{ nativeEl.pause(); }catch(e){}
-  document.querySelectorAll(".pbtn.playing, .src.playing").forEach(b => b.classList.remove("playing"));
+  document.querySelectorAll(".pbtn.playing, .src.playing, .rq-play.playing").forEach(b => b.classList.remove("playing"));
 }
-function playMe(){
+function playMe(a = myAudio){
   return new Promise(resolve => {
-    if (!myAudio){ resolve(); return; }
+    if (!a){ resolve(); return; }
     try{
-      myAudio.currentTime = 0;
+      a.currentTime = 0;
       let done = false;
       const finish = () => { if (!done){ done = true; resolve(); } };
-      myAudio.onended = finish; myAudio.onerror = finish;
-      const p = myAudio.play();
+      a.onended = finish; a.onerror = finish;
+      const p = a.play();
       if (p && p.catch) p.catch(finish);
     }catch(e){ resolve(); }
   });
 }
 const wait = ms => new Promise(r => setTimeout(r, ms));
 /* ---- Model sources: native German / Swiss / Austrian (Wiktionary), Azure, Phone ---- */
-const SOURCE_LABEL = { german: "German", swiss: "Swiss", austrian: "Austrian", azure: "Azure", phone: "Phone" };
+const SOURCE_LABEL = { german: "German", swiss: "Swiss", austrian: "Austrian", other: "Native", azure: "Azure", phone: "Phone" };
 function sourcesFor(card){
   const n = nativeCards[card.de] || {}, list = [];
   for (const id of ["german", "swiss", "austrian"]) if (n[id]) list.push(id);
@@ -1792,6 +1946,421 @@ function updateCounts(){
   document.getElementById("n-due").textContent = due;
   document.getElementById("n-new").textContent = fresh;
   document.getElementById("n-again").textContent = again;
+  updateTabBadges();
+}
+function updateTabBadges(){
+  const left = queue.length;
+  const tw = document.getElementById("tb-study");
+  tw.hidden = !left; tw.textContent = left;
+  const due = dueRules().length, ns = newRuleStatus();
+  const tr = document.getElementById("tb-rules");
+  tr.hidden = !(due || (ns.rule && ns.ready));
+  tr.textContent = due || ""; tr.classList.toggle("dot", !due);
+  tr.title = due ? `${due} rule${due === 1 ? "" : "s"} due` : "A new rule is ready";
+}
+
+/* ==================== RULES MODULE ====================
+   Its own deck: one schedule entry per rule (same rating → interval logic as the words).
+   A review round = 3 words the learner hasn't seen recently (4 questions for the hearing rule).
+   New rules unlock one at a time: at most one per day, and only once every started rule
+   has an interval of RULE_NEW_GAP days or more (it's holding). */
+let rulesData = { words: {} }, rulesDataLoaded = false;
+const RULE_NEW_GAP = 3;      // days
+const RULE_HIDE_IV = 7;      // from this interval on, the rule's letters stay hidden until you've spoken
+const ROUND_WORDS = 3, ROUND_QUIZ = 4;
+const RULE_RUBRIC = {
+  1: "Wrong length.",
+  2: "Not sure, or it wobbled.",
+  3: "Right length, but the vowel sounded off.",
+  4: "Right length, one small slip.",
+  5: "Sounds like the native."
+};
+let rcur = null;   // { rule, isNew, items, i, scores, item, recorded, revealed, rating, last }
+let rMyUrl = null, rMyAudio = null;
+
+const ruleById = id => RULES.find(r => r.id === id);
+const wordData = w => (rulesData && rulesData.words && rulesData.words[w]) || null;
+function usableWords(rule){ return (RULE_WORDS[rule.id] || []).filter(w => wordData(w.word)); }
+function usablePairs(){ return RULE_PAIRS.filter(p => wordData(p.long) && wordData(p.short)); }
+function ruleReady(rule){ return rule.kind === "hear" ? usablePairs().length >= 4 : usableWords(rule).length >= 4; }
+function startedRules(){ return RULES.filter(r => store.rules[r.id]); }
+function dueRules(){
+  return startedRules().filter(r => store.rules[r.id].due <= today).sort((a, b) => store.rules[a.id].due - store.rules[b.id].due);
+}
+function rulesDayRoll(){
+  rollDay();
+  if (store.rulesDaily.day !== today) store.rulesDaily = { day: today, introduced: 0 };
+}
+/* { rule: next locked rule or null, ready, why: "today" | "weak" | "data", weak: [rules] } */
+function newRuleStatus(){
+  const rule = RULES.find(r => !store.rules[r.id]);
+  if (!rule) return { rule: null };
+  if (!rulesDataLoaded || !ruleReady(rule)) return { rule, ready: false, why: "data" };
+  const weak = startedRules().filter(r => store.rules[r.id].iv < RULE_NEW_GAP);
+  if (weak.length) return { rule, ready: false, why: "weak", weak };
+  if (store.rulesDaily.day === today && store.rulesDaily.introduced >= 1) return { rule, ready: false, why: "today" };
+  return { rule, ready: true };
+}
+
+/* the word with the rule's letters marked; underline only (no colour) once the rule is well known */
+function ruleWordHtml(w, style){
+  if (style === "none") return w.word;
+  return `${w.pre}<span class="hl${style === "u" ? " u" : ""}">${w.hl}</span>${w.post}`;
+}
+/* IPA with the stressed vowel marked; returns { html, sym } */
+const IPA_VOWEL = new Set([..."aeiouyɛɪʊɔʏœøəɐæɑɒ"]);
+function ruleIpa(ipa){
+  const toks = tokenizeIpa(ipa);
+  const st = toks.findIndex(t => t.sym === "ˈ");
+  let ti = -1;
+  for (let i = st < 0 ? 0 : st + 1; i < toks.length; i++){
+    if (!toks[i].mark && !toks[i].space && IPA_VOWEL.has(toks[i].sym.normalize("NFD")[0])){ ti = i; break; }
+  }
+  const html = toks.map((t, i) => t.space ? " " : `<span${i === ti ? ` class="tv"` : ""}>${t.sym}</span>`).join("");
+  return { html: `<span class="br">[</span>${html}<span class="br">]</span>`, sym: ti >= 0 ? toks[ti].sym : null };
+}
+/* audio sources for a rule word: native first, then Azure, then the phone's voice */
+function wordSources(word){
+  const d = wordData(word) || {}, out = [];
+  if (d.native) out.push({ id: d.native.origin, url: "audio/" + d.native.file, title: `Native speaker (${d.native.artist}, ${d.native.license})` });
+  if (d.azure) out.push({ id: "azure", url: "audio/" + d.azure, title: "Azure neural voice" });
+  if (!out.length && synth) out.push({ id: "phone", url: null, title: "Your phone's built-in voice" });
+  return out;
+}
+function playWordSource(word, src){
+  if (!src) return Promise.resolve();
+  if (!src.url) return speakDevice(word);
+  return playFileOn(src.id === "azure" ? modelEl : nativeEl, src.url);
+}
+const playWord = word => playWordSource(word, wordSources(word)[0]);
+function wordChip(w, style, label){
+  const b = document.createElement("button");
+  b.type = "button"; b.className = "src"; b.lang = "de";
+  b.innerHTML = `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>${typeof w === "string" ? w : ruleWordHtml(w, style)}</span>${label ? ` <em>${label}</em>` : ""}`;
+  b.onclick = async () => { stopPlayback(); const id = ++playId; b.classList.add("playing"); await playWord(typeof w === "string" ? w : w.word); if (id === playId) b.classList.remove("playing"); };
+  return b;
+}
+function shuffle(a){ for (let i = a.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+/* never-seen first, then the ones seen longest ago */
+function pickFresh(list, keyOf, seen, n){
+  return shuffle([...list]).sort((a, b) => (seen[keyOf(a)] ?? -1e9) - (seen[keyOf(b)] ?? -1e9)).slice(0, n);
+}
+function showRulePane(id){
+  for (const k of ["rules-home", "r-lesson", "r-quiz", "r-card", "r-done"]) document.getElementById(k).hidden = k !== id;
+  window.scrollTo(0, 0);
+}
+
+/* ---- home: progress path, review / new-rule buttons ---- */
+function rulesHome(){
+  abortRecording(); stopPlayback();
+  rcur = null;
+  rulesDayRoll();
+  showRulePane("rules-home");
+  const due = dueRules(), ns = newRuleStatus();
+  const txt = document.getElementById("rh-text"), rev = document.getElementById("rh-review"),
+        nw = document.getElementById("rh-new"), force = document.getElementById("rh-force");
+  rev.hidden = !due.length;
+  rev.textContent = `Review ${due.length} rule${due.length === 1 ? "" : "s"}`;
+  nw.hidden = !(ns.rule && ns.ready);
+  if (ns.rule) nw.textContent = `New rule: ${ns.rule.title}`;
+  force.hidden = !(ns.rule && !ns.ready && ns.why !== "data");
+  const parts = [];
+  if (!startedRules().length) parts.push("Learn how German spelling tells you the sound, one rule at a time. Each rule has its own review schedule, separate from the words.");
+  if (due.length) parts.push(`${due.length} rule${due.length === 1 ? " is" : "s are"} due for review.`);
+  else if (startedRules().length) parts.push("No rules due right now.");
+  if (ns.rule && !ns.ready){
+    if (ns.why === "data") parts.push(rulesDataLoaded ? "The recordings for the next rule are still being prepared." : "Loading the word recordings…");
+    else if (ns.why === "today") parts.push(`Next up: <b>${ns.rule.title}</b>. One new rule a day, so it unlocks tomorrow.`);
+    else parts.push(`Next up: <b>${ns.rule.title}</b>. It unlocks once each rule you know has held for ${RULE_NEW_GAP}+ days between reviews, so after your next good review of: ${ns.weak.map(r => r.title).join(", ")}.`);
+  }
+  if (!ns.rule) parts.push("You've started every rule so far. More rule sets are coming.");
+  txt.innerHTML = parts.join(" ");
+  const path = document.getElementById("rpath");
+  path.innerHTML = "";
+  RULES.forEach((r, i) => {
+    const s = store.rules[r.id];
+    const li = document.createElement("li");
+    let cls = "locked", note = "Locked";
+    if (s){
+      cls = s.iv >= RULE_HIDE_IV ? "known" : "started";
+      const d = s.due - today;
+      note = d <= 0 ? "Due now" : d === 1 ? "Review tomorrow" : `Review in ${d} days`;
+    } else if (ns.rule === r) note = ns.ready ? "Ready to start" : "Next";
+    li.className = cls;
+    li.innerHTML = `<span class="num">${i + 1}</span><span><b>${r.title}</b><small>${r.short}</small></span><span class="pill ${s ? (s.due <= today ? "due" : "later") : "new"}">${note}</span>`;
+    path.appendChild(li);
+  });
+  updateTabBadges();
+}
+
+/* ---- lesson for a new rule ---- */
+function startLesson(rule){
+  stopPlayback();
+  rcur = { rule, isNew: true };
+  showRulePane("r-lesson");
+  document.getElementById("rl-title").textContent = rule.title;
+  document.getElementById("rl-step").textContent = `Rule ${RULES.indexOf(rule) + 1} of ${RULES.length}`;
+  document.getElementById("rl-text").innerHTML = rule.lesson;
+  const ex = document.getElementById("rl-ex");
+  ex.innerHTML = "";
+  if (rule.kind === "hear"){
+    document.getElementById("rl-exhead").textContent = "Pairs: tap to hear long, then short";
+    for (const p of usablePairs().slice(0, 4)){
+      const row = document.createElement("div"); row.className = "pairrow";
+      row.append(wordChip(p.long, null, "long"), wordChip(p.short, null, "short"));
+      ex.appendChild(row);
+    }
+  } else {
+    document.getElementById("rl-exhead").textContent = "Examples: tap to hear";
+    for (const w of usableWords(rule).slice(0, 4)) ex.appendChild(wordChip(w, "hl"));
+  }
+  document.getElementById("rl-start").textContent = rule.kind === "hear" ? "Start the listening quiz" : "Start practising";
+}
+
+/* ---- a review round ---- */
+function startRound(rule, isNew){
+  rulesDayRoll();
+  const seen = (store.rules[rule.id] && store.rules[rule.id].seen) || {};
+  const items = rule.kind === "hear"
+    ? pickFresh(usablePairs(), p => p.long, seen, ROUND_QUIZ)
+    : pickFresh(usableWords(rule), w => w.word, seen, ROUND_WORDS);
+  rcur = { rule, isNew: !!isNew, items, i: 0, scores: [] };
+  showItem();
+}
+function showItem(){
+  abortRecording(); stopPlayback();
+  if (rMyUrl){ URL.revokeObjectURL(rMyUrl); rMyUrl = null; rMyAudio = null; }
+  const { rule, items, i } = rcur;
+  const step = `${i + 1} of ${items.length}`;
+  if (rule.kind === "hear") return showQuiz(items[i], step);
+  const w = items[i];
+  rcur.item = w; rcur.recorded = 0; rcur.revealed = false; rcur.rating = 0; rcur.last = null;
+  showRulePane("r-card");
+  document.getElementById("rc-rule").textContent = rule.title;
+  document.getElementById("rc-step").textContent = (rcur.isNew ? "New · " : "") + step;
+  rcur.style = hlStyle(rule);
+  const wEl = document.getElementById("rc-word");
+  wEl.innerHTML = ruleWordHtml(w, rcur.style === "hidden" ? "none" : "hl");
+  ["rc-ipa", "rc-tip"].forEach(id => document.getElementById(id).hidden = true);
+  document.getElementById("rc-meaning").textContent = "";
+  setRStatus(rcur.style === "hidden" ? "Read it aloud, then tap to record. Watch the vowel length." : "Read it aloud, then tap to record");
+  document.getElementById("r-rec").setAttribute("aria-label", "Record your pronunciation");
+  ["r-play-me", "r-play-compare"].forEach(id => document.getElementById(id).disabled = true);
+  renderRSources();
+  document.getElementById("r-listen-first").hidden = false;
+  rRateBtns.forEach(b => b.setAttribute("aria-pressed", "false"));
+  document.getElementById("r-rubric").textContent = "";
+  const nx = document.getElementById("r-next");
+  nx.disabled = true;
+  nx.textContent = i === items.length - 1 ? "Finish the round" : "Next word";
+}
+/* letters highlighted before speaking while the rule is new; hidden until afterwards once it's well known */
+function hlStyle(rule){
+  const s = store.rules[rule.id];
+  return s && s.iv >= RULE_HIDE_IV ? "hidden" : "shown";
+}
+function renderRSources(){
+  const box = document.getElementById("r-sources");
+  box.innerHTML = "";
+  for (const src of wordSources(rcur.item.word)){
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "src"; b.dataset.src = src.id; b.disabled = !rcur.revealed; b.title = src.title;
+    b.innerHTML = `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>${SOURCE_LABEL[src.id] || src.id}`;
+    b.onclick = () => rRunSeq([src.id]);
+    box.appendChild(b);
+  }
+  rMarkLast();
+}
+function rAutoSource(){ const s = wordSources(rcur.item.word)[0]; return s ? s.id : null; }
+function rMarkLast(){
+  const last = rcur.last || rAutoSource();
+  document.querySelectorAll("#r-sources .src").forEach(b => b.classList.toggle("last", b.dataset.src === last));
+  document.getElementById("r-cmp-label").textContent = last ? `Compare with ${SOURCE_LABEL[last] || last}` : "Compare";
+}
+async function rRunSeq(steps){
+  stopPlayback();
+  const id = ++playId;
+  for (let i = 0; i < steps.length; i++){
+    if (id !== playId || !rcur || !rcur.item) return;
+    const step = steps[i];
+    if (!step) continue;
+    const btn = step === "me" ? document.getElementById("r-play-me") : document.querySelector(`#r-sources .src[data-src="${step}"]`);
+    if (step !== "me"){ rcur.last = step; rMarkLast(); }
+    if (btn) btn.classList.add("playing");
+    if (step === "me") await playMe(rMyAudio);
+    else await playWordSource(rcur.item.word, wordSources(rcur.item.word).find(s => s.id === step));
+    if (btn) btn.classList.remove("playing");
+    if (id !== playId) return;
+    if (i < steps.length - 1) await wait(500);
+  }
+}
+/* after the first take (or "listen first"): show the letters, IPA, the vowel and the meaning */
+function rReveal(){
+  if (!rcur || !rcur.item) return;
+  rcur.revealed = true;
+  const w = rcur.item, d = wordData(w.word) || {};
+  document.getElementById("rc-word").innerHTML = ruleWordHtml(w, "hl");
+  const ipaEl = document.getElementById("rc-ipa"), tip = document.getElementById("rc-tip");
+  if (d.ipa){
+    const r = ruleIpa(d.ipa);
+    ipaEl.innerHTML = r.html; ipaEl.hidden = false;
+    const info = r.sym && ipaInfo(r.sym);
+    const long = /ː/.test(r.sym || "");
+    tip.innerHTML = `<b>${long ? "Long" : "Short"} vowel</b>${info ? ` · [${r.sym}] ${info.name}: ${info.tip}` : ""}`;
+    tip.hidden = false;
+  }
+  document.getElementById("rc-meaning").textContent = w.en;
+  document.querySelectorAll("#r-sources .src").forEach(b => b.disabled = false);
+  document.getElementById("r-play-me").disabled = !rMyAudio;
+  document.getElementById("r-play-compare").disabled = !rMyAudio;
+  document.getElementById("r-listen-first").hidden = true;
+}
+function onRuleTake({ playable, trimmed, silent }){
+  if (rMyUrl) URL.revokeObjectURL(rMyUrl);
+  rMyUrl = URL.createObjectURL(playable);
+  rMyAudio = new Audio(rMyUrl);
+  rcur.recorded++;
+  const take = rcur.recorded > 1 ? `Take ${rcur.recorded}. ` : "";
+  if (silent) setRStatus(`${take}That sounded silent. Check your mic, or tap to try again.`, true);
+  else setRStatus(`${take}${trimmed ? "Silence trimmed. " : ""}Tap the mic to try again.`);
+  rReveal();
+  if (store.settings.autoplay) rRunSeq(["me", rAutoSource()]);
+}
+function setRStatus(t, err){
+  const el = document.getElementById("r-recstatus");
+  el.textContent = t; el.classList.toggle("err", !!err);
+}
+function rRate(r){
+  if (!rcur || !rcur.item) return;
+  rcur.rating = r;
+  rRateBtns.forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.r === r)));
+  document.getElementById("r-rubric").textContent = RULE_RUBRIC[r];
+  if (!rcur.revealed) rReveal();
+  document.getElementById("r-next").disabled = false;
+}
+function rNext(){
+  if (!rcur) return;
+  if (rcur.rule.kind === "hear"){ if (rcur.answered === undefined) return; rcur.scores.push(rcur.answered ? 5 : 1); }
+  else { if (!rcur.rating) return; rcur.scores.push(rcur.rating); }
+  rcur.i++;
+  if (rcur.i < rcur.items.length) showItem(); else finishRound();
+}
+
+/* ---- the hearing quiz ---- */
+function showQuiz(pair, step){
+  rcur.item = null; rcur.pair = pair; rcur.answered = undefined;
+  rcur.target = Math.random() < 0.5 ? "long" : "short";
+  showRulePane("r-quiz");
+  document.getElementById("rq-rule").textContent = rcur.rule.title;
+  document.getElementById("rq-step").textContent = (rcur.isNew ? "New · " : "") + step;
+  const box = document.getElementById("rq-choices");
+  box.innerHTML = "";
+  for (const kind of ["long", "short"]){
+    const b = document.createElement("button");
+    b.type = "button"; b.dataset.kind = kind; b.lang = "de";
+    b.innerHTML = `${pair[kind]}<small></small>`;
+    b.onclick = () => answerQuiz(kind);
+    box.appendChild(b);
+  }
+  document.getElementById("rq-result").textContent = "";
+  const nx = document.getElementById("rq-next");
+  nx.disabled = true;
+  nx.textContent = rcur.i === rcur.items.length - 1 ? "Finish the round" : "Next";
+  playQuiz();
+}
+async function playQuiz(){
+  stopPlayback();
+  const id = ++playId, btn = document.getElementById("rq-play");
+  btn.classList.add("playing");
+  await playWord(rcur.pair[rcur.target]);
+  if (id === playId) btn.classList.remove("playing");
+}
+function answerQuiz(kind){
+  if (rcur.answered !== undefined){ stopPlayback(); playWord(rcur.pair[kind]); return; }   // after answering, tap to compare
+  rcur.answered = kind === rcur.target;
+  const p = rcur.pair;
+  document.querySelectorAll("#rq-choices button").forEach(b => {
+    const k = b.dataset.kind;
+    b.querySelector("small").textContent = `${k} · ${k === "long" ? p.longEn : p.shortEn} · tap to hear`;
+    b.classList.toggle("right", k === rcur.target);
+    b.classList.toggle("wrong", k === kind && !rcur.answered);
+  });
+  document.getElementById("rq-result").innerHTML = rcur.answered
+    ? `<b style="color:var(--good)">Right.</b> That was <b>${p[rcur.target]}</b>, with a ${rcur.target} vowel.`
+    : `<b style="color:var(--accent)">Not quite.</b> That was <b>${p[rcur.target]}</b>, with a ${rcur.target} vowel. Tap both to compare.`;
+  document.getElementById("rq-next").disabled = false;
+}
+
+/* ---- end of a round: one rating for the rule ---- */
+function roundRating(scores, quiz){
+  if (quiz){
+    const right = scores.filter(s => s === 5).length, n = scores.length;
+    return right === n ? 5 : right === n - 1 ? 4 : right * 2 >= n ? 2 : 1;
+  }
+  const avg = scores.reduce((a, b) => a + b, 0) / scores.length;
+  let r = Math.round(avg);
+  if (scores.some(s => s === 1)) r = Math.min(r, 2);
+  return Math.max(1, Math.min(5, r));
+}
+function finishRound(){
+  abortRecording(); stopPlayback();
+  rulesDayRoll();
+  const { rule, isNew, items, scores } = rcur;
+  const quiz = rule.kind === "hear";
+  const rating = roundRating(scores, quiz);
+  const prev = store.rules[rule.id];
+  const res = schedule(prev && { iv: prev.iv, ease: prev.ease, reps: prev.reps, lapses: prev.lapses, due: prev.due, last: prev.last },
+                       rating, today, !!(prev && prev.iv === 0));
+  const seen = { ...((prev && prev.seen) || {}) };
+  for (const it of items) seen[quiz ? it.long : it.word] = today;
+  store.rules[rule.id] = { ...res.state, seen };
+  if (isNew && !prev) store.rulesDaily.introduced++;
+  save();
+  if (persisted === null) askPersist();
+  updateBanner();
+  rcur = null;
+  showRulePane("r-done");
+  document.getElementById("rd-title").textContent = rating >= 4 ? "Gut gemacht!" : rating === 3 ? "Nicht schlecht!" : "Weiter üben!";
+  const got = quiz ? `${scores.filter(s => s === 5).length} of ${scores.length} heard right` : `average ${(scores.reduce((a, b) => a + b, 0) / scores.length).toFixed(1)}`;
+  document.getElementById("rd-text").innerHTML = `<b>${rule.title}</b>: ${got}, rated ${rating}. ` +
+    (res.again ? "It comes back later today." : `Next review ${fmtInterval(res.state.iv)}.`);
+  const due = dueRules().filter(r => r.id !== rule.id || !res.again);
+  const nb = document.getElementById("rd-next");
+  nb.hidden = !due.length;
+  nb.textContent = `Next due rule: ${due.length ? due[0].title : ""}`;
+  nb.onclick = () => startRound(due[0], false);
+  updateTabBadges();
+}
+
+/* ---- reference: all rules with examples ---- */
+function renderRulesRef(){
+  const box = document.getElementById("rules-ref");
+  box.innerHTML = "";
+  RULES.forEach((r, i) => {
+    const s = store.rules[r.id];
+    const div = document.createElement("div"); div.className = "rref";
+    div.innerHTML = `<h3><span>${i + 1}. ${r.title}</span>${s ? "" : `<span class="pill new">Not started</span>`}</h3><div class="rlesson">${r.lesson}</div><div class="rex"></div>`;
+    const ex = div.querySelector(".rex");
+    if (r.kind === "hear") for (const p of usablePairs().slice(0, 6)){ ex.append(wordChip(p.long, null, "long"), wordChip(p.short, null, "short")); }
+    else for (const w of usableWords(r).slice(0, 8)) ex.appendChild(wordChip(w, "hl"));
+    box.appendChild(div);
+  });
+}
+
+function rulesKey(e){
+  const k = e.key.toLowerCase();
+  if (!document.getElementById("r-card").hidden && rcur && rcur.item){
+    if (k === "r"){ e.preventDefault(); document.getElementById("r-rec").click(); }
+    else if (k === "m" && !document.getElementById("r-play-me").disabled) rRunSeq(["me"]);
+    else if (k === "o" && rcur.revealed) rRunSeq([rcur.last || rAutoSource()]);
+    else if (k === "c" && !document.getElementById("r-play-compare").disabled) document.getElementById("r-play-compare").click();
+    else if (/^[1-5]$/.test(k)) rRate(+k);
+    else if (k === "enter" && !document.getElementById("r-next").disabled && e.target === document.body){ e.preventDefault(); rNext(); }
+  } else if (!document.getElementById("r-quiz").hidden && rcur){
+    if (k === "o" || k === " "){ e.preventDefault(); playQuiz(); }
+    else if (k === "1" || k === "2") answerQuiz(k === "1" ? "long" : "short");
+    else if (k === "enter" && !document.getElementById("rq-next").disabled && e.target === document.body){ e.preventDefault(); rNext(); }
+  }
 }
 
 /* ==================== BACKUP ==================== */
@@ -1809,7 +2378,7 @@ function renderStoreStatus(){
   const n = Object.keys(store.cards).length;
   const d = daysSince(store.lastBackup);
   const parts = [];
-  parts.push(`<b>${n}</b> of ${CARDS.length} cards started.`);
+  parts.push(`<b>${n}</b> of ${CARDS.length} cards and <b>${Object.keys(store.rules).length}</b> of ${RULES.length} rules started.`);
   parts.push(store.lastBackup ? `Last backup: ${d === 0 ? "today" : d === 1 ? "yesterday" : d + " days ago"}.` : `<span class="no">Never backed up.</span>`);
   if (!storageOk) parts.push(`<span class="no">This browser isn't saving progress. Back up after each session.</span>`);
   else if (isStandalone()) parts.push(`<span class="ok">Running from the home screen</span>, so the browser keeps your data.`);
@@ -1865,17 +2434,18 @@ function onRestoreFile(e){
       const data = JSON.parse(reader.result);
       if (!data || data.app !== "sprechtrainer" || typeof data.cards !== "object") throw new Error("bad");
       pendingRestore = data;
-      const n = Object.keys(data.cards).length;
-      msg.innerHTML = `This backup has ${n} started cards${data.exported ? ` (from ${data.exported.slice(0, 10)})` : ""}. It replaces your current progress. <button type="button" class="danger" id="confirm-restore">Restore it</button>`;
+      const n = Object.keys(data.cards).length, nr = Object.keys(data.rules || {}).length;
+      msg.innerHTML = `This backup has ${n} started cards and ${nr} started rule${nr === 1 ? "" : "s"}${data.exported ? ` (from ${data.exported.slice(0, 10)})` : ""}. It replaces your current progress. <button type="button" class="danger" id="confirm-restore">Restore it</button>`;
       document.getElementById("confirm-restore").onclick = () => {
         const keepPass = store.settings.scorePass, keepUrl = store.settings.scoreUrl;
         store = { ...DEFAULT_STORE(), ...pendingRestore,
           settings: { ...DEFAULT_STORE().settings, ...(pendingRestore.settings || {}),
                       scorePass: keepPass, scoreUrl: (pendingRestore.settings && pendingRestore.settings.scoreUrl) || keepUrl },
-          daily: { ...DEFAULT_STORE().daily, ...(pendingRestore.daily || {}) } };
+          daily: { ...DEFAULT_STORE().daily, ...(pendingRestore.daily || {}) },
+          rules: pendingRestore.rules || {}, rulesDaily: { ...DEFAULT_STORE().rulesDaily, ...(pendingRestore.rulesDaily || {}) } };
         delete store.exported;
         pendingRestore = null;
-        save(); applySettings(); renderStoreStatus(); updateBanner(); startSession();
+        save(); applySettings(); renderStoreStatus(); updateBanner(); startSession(); rulesHome();
         msg.textContent = "Progress restored.";
       };
     }catch(err){
@@ -1941,7 +2511,8 @@ function setRecStatus(t, err){
   el.textContent = t; el.classList.toggle("err", !!err);
 }
 
-recBtn.onclick = () => { if (mediaRec && mediaRec.state === "recording") stopRecording(); else startRecording(); };
+const WORDS_REC = { btn: () => recBtn, status: (t, e) => setRecStatus(t, e), owner: () => cur, onTake: onWordsTake };
+recBtn.onclick = () => { if (mediaRec && mediaRec.state === "recording") stopRecording(); else startRecording(WORDS_REC); };
 playMeBtn.onclick = () => runSeq(["me"]);
 playCompareBtn.onclick = () => runSeq(compareSteps());
 document.getElementById("listen-first").onclick = () => { unlockPlays(); runSeq([autoSource(cur.card)]); };
@@ -1993,11 +2564,31 @@ resetBtn.onclick = () => {
   const keep = store.settings;
   store = DEFAULT_STORE(); store.settings = keep;
   save(); resetArmed = false; resetBtn.textContent = "Reset all progress";
-  renderStoreStatus(); updateBanner(); startSession();
+  renderStoreStatus(); updateBanner(); startSession(); rulesHome();
 };
+
+/* rules module wiring */
+const rRateBtns = [...document.querySelectorAll("#r-rates .rate")];
+const RULES_REC = { btn: () => document.getElementById("r-rec"), status: (t, e) => setRStatus(t, e),
+                    owner: () => rcur && rcur.item, onTake: res => onRuleTake(res) };
+document.getElementById("r-rec").onclick = () => { if (mediaRec && mediaRec.state === "recording") stopRecording(); else startRecording(RULES_REC); };
+document.getElementById("r-play-me").onclick = () => rRunSeq(["me"]);
+document.getElementById("r-play-compare").onclick = () => { const s = rcur.last || rAutoSource(); rRunSeq([s, "me", s]); };
+document.getElementById("r-listen-first").onclick = () => { rReveal(); rRunSeq([rAutoSource()]); };
+rRateBtns.forEach(b => b.onclick = () => rRate(+b.dataset.r));
+document.getElementById("r-next").onclick = rNext;
+document.getElementById("rq-next").onclick = rNext;
+document.getElementById("rq-play").onclick = playQuiz;
+document.getElementById("rh-review").onclick = () => { const d = dueRules(); if (d.length) startRound(d[0], false); };
+document.getElementById("rh-new").onclick = () => { const ns = newRuleStatus(); if (ns.rule) startLesson(ns.rule); };
+document.getElementById("rh-force").onclick = () => { const ns = newRuleStatus(); if (ns.rule && ruleReady(ns.rule)) startLesson(ns.rule); };
+document.getElementById("rl-start").onclick = () => startRound(rcur.rule, true);
+document.getElementById("rl-back").onclick = rulesHome;
+document.getElementById("rd-home").onclick = rulesHome;
 
 document.addEventListener("keydown", e => {
   if (e.target && /INPUT|SELECT|TEXTAREA/.test(e.target.tagName)) return;
+  if (!document.getElementById("view-rules").hidden){ rulesKey(e); return; }
   if (document.getElementById("view-study").hidden || !cur) return;
   const k = e.key.toLowerCase();
   if (k === "r"){ e.preventDefault(); recBtn.click(); }
@@ -2009,22 +2600,34 @@ document.addEventListener("keydown", e => {
 });
 
 /* tabs (hash routing) */
-const VIEWS = ["study", "words", "sounds", "settings"];
+const VIEWS = ["study", "rules", "ref", "settings"];
+let refPane = "list";
 function show(view){
+  if (view === "words" || view === "sounds"){ refPane = view === "words" ? "list" : "sounds"; view = "ref"; }   // old links
   if (!VIEWS.includes(view)) view = "study";
   VIEWS.forEach(v => {
     document.getElementById("view-" + v).hidden = v !== view;
     document.getElementById("tab-" + v).setAttribute("aria-selected", String(v === view));
   });
-  if (view !== "study"){ abortRecording(); stopPlayback(); }
-  if (view === "words") renderWords();
-  if (view === "sounds") renderSounds();
+  document.getElementById("counts").style.visibility = view === "study" ? "" : "hidden";
+  abortRecording(); stopPlayback();
+  if (view === "rules" && !rcur) rulesHome();
+  if (view === "ref") showRef(refPane);
   if (view === "settings"){ pickVoice(); renderStoreStatus(); }
 }
 document.querySelectorAll("nav.tabs button").forEach(b => {
   b.onclick = () => { const v = b.dataset.view; show(v); try{ history.replaceState(null, "", "#" + v); }catch(e){} window.scrollTo(0, 0); };
 });
 window.addEventListener("hashchange", () => show(location.hash.slice(1)));
+function showRef(pane){
+  refPane = pane;
+  document.querySelectorAll(".refseg button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.ref === pane)));
+  for (const k of ["list", "rules", "sounds"]) document.getElementById("ref-" + k).hidden = k !== pane;
+  if (pane === "list") renderWords();
+  if (pane === "rules") renderRulesRef();
+  if (pane === "sounds") renderSounds();
+}
+document.querySelectorAll(".refseg button").forEach(b => b.onclick = () => { stopPlayback(); showRef(b.dataset.ref); });
 
 /* release the mic and refresh the day when the app goes to the background / comes back */
 document.addEventListener("visibilitychange", () => {
