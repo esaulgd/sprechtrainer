@@ -1,6 +1,6 @@
 # Rules module word data
 
-271 of 271 words usable. 99 have a native recording, 0 have none on Commons (Azure only), 172 still pending.
+271 of 271 words usable. 105 have a native recording, 0 have none on Commons (Azure only), 166 still pending.
 
 ## Dropped words
 
@@ -108,12 +108,12 @@
 | bog | boːk | german 100 |
 | Bock | bɔk | german 100 |
 | Schoß | ʃoːs | german 97 |
-| schoss | ʃɔs | pending |
-| Floß | floːs | pending |
-| floss | flɔs | pending |
-| rote | ˈʁoːtə | pending |
-| Rotte | ˈʁɔtə | pending |
-| Koma | ˈkoːma | pending |
+| schoss | ʃɔs | german 99 |
+| Floß | floːs | german 99 |
+| floss | flɔs | german 99 |
+| rote | ˈʁoːtə | german 96 |
+| Rotte | ˈʁɔtə | german 94 |
+| Koma | ˈkoːma | german 98 |
 | Komma | ˈkɔma | pending |
 | Ruhm | ʁuːm | pending |
 | Rum | ʁʊm | pending |

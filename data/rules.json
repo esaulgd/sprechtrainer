@@ -1290,27 +1290,81 @@
   },
   "schoss": {
    "ipa": "ʃɔs",
-   "azure": "rules/azure/aa8215f7f8c6.mp3"
+   "azure": "rules/azure/aa8215f7f8c6.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/3a0ade38655c.mp3",
+    "source": "De-schoss.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-schoss.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 99
+   }
   },
   "Floß": {
    "ipa": "floːs",
-   "azure": "rules/azure/9666867e8885.mp3"
+   "azure": "rules/azure/9666867e8885.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/e662d4e12d38.mp3",
+    "source": "De-Floß.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Flo%C3%9F.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 99
+   }
   },
   "floss": {
    "ipa": "flɔs",
-   "azure": "rules/azure/54f68ea60bf7.mp3"
+   "azure": "rules/azure/54f68ea60bf7.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/f4d4ddad4ffb.mp3",
+    "source": "De-floss.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-floss.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 99
+   }
   },
   "rote": {
    "ipa": "ˈʁoːtə",
-   "azure": "rules/azure/588eb2f9cd8b.mp3"
+   "azure": "rules/azure/588eb2f9cd8b.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/c9911228132b.mp3",
+    "source": "De-rote.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-rote.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 96
+   }
   },
   "Rotte": {
    "ipa": "ˈʁɔtə",
-   "azure": "rules/azure/8eac693c0faa.mp3"
+   "azure": "rules/azure/8eac693c0faa.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/16f6895d6ee5.mp3",
+    "source": "De-Rotte.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Rotte.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 94
+   }
   },
   "Koma": {
    "ipa": "ˈkoːma",
-   "azure": "rules/azure/a275296a1097.mp3"
+   "azure": "rules/azure/a275296a1097.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/b05b2ecc7233.mp3",
+    "source": "De-Koma.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Koma.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 98
+   }
   },
   "Komma": {
    "ipa": "ˈkɔma",
