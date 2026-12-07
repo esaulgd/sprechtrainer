@@ -222,6 +222,7 @@ nav.tabs button{white-space:nowrap}
 .rq-word{font-size:22px}
 .rside{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
 .rprac{padding:4px 12px;font-size:13px;border-radius:999px}
+.rq-src{text-align:center;font-size:13px;color:var(--muted);font-weight:600;margin:8px 0 0}
 .rq-result{text-align:center;font-size:15px;min-height:24px;margin:14px 0 0}
 .refseg{margin-top:14px;align-self:flex-start;display:inline-flex}
 .rref{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-top:12px}
@@ -391,6 +392,7 @@ input[type=checkbox]{width:20px;height:20px;accent-color:var(--accent)}
       <p class="rq-ask" id="rq-ask">Which word do you hear?</p>
       <button type="button" class="rq-play" id="rq-play" aria-label="Play the word again">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
+      <p class="rq-src" id="rq-src"></p>
       <div class="rq-choices" id="rq-choices"></div>
       <p class="rq-result" id="rq-result" aria-live="polite"></p>
       <button type="button" class="next" id="rq-next" disabled>Next</button>
@@ -549,7 +551,7 @@ input[type=checkbox]{width:20px;height:20px;accent-color:var(--accent)}
    Compiled to roughly follow Duolingo German Section 1 (units 1–4) and the
    free Memrise German lessons up to "Saying How Long You're Staying".
    The German text is the card's id: fixing a typo resets that card. */
-const APP_VERSION = "0.17";
+const APP_VERSION = "0.18";
 
 const VOCAB_RAW = `Café|hallo|hello
 Café|tschüss|bye
@@ -2083,17 +2085,35 @@ function prefetchItem(it){
   if (it.type === "pair"){ prefetchWord(it.pair.long); prefetchWord(it.pair.short); }
   else prefetchWord(it.word);
 }
+const SOURCE_LONG = { german: "German speaker", swiss: "Swiss speaker", austrian: "Austrian speaker", other: "Native speaker",
+                      azure: "Azure voice", phone: "Your phone's voice" };
+/* the source to play: "native" (any native), or a source id; falls back to the best available */
+function pickSource(word, pref){
+  const all = wordSources(word);
+  if (pref === "native") return all.find(s => s.id !== "azure" && s.id !== "phone") || all[0];
+  return all.find(s => s.id === pref) || all[0];
+}
+/* both words of a pair play the same kind of voice, so you compare vowels, not speakers */
+function pairPref(pair){
+  const nat = w => !!(wordData(w) || {}).native;
+  return nat(pair.long) && nat(pair.short) ? "native" : "azure";
+}
 function playWordSource(word, src){
   if (!src) return Promise.resolve();
   if (!src.url) return speakDevice(word);
   return playFileOn(src.id === "azure" ? modelEl : nativeEl, src.url);
 }
-const playWord = word => playWordSource(word, wordSources(word)[0]);
-function wordChip(w, style, label){
+const playWord = (word, pref) => playWordSource(word, pickSource(word, pref));
+/* a tappable word; the small tag says what plays: "German", "Azure"… */
+function wordChip(w, style, label, pref){
+  const word = typeof w === "string" ? w : w.word;
+  const src = pickSource(word, pref);
   const b = document.createElement("button");
   b.type = "button"; b.className = "src"; b.lang = "de";
-  b.innerHTML = `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>${typeof w === "string" ? w : ruleWordHtml(w, style)}</span>${label ? ` <em>${label}</em>` : ""}`;
-  b.onclick = async () => { stopPlayback(); const id = ++playId; b.classList.add("playing"); await playWord(typeof w === "string" ? w : w.word); if (id === playId) b.classList.remove("playing"); };
+  if (src) b.title = SOURCE_LONG[src.id] || src.id;
+  const tag = [label, src && (SOURCE_LABEL[src.id] || src.id)].filter(Boolean).join(" · ");
+  b.innerHTML = `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>${typeof w === "string" ? w : ruleWordHtml(w, style)}</span>${tag ? ` <em>${tag}</em>` : ""}`;
+  b.onclick = async () => { stopPlayback(); const id = ++playId; b.classList.add("playing"); await playWord(word, pref); if (id === playId) b.classList.remove("playing"); };
   return b;
 }
 function shuffle(a){ for (let i = a.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
@@ -2173,7 +2193,8 @@ function startLesson(rule){
     document.getElementById("rl-exhead").textContent = "Pairs: tap to hear long, then short";
     for (const p of usablePairs().slice(0, 4)){
       const row = document.createElement("div"); row.className = "pairrow";
-      row.append(wordChip(p.long, null, "long"), wordChip(p.short, null, "short"));
+      const pref = pairPref(p);
+      row.append(wordChip(p.long, null, "long", pref), wordChip(p.short, null, "short", pref));
       ex.appendChild(row);
     }
   } else {
@@ -2309,6 +2330,8 @@ function onRuleTake({ playable, trimmed, silent }){
   if (silent) setRStatus(`${take}That sounded silent. Check your mic, or tap to try again.`, true);
   else setRStatus(`${take}${trimmed ? "Silence trimmed. " : ""}Tap the mic to try again.`);
   rReveal();
+  const a = wordSources(rcur.item.word)[0];
+  if (a && !silent && store.settings.autoplay) setRStatus(`${take}You, then the ${SOURCE_LONG[a.id] || a.id}. Tap the mic to try again.`);
   if (store.settings.autoplay) rRunSeq(["me", rAutoSource()]);
 }
 function setRStatus(t, err){
@@ -2341,6 +2364,9 @@ function showQuiz(item, step){
   const pairQ = item.type === "pair";
   rcur.target = pairQ ? (Math.random() < 0.5 ? "long" : "short") : item.kind;
   rcur.playWord = pairQ ? item.pair[rcur.target] : item.word;
+  rcur.pref = pairQ ? pairPref(item.pair) : (wordSources(item.word)[0] || {}).id;
+  const src = pickSource(rcur.playWord, rcur.pref);
+  document.getElementById("rq-src").textContent = src ? `Playing: ${SOURCE_LONG[src.id] || src.id}` : "";
   showRulePane("r-quiz");
   document.getElementById("rq-rule").textContent = rcur.rule.title;
   document.getElementById("rq-step").textContent = (rcur.practice ? "Practice · " : rcur.isNew ? "New · " : "") + step;
@@ -2365,14 +2391,14 @@ async function playQuiz(){
   stopPlayback();
   const id = ++playId, btn = document.getElementById("rq-play");
   btn.classList.add("playing");
-  await playWord(rcur.playWord);
+  await playWord(rcur.playWord, rcur.pref);
   if (id === playId) btn.classList.remove("playing");
 }
 function answerQuiz(kind){
   const q = rcur.q, pairQ = q.type === "pair";
   if (rcur.answered !== undefined){       // after answering, tap a choice to hear it
     stopPlayback();
-    if (pairQ) playWord(q.pair[kind]); else if (kind === rcur.target) playWord(q.word);
+    if (pairQ) playWord(q.pair[kind], rcur.pref); else if (kind === rcur.target) playWord(q.word, rcur.pref);
     return;
   }
   rcur.answered = kind === rcur.target;
@@ -2449,7 +2475,7 @@ function renderRulesRef(){
     const div = document.createElement("div"); div.className = "rref";
     div.innerHTML = `<h3><span>${i + 1}. ${r.title}</span>${s ? "" : `<span class="pill new">Not started</span>`}</h3><div class="rlesson">${r.lesson}</div><div class="rex"></div>`;
     const ex = div.querySelector(".rex");
-    if (r.kind === "hear") for (const p of usablePairs().slice(0, 6)){ ex.append(wordChip(p.long, null, "long"), wordChip(p.short, null, "short")); }
+    if (r.kind === "hear") for (const p of usablePairs().slice(0, 6)){ const pref = pairPref(p); ex.append(wordChip(p.long, null, "long", pref), wordChip(p.short, null, "short", pref)); }
     else for (const w of usableWords(r).slice(0, 8)) ex.appendChild(wordChip(w, "hl"));
     box.appendChild(div);
   });
