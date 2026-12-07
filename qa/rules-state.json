@@ -3769,7 +3769,19 @@
   "cands": [
    "De-oft.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-oft.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/96f1dc10b93d.mp3",
+   "source": "De-oft.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-oft.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Saft": {
   "ipa": "zaft",
@@ -3780,7 +3792,19 @@
    "De-Saft.ogg",
    "De-Saft2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Saft.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/c3875c93ea67.mp3",
+   "source": "De-Saft.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Saft.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Senf": {
   "ipa": "zɛnf",
@@ -3791,7 +3815,19 @@
    "De-Senf.ogg",
    "De-Senf2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Senf.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/2a5bf7add801.mp3",
+   "source": "De-Senf.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Senf.ogg",
+   "artist": "Achim Raschka (talk)",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "fünf": {
   "ipa": "fʏnf",
@@ -3802,7 +3838,19 @@
    "De-fünf.ogg",
    "De-fünf2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-fünf.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/6f5909793e57.mp3",
+   "source": "De-fünf.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-f%C3%BCnf.ogg",
+   "artist": "joni",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Hilfe": {
   "ipa": "ˈhɪlfə",
@@ -3813,7 +3861,19 @@
    "De-Hilfe.ogg",
    "De-at-Hilfe.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Hilfe.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/b24a8fe356fe.mp3",
+   "source": "De-Hilfe.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Hilfe.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Gast": {
   "ipa": "ɡast",
@@ -3825,7 +3885,19 @@
    "De-Gast2.ogg",
    "De-at-Gast.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Gast.ogg": "ok: 99"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/676f775830c2.mp3",
+   "source": "De-Gast.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Gast.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "Nest": {
   "ipa": "nɛst",

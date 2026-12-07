@@ -3110,27 +3110,81 @@
   },
   "oft": {
    "ipa": "ɔft",
-   "azure": "rules/azure/18141ca63851.mp3"
+   "azure": "rules/azure/18141ca63851.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/96f1dc10b93d.mp3",
+    "source": "De-oft.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-oft.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "Saft": {
    "ipa": "zaft",
-   "azure": "rules/azure/431d2c7cfd0b.mp3"
+   "azure": "rules/azure/431d2c7cfd0b.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/c3875c93ea67.mp3",
+    "source": "De-Saft.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Saft.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   },
   "Senf": {
    "ipa": "zɛnf",
-   "azure": "rules/azure/43712bc64749.mp3"
+   "azure": "rules/azure/43712bc64749.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/2a5bf7add801.mp3",
+    "source": "De-Senf.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Senf.ogg",
+    "artist": "Achim Raschka (talk)",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   },
   "fünf": {
    "ipa": "fʏnf",
-   "azure": "rules/azure/293d3770a537.mp3"
+   "azure": "rules/azure/293d3770a537.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/6f5909793e57.mp3",
+    "source": "De-fünf.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-f%C3%BCnf.ogg",
+    "artist": "joni",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   },
   "Hilfe": {
    "ipa": "ˈhɪlfə",
-   "azure": "rules/azure/52b16a301204.mp3"
+   "azure": "rules/azure/52b16a301204.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/b24a8fe356fe.mp3",
+    "source": "De-Hilfe.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Hilfe.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "Gast": {
    "ipa": "ɡast",
-   "azure": "rules/azure/4db677db2c2b.mp3"
+   "azure": "rules/azure/4db677db2c2b.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/676f775830c2.mp3",
+    "source": "De-Gast.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Gast.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 99
+   }
   },
   "Nest": {
    "ipa": "nɛst",

@@ -1,6 +1,6 @@
 # Rules module word data
 
-271 of 271 words usable. 239 have a native recording, 0 have none on Commons (Azure only), 32 still pending.
+271 of 271 words usable. 245 have a native recording, 0 have none on Commons (Azure only), 26 still pending.
 
 ## Dropped words
 
@@ -248,12 +248,12 @@
 | Gift | ɡɪft | german 100 |
 | Luft | lʊft | german 100 |
 | Heft | hɛft | german 99 |
-| oft | ɔft | pending |
-| Saft | zaft | pending |
-| Senf | zɛnf | pending |
-| fünf | fʏnf | pending |
-| Hilfe | ˈhɪlfə | pending |
-| Gast | ɡast | pending |
+| oft | ɔft | german 100 |
+| Saft | zaft | german 100 |
+| Senf | zɛnf | german 100 |
+| fünf | fʏnf | german 100 |
+| Hilfe | ˈhɪlfə | german 100 |
+| Gast | ɡast | german 99 |
 | Nest | nɛst | pending |
 | Fest | fɛst | pending |
 | Kiste | ˈkɪstə | pending |
