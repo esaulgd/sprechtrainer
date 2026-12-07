@@ -194,7 +194,19 @@
    "De-Hüte.ogg",
    "De-Hüte2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Hüte.ogg": "ok: 97"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/fa6a23462d2d.mp3",
+   "source": "De-Hüte.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-H%C3%BCte.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 97
+  },
+  "native_done": true
  },
  "Hütte": {
   "ipa": "ˈhʏtə",
@@ -204,7 +216,19 @@
   "cands": [
    "De-Hütte.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Hütte.ogg": "ok: 95"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/9b34c0de8823.mp3",
+   "source": "De-Hütte.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-H%C3%BCtte.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 95
+  },
+  "native_done": true
  },
  "Saat": {
   "ipa": "zaːt",
@@ -214,7 +238,19 @@
   "cands": [
    "De-Saat.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Saat.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/ced9d074ef02.mp3",
+   "source": "De-Saat.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Saat.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "satt": {
   "ipa": "zat",
@@ -224,7 +260,19 @@
   "cands": [
    "De-satt.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-satt.ogg": "ok: 99"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/0b5660e325e6.mp3",
+   "source": "De-satt.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-satt.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "Wahl": {
   "ipa": "vaːl",
@@ -235,7 +283,19 @@
    "De-Wahl.ogg",
    "De-at-Wahl.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Wahl.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/003fe4edd682.mp3",
+   "source": "De-Wahl.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Wahl.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Wall": {
   "ipa": "val",
@@ -245,7 +305,19 @@
   "cands": [
    "De-Wall.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Wall.ogg": "ok: 89"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/74054b8e1907.mp3",
+   "source": "De-Wall.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Wall.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 89
+  },
+  "native_done": true
  },
  "bieten": {
   "ipa": "ˈbiːtn̩",

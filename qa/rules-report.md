@@ -1,6 +1,6 @@
 # Rules module word data
 
-196 of 196 words usable. 8 have a native recording, 0 have none on Commons (Azure only), 188 still pending.
+196 of 196 words usable. 14 have a native recording, 0 have none on Commons (Azure only), 182 still pending.
 
 ## Dropped words
 
@@ -17,12 +17,12 @@
 | Mitte | ˈmɪtə | german 96 |
 | Ofen | ˈoːfn̩ | german 94 |
 | offen | ˈɔfn̩ | german 93 |
-| Hüte | ˈhyːtə | pending |
-| Hütte | ˈhʏtə | pending |
-| Saat | zaːt | pending |
-| satt | zat | pending |
-| Wahl | vaːl | pending |
-| Wall | val | pending |
+| Hüte | ˈhyːtə | german 97 |
+| Hütte | ˈhʏtə | german 95 |
+| Saat | zaːt | german 100 |
+| satt | zat | german 99 |
+| Wahl | vaːl | german 100 |
+| Wall | val | german 89 |
 | bieten | ˈbiːtn̩ | pending |
 | bitten | ˈbɪtn̩ | pending |
 | Schal | ʃaːl | pending |

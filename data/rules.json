@@ -107,27 +107,81 @@
   },
   "Hüte": {
    "ipa": "ˈhyːtə",
-   "azure": "rules/azure/3ef0159f4c63.mp3"
+   "azure": "rules/azure/3ef0159f4c63.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/fa6a23462d2d.mp3",
+    "source": "De-Hüte.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-H%C3%BCte.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 97
+   }
   },
   "Hütte": {
    "ipa": "ˈhʏtə",
-   "azure": "rules/azure/bb5fdb2d3dfc.mp3"
+   "azure": "rules/azure/bb5fdb2d3dfc.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/9b34c0de8823.mp3",
+    "source": "De-Hütte.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-H%C3%BCtte.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 95
+   }
   },
   "Saat": {
    "ipa": "zaːt",
-   "azure": "rules/azure/7427adc782e9.mp3"
+   "azure": "rules/azure/7427adc782e9.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/ced9d074ef02.mp3",
+    "source": "De-Saat.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Saat.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "satt": {
    "ipa": "zat",
-   "azure": "rules/azure/2abff454d579.mp3"
+   "azure": "rules/azure/2abff454d579.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/0b5660e325e6.mp3",
+    "source": "De-satt.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-satt.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 99
+   }
   },
   "Wahl": {
    "ipa": "vaːl",
-   "azure": "rules/azure/b5ca5f8b4513.mp3"
+   "azure": "rules/azure/b5ca5f8b4513.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/003fe4edd682.mp3",
+    "source": "De-Wahl.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Wahl.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "Wall": {
    "ipa": "val",
-   "azure": "rules/azure/af90bdb15598.mp3"
+   "azure": "rules/azure/af90bdb15598.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/74054b8e1907.mp3",
+    "source": "De-Wall.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Wall.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 89
+   }
   },
   "bieten": {
    "ipa": "ˈbiːtn̩",
