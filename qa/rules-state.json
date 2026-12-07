@@ -3455,7 +3455,19 @@
    "De-Ritt.ogg",
    "De-Ritt2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Ritt.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/f05bcf889eea.mp3",
+   "source": "De-Ritt.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Ritt.ogg",
+   "artist": "StMH",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "schief": {
   "ipa": "ʃiːf",
@@ -3466,7 +3478,19 @@
    "De-schief.ogg",
    "De-at-schief.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-schief.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/32a10b33eaff.mp3",
+   "source": "De-schief.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-schief.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Schiff": {
   "ipa": "ʃɪf",
@@ -3478,7 +3502,19 @@
    "De-Schiff2.ogg",
    "De-at-Schiff.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Schiff.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/373819c13816.mp3",
+   "source": "De-Schiff.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Schiff.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "ihm": {
   "ipa": "iːm",
@@ -3489,7 +3525,19 @@
    "De-ihm.ogg",
    "De-ihm2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-ihm.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/5cc4bcac3d88.mp3",
+   "source": "De-ihm.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-ihm.ogg",
+   "artist": "Created by joni",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "im": {
   "ipa": "ɪm",
@@ -3500,7 +3548,19 @@
    "De-im.ogg",
    "De-im2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-im.ogg": "ok: 99"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/8a0ca8012812.mp3",
+   "source": "De-im.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-im.ogg",
+   "artist": "joni",
+   "license": "CC BY-SA 3.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "wir": {
   "ipa": "viːɐ̯",
@@ -3511,7 +3571,19 @@
    "De-wir.ogg",
    "De-wir2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-wir.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/04c63e83bebe.mp3",
+   "source": "De-wir.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-wir.ogg",
+   "artist": "joni",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "wirr": {
   "ipa": "vɪʁ",

@@ -978,27 +978,81 @@
   },
   "Ritt": {
    "ipa": "ʁɪt",
-   "azure": "rules/azure/12b14c1955e5.mp3"
+   "azure": "rules/azure/12b14c1955e5.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/f05bcf889eea.mp3",
+    "source": "De-Ritt.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Ritt.ogg",
+    "artist": "StMH",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   },
   "schief": {
    "ipa": "ʃiːf",
-   "azure": "rules/azure/63faa825f022.mp3"
+   "azure": "rules/azure/63faa825f022.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/32a10b33eaff.mp3",
+    "source": "De-schief.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-schief.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "Schiff": {
    "ipa": "ʃɪf",
-   "azure": "rules/azure/241df905b197.mp3"
+   "azure": "rules/azure/241df905b197.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/373819c13816.mp3",
+    "source": "De-Schiff.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Schiff.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   },
   "ihm": {
    "ipa": "iːm",
-   "azure": "rules/azure/f232bab38d62.mp3"
+   "azure": "rules/azure/f232bab38d62.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/5cc4bcac3d88.mp3",
+    "source": "De-ihm.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-ihm.ogg",
+    "artist": "Created by joni",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   },
   "im": {
    "ipa": "ɪm",
-   "azure": "rules/azure/869a27ace027.mp3"
+   "azure": "rules/azure/869a27ace027.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/8a0ca8012812.mp3",
+    "source": "De-im.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-im.ogg",
+    "artist": "joni",
+    "license": "CC BY-SA 3.0",
+    "score": 99
+   }
   },
   "wir": {
    "ipa": "viːɐ̯",
-   "azure": "rules/azure/6ba5fc325032.mp3"
+   "azure": "rules/azure/6ba5fc325032.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/04c63e83bebe.mp3",
+    "source": "De-wir.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-wir.ogg",
+    "artist": "joni",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   },
   "wirr": {
    "ipa": "vɪʁ",
