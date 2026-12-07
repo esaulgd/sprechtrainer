@@ -1,6 +1,6 @@
 # Rules module word data
 
-271 of 271 words usable. 245 have a native recording, 0 have none on Commons (Azure only), 26 still pending.
+271 of 271 words usable. 251 have a native recording, 0 have none on Commons (Azure only), 20 still pending.
 
 ## Dropped words
 
@@ -254,12 +254,12 @@
 | fünf | fʏnf | german 100 |
 | Hilfe | ˈhɪlfə | german 100 |
 | Gast | ɡast | german 99 |
-| Nest | nɛst | pending |
-| Fest | fɛst | pending |
-| Kiste | ˈkɪstə | pending |
-| Post | pɔst | pending |
-| Straße | ˈʃtʁaːsə | pending |
-| Fuß | fuːs | pending |
+| Nest | nɛst | german 99 |
+| Fest | fɛst | german 99 |
+| Kiste | ˈkɪstə | german 96 |
+| Post | pɔst | german 99 |
+| Straße | ˈʃtʁaːsə | german 100 |
+| Fuß | fuːs | german 100 |
 | groß | ɡʁoːs | pending |
 | Gruß | ɡʁuːs | pending |
 | süß | zyːs | pending |

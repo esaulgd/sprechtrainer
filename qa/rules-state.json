@@ -3908,7 +3908,19 @@
    "De-Nest.ogg",
    "De-at-Nest.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Nest.ogg": "ok: 99"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/ac4436bb7d09.mp3",
+   "source": "De-Nest.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Nest.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "Fest": {
   "ipa": "fɛst",
@@ -3919,7 +3931,19 @@
    "De-Fest.ogg",
    "De-at-Fest.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Fest.ogg": "ok: 99"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/4edaea41fa02.mp3",
+   "source": "De-Fest.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Fest.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "Kiste": {
   "ipa": "ˈkɪstə",
@@ -3929,7 +3953,19 @@
   "cands": [
    "De-Kiste.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Kiste.ogg": "ok: 96"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/36403e0d3174.mp3",
+   "source": "De-Kiste.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Kiste.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 96
+  },
+  "native_done": true
  },
  "Post": {
   "ipa": "pɔst",
@@ -3942,7 +3978,19 @@
    "De-Post3.ogg",
    "LL-Q188 (deu)-Sebastian Wallroth-Post.wav"
   ],
-  "tried": {}
+  "tried": {
+   "De-Post.ogg": "ok: 99"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/f02c87f2ae5a.mp3",
+   "source": "De-Post.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Post.ogg",
+   "artist": "Bleibein",
+   "license": "CC BY-SA 3.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "Straße": {
   "ipa": "ˈʃtʁaːsə",
@@ -3954,7 +4002,19 @@
    "De-Straße2.ogg",
    "De-at-Straße.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Straße.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/d265c6b05fed.mp3",
+   "source": "De-Straße.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Stra%C3%9Fe.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Fuß": {
   "ipa": "fuːs",
@@ -3965,7 +4025,19 @@
    "De-Fuß.ogg",
    "De-Fuß2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Fuß.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/29cec72dca2a.mp3",
+   "source": "De-Fuß.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Fu%C3%9F.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "groß": {
   "ipa": "ɡʁoːs",

@@ -3188,27 +3188,81 @@
   },
   "Nest": {
    "ipa": "nɛst",
-   "azure": "rules/azure/29ad917d9386.mp3"
+   "azure": "rules/azure/29ad917d9386.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/ac4436bb7d09.mp3",
+    "source": "De-Nest.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Nest.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 99
+   }
   },
   "Fest": {
    "ipa": "fɛst",
-   "azure": "rules/azure/1e512cea8107.mp3"
+   "azure": "rules/azure/1e512cea8107.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/4edaea41fa02.mp3",
+    "source": "De-Fest.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Fest.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 99
+   }
   },
   "Kiste": {
    "ipa": "ˈkɪstə",
-   "azure": "rules/azure/5732d6a58a53.mp3"
+   "azure": "rules/azure/5732d6a58a53.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/36403e0d3174.mp3",
+    "source": "De-Kiste.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Kiste.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 96
+   }
   },
   "Post": {
    "ipa": "pɔst",
-   "azure": "rules/azure/25ce972a9be0.mp3"
+   "azure": "rules/azure/25ce972a9be0.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/f02c87f2ae5a.mp3",
+    "source": "De-Post.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Post.ogg",
+    "artist": "Bleibein",
+    "license": "CC BY-SA 3.0",
+    "score": 99
+   }
   },
   "Straße": {
    "ipa": "ˈʃtʁaːsə",
-   "azure": "rules/azure/373a9f5d8e14.mp3"
+   "azure": "rules/azure/373a9f5d8e14.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/d265c6b05fed.mp3",
+    "source": "De-Straße.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Stra%C3%9Fe.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   },
   "Fuß": {
    "ipa": "fuːs",
-   "azure": "rules/azure/f3cf3a6f2311.mp3"
+   "azure": "rules/azure/f3cf3a6f2311.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/29cec72dca2a.mp3",
+    "source": "De-Fuß.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Fu%C3%9F.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   },
   "groß": {
    "ipa": "ɡʁoːs",
