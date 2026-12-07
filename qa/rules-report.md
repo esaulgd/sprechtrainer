@@ -1,6 +1,6 @@
 # Rules module word data
 
-271 of 271 words usable. 226 have a native recording, 0 have none on Commons (Azure only), 45 still pending.
+271 of 271 words usable. 233 have a native recording, 0 have none on Commons (Azure only), 38 still pending.
 
 ## Dropped words
 
@@ -235,13 +235,13 @@
 | Geld | ɡɛlt | german 100 |
 | Feld | fɛlt | german 99 |
 | Gold | ɡɔlt | german 98 |
-| alt | alt | pending |
-| kalt | kalt | pending |
-| halten | ˈhaltn̩ | pending |
-| finden | ˈfɪndn̩ | pending |
-| Ende | ˈɛndə | pending |
-| Ente | ˈɛntə | pending |
-| Lampe | ˈlampə | pending |
+| alt | alt | german 98 |
+| kalt | kalt | german 99 |
+| halten | ˈhaltn̩ | german 96 |
+| finden | ˈfɪndn̩ | german 97 |
+| Ende | ˈɛndə | german 99 |
+| Ente | ˈɛntə | german 95 |
+| Lampe | ˈlampə | german 100 |
 | Tante | ˈtantə | pending |
 | Hemd | hɛmt | pending |
 | Wolke | ˈvɔlkə | pending |

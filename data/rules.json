@@ -2941,31 +2941,94 @@
   },
   "alt": {
    "ipa": "alt",
-   "azure": "rules/azure/499218145739.mp3"
+   "azure": "rules/azure/499218145739.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/ac67cf0e3016.mp3",
+    "source": "De-alt.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-alt.ogg",
+    "artist": "Oceancetaceen Alice Chodura",
+    "license": "CC BY-SA 3.0",
+    "score": 98
+   }
   },
   "kalt": {
    "ipa": "kalt",
-   "azure": "rules/azure/e5bbfba55494.mp3"
+   "azure": "rules/azure/e5bbfba55494.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/1ec608672de4.mp3",
+    "source": "De-kalt.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-kalt.ogg",
+    "artist": "User:Tosca",
+    "license": "CC BY-SA 3.0",
+    "score": 99
+   }
   },
   "halten": {
    "ipa": "ˈhaltn̩",
-   "azure": "rules/azure/d8bec6fcb279.mp3"
+   "azure": "rules/azure/d8bec6fcb279.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/e6587399307e.mp3",
+    "source": "De-halten.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-halten.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 96
+   }
   },
   "finden": {
    "ipa": "ˈfɪndn̩",
-   "azure": "rules/azure/191ecee775b7.mp3"
+   "azure": "rules/azure/191ecee775b7.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/1f563d0e9570.mp3",
+    "source": "De-finden.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-finden.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 97
+   }
   },
   "Ende": {
    "ipa": "ˈɛndə",
-   "azure": "rules/azure/2fa75205ccc9.mp3"
+   "azure": "rules/azure/2fa75205ccc9.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/6ee58f65868c.mp3",
+    "source": "De-Ende.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Ende.ogg",
+    "artist": "Sicherlich",
+    "license": "CC BY-SA 3.0",
+    "score": 99
+   }
   },
   "Ente": {
    "ipa": "ˈɛntə",
-   "azure": "rules/azure/f7a990e93b48.mp3"
+   "azure": "rules/azure/f7a990e93b48.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/7564f9570aa6.mp3",
+    "source": "De-Ente.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Ente.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 95
+   }
   },
   "Lampe": {
    "ipa": "ˈlampə",
-   "azure": "rules/azure/860f49efa809.mp3"
+   "azure": "rules/azure/860f49efa809.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/0b9a8335cdd9.mp3",
+    "source": "De-Lampe.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Lampe.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   },
   "Tante": {
    "ipa": "ˈtantə",
