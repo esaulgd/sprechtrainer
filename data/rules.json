@@ -2551,27 +2551,81 @@
   },
   "loben": {
    "ipa": "ˈloːbn̩",
-   "azure": "rules/azure/dfdf99d04500.mp3"
+   "azure": "rules/azure/dfdf99d04500.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/844df2dcd504.mp3",
+    "source": "De-loben.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-loben.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 95
+   }
   },
   "oben": {
    "ipa": "ˈoːbn̩",
-   "azure": "rules/azure/d76a413474b0.mp3"
+   "azure": "rules/azure/d76a413474b0.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/9a5153091952.mp3",
+    "source": "De-oben.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-oben.ogg",
+    "artist": "Dinock90",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "geben": {
    "ipa": "ˈɡeːbn̩",
-   "azure": "rules/azure/7432a426bbd7.mp3"
+   "azure": "rules/azure/7432a426bbd7.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/778ed72b9666.mp3",
+    "source": "De-geben.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-geben.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   },
   "leben": {
    "ipa": "ˈleːbn̩",
-   "azure": "rules/azure/bc1158d0c4b3.mp3"
+   "azure": "rules/azure/bc1158d0c4b3.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/982034d3ff48.mp3",
+    "source": "De-leben.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-leben.ogg",
+    "artist": "User:Tosca",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   },
   "lesen": {
    "ipa": "ˈleːzn̩",
-   "azure": "rules/azure/fd01a1ad1283.mp3"
+   "azure": "rules/azure/fd01a1ad1283.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/bbd1f1fcfa89.mp3",
+    "source": "De-lesen.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-lesen.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 96
+   }
   },
   "Regen": {
    "ipa": "ˈʁeːɡn̩",
-   "azure": "rules/azure/a79a57508634.mp3"
+   "azure": "rules/azure/a79a57508634.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/87ce39fd4c3e.mp3",
+    "source": "De-Regen.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Regen.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 97
+   }
   },
   "Besen": {
    "ipa": "ˈbeːzn̩",

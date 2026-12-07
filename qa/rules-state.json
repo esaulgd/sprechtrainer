@@ -2762,7 +2762,19 @@
   "cands": [
    "De-loben.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-loben.ogg": "ok: 95"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/844df2dcd504.mp3",
+   "source": "De-loben.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-loben.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 95
+  },
+  "native_done": true
  },
  "oben": {
   "ipa": "ˈoːbn̩",
@@ -2775,7 +2787,19 @@
    "De-oben3.ogg",
    "De-at-oben.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-oben.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/9a5153091952.mp3",
+   "source": "De-oben.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-oben.ogg",
+   "artist": "Dinock90",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "geben": {
   "ipa": "ˈɡeːbn̩",
@@ -2788,7 +2812,19 @@
    "De-geben3.ogg",
    "De-at-geben.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-geben.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/778ed72b9666.mp3",
+   "source": "De-geben.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-geben.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "leben": {
   "ipa": "ˈleːbn̩",
@@ -2800,7 +2836,19 @@
    "De-leben2.ogg",
    "De-leben3.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-leben.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/982034d3ff48.mp3",
+   "source": "De-leben.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-leben.ogg",
+   "artist": "User:Tosca",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "lesen": {
   "ipa": "ˈleːzn̩",
@@ -2812,7 +2860,19 @@
    "De-lesen2.ogg",
    "De-at-lesen.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-lesen.ogg": "ok: 96"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/bbd1f1fcfa89.mp3",
+   "source": "De-lesen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-lesen.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 96
+  },
+  "native_done": true
  },
  "Regen": {
   "ipa": "ˈʁeːɡn̩",
@@ -2824,7 +2884,19 @@
    "De-Regen2.ogg",
    "De-Regen3.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Regen.ogg": "ok: 97"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/87ce39fd4c3e.mp3",
+   "source": "De-Regen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Regen.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 97
+  },
+  "native_done": true
  },
  "Besen": {
   "ipa": "ˈbeːzn̩",
