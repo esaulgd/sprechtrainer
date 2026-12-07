@@ -1,6 +1,6 @@
 # Rules module word data
 
-271 of 271 words usable. 159 have a native recording, 0 have none on Commons (Azure only), 112 still pending.
+271 of 271 words usable. 165 have a native recording, 0 have none on Commons (Azure only), 106 still pending.
 
 ## Dropped words
 
@@ -168,12 +168,12 @@
 | Ohr | oːɐ̯ | german 100 |
 | mehr | meːɐ̯ | german 100 |
 | kühl | kyːl | german 100 |
-| Fehler | ˈfeːlɐ | pending |
-| Mehl | meːl | pending |
-| früh | fʁyː | pending |
-| Bohne | ˈboːnə | pending |
-| Sahne | ˈzaːnə | pending |
-| Söhne | ˈzøːnə | pending |
+| Fehler | ˈfeːlɐ | german 100 |
+| Mehl | meːl | german 100 |
+| früh | fʁyː | german 100 |
+| Bohne | ˈboːnə | german 99 |
+| Sahne | ˈzaːnə | german 100 |
+| Söhne | ˈzøːnə | german 98 |
 | Liebe | ˈliːbə | pending |
 | Bier | biːɐ̯ | pending |
 | Brief | bʁiːf | pending |

@@ -1809,7 +1809,19 @@
    "De-Fehler.ogg",
    "De-at-Fehler.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Fehler.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/07b17f8643d3.mp3",
+   "source": "De-Fehler.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Fehler.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Mehl": {
   "ipa": "meːl",
@@ -1820,7 +1832,19 @@
    "De-Mehl.ogg",
    "De-Mehl2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Mehl.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/610a1db732d0.mp3",
+   "source": "De-Mehl.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Mehl.ogg",
+   "artist": "Gbeckmann",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "früh": {
   "ipa": "fʁyː",
@@ -1830,7 +1854,19 @@
   "cands": [
    "De-früh.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-früh.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/55f528de0199.mp3",
+   "source": "De-früh.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-fr%C3%BCh.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Bohne": {
   "ipa": "ˈboːnə",
@@ -1840,7 +1876,19 @@
   "cands": [
    "De-Bohne.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Bohne.ogg": "ok: 99"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/d8c56d95de5c.mp3",
+   "source": "De-Bohne.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Bohne.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "Sahne": {
   "ipa": "ˈzaːnə",
@@ -1850,7 +1898,19 @@
   "cands": [
    "De-Sahne.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Sahne.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/0c7be2a31baf.mp3",
+   "source": "De-Sahne.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Sahne.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Söhne": {
   "ipa": "ˈzøːnə",
@@ -1860,7 +1920,19 @@
   "cands": [
    "De-Söhne.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Söhne.ogg": "ok: 98"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/a1abc413fbe0.mp3",
+   "source": "De-Söhne.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-S%C3%B6hne.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 98
+  },
+  "native_done": true
  },
  "wählen": {
   "ipa": "ˈvɛːlən",

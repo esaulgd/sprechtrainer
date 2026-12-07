@@ -2070,27 +2070,81 @@
   },
   "Fehler": {
    "ipa": "ˈfeːlɐ",
-   "azure": "rules/azure/17bb0e11cb31.mp3"
+   "azure": "rules/azure/17bb0e11cb31.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/07b17f8643d3.mp3",
+    "source": "De-Fehler.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Fehler.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "Mehl": {
    "ipa": "meːl",
-   "azure": "rules/azure/e5cc0bc219f1.mp3"
+   "azure": "rules/azure/e5cc0bc219f1.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/610a1db732d0.mp3",
+    "source": "De-Mehl.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Mehl.ogg",
+    "artist": "Gbeckmann",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "früh": {
    "ipa": "fʁyː",
-   "azure": "rules/azure/022f3268243e.mp3"
+   "azure": "rules/azure/022f3268243e.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/55f528de0199.mp3",
+    "source": "De-früh.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-fr%C3%BCh.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "Bohne": {
    "ipa": "ˈboːnə",
-   "azure": "rules/azure/e7c6085fc42c.mp3"
+   "azure": "rules/azure/e7c6085fc42c.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/d8c56d95de5c.mp3",
+    "source": "De-Bohne.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Bohne.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 99
+   }
   },
   "Sahne": {
    "ipa": "ˈzaːnə",
-   "azure": "rules/azure/fb99ae90e260.mp3"
+   "azure": "rules/azure/fb99ae90e260.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/0c7be2a31baf.mp3",
+    "source": "De-Sahne.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Sahne.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "Söhne": {
    "ipa": "ˈzøːnə",
-   "azure": "rules/azure/9df1fe001971.mp3"
+   "azure": "rules/azure/9df1fe001971.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/a1abc413fbe0.mp3",
+    "source": "De-Söhne.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-S%C3%B6hne.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 98
+   }
   },
   "Liebe": {
    "ipa": "ˈliːbə",
