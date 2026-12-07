@@ -2785,27 +2785,81 @@
   },
   "Hand": {
    "ipa": "hant",
-   "azure": "rules/azure/4c87c5126036.mp3"
+   "azure": "rules/azure/4c87c5126036.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/7e3303be10a7.mp3",
+    "source": "De-Hand.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Hand.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 98
+   }
   },
   "Land": {
    "ipa": "lant",
-   "azure": "rules/azure/d303a671d518.mp3"
+   "azure": "rules/azure/d303a671d518.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/accab2a46b1e.mp3",
+    "source": "De-Land.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Land.ogg",
+    "artist": "Pill",
+    "license": "CC BY-SA 3.0",
+    "score": 99
+   }
   },
   "Wand": {
    "ipa": "vant",
-   "azure": "rules/azure/a5224410b0ed.mp3"
+   "azure": "rules/azure/a5224410b0ed.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/82bfe546f242.mp3",
+    "source": "De-Wand.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Wand.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 98
+   }
   },
   "Kind": {
    "ipa": "kɪnt",
-   "azure": "rules/azure/40e4a8b4f577.mp3"
+   "azure": "rules/azure/40e4a8b4f577.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/afba360bb026.mp3",
+    "source": "De-Kind.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Kind.ogg",
+    "artist": "joni",
+    "license": "CC BY-SA 3.0",
+    "score": 99
+   }
   },
   "Wind": {
    "ipa": "vɪnt",
-   "azure": "rules/azure/7f1a17ac571c.mp3"
+   "azure": "rules/azure/7f1a17ac571c.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/c55216309d9b.mp3",
+    "source": "De-Wind.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Wind.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 99
+   }
   },
   "Bild": {
    "ipa": "bɪlt",
-   "azure": "rules/azure/9dfad72b6570.mp3"
+   "azure": "rules/azure/9dfad72b6570.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/9455202c4068.mp3",
+    "source": "De-Bild.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Bild.ogg",
+    "artist": "T.Voekler",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   },
   "Hund": {
    "ipa": "hʊnt",
