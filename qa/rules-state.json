@@ -1403,7 +1403,19 @@
    "De-wählen.ogg",
    "De-wählen2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-wählen.ogg": "ok: 95"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/e24c78bb4e76.mp3",
+   "source": "De-wählen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-w%C3%A4hlen.ogg",
+   "artist": "Katrin Boxberger, Bernadette Perrin-Riou",
+   "license": "CC BY 3.0 us",
+   "score": 95
+  },
+  "native_done": true
  },
  "Liebe": {
   "ipa": "ˈliːbə",
@@ -1545,7 +1557,19 @@
    "De-Lied.ogg",
    "De-at-Lied.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Lied.ogg": "ok: 99"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/bb4e41f56826.mp3",
+   "source": "De-Lied.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Lied.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "tief": {
   "ipa": "tiːf",
@@ -3340,7 +3364,19 @@
    "De-betten.ogg",
    "De-at-Betten.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-betten.ogg": "ok: 93"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/d31ddffeb8fc.mp3",
+   "source": "De-betten.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-betten.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 93
+  },
+  "native_done": true
  },
  "Wellen": {
   "ipa": "ˈvɛlən",
@@ -3351,7 +3387,19 @@
    "De-Wellen.ogg",
    "De-at-Wellen.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Wellen.ogg": "ok: 95"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/211fa04ef914.mp3",
+   "source": "De-Wellen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Wellen.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 95
+  },
+  "native_done": true
  },
  "litt": {
   "ipa": "lɪt",
@@ -3361,7 +3409,19 @@
   "cands": [
    "De-litt.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-litt.ogg": "ok: 98"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/f6a49dd2ca85.mp3",
+   "source": "De-litt.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-litt.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 98
+  },
+  "native_done": true
  },
  "riet": {
   "ipa": "ʁiːt",
@@ -3372,7 +3432,19 @@
    "De-riet.ogg",
    "De-at-riet.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-riet.ogg": "ok: 99"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/c208dad4a9ad.mp3",
+   "source": "De-riet.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-riet.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "Ritt": {
   "ipa": "ʁɪt",

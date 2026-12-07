@@ -1,6 +1,6 @@
 # Rules module word data
 
-271 of 271 words usable. 69 have a native recording, 0 have none on Commons (Azure only), 202 still pending.
+271 of 271 words usable. 75 have a native recording, 0 have none on Commons (Azure only), 196 still pending.
 
 ## Dropped words
 
@@ -78,12 +78,12 @@
 | Kehle | ˈkeːlə | german 100 |
 | Kelle | ˈkɛlə | german 89 |
 | beten | ˈbeːtn̩ | german 97 |
-| betten | ˈbɛtn̩ | pending |
-| wählen | ˈvɛːlən | pending |
-| Wellen | ˈvɛlən | pending |
-| Lied | liːt | pending |
-| litt | lɪt | pending |
-| riet | ʁiːt | pending |
+| betten | ˈbɛtn̩ | german 93 |
+| wählen | ˈvɛːlən | german 95 |
+| Wellen | ˈvɛlən | german 95 |
+| Lied | liːt | german 99 |
+| litt | lɪt | german 98 |
+| riet | ʁiːt | german 99 |
 | Ritt | ʁɪt | pending |
 | schief | ʃiːf | pending |
 | Schiff | ʃɪf | pending |

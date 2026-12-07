@@ -900,27 +900,81 @@
   },
   "betten": {
    "ipa": "ˈbɛtn̩",
-   "azure": "rules/azure/62fc276bdabd.mp3"
+   "azure": "rules/azure/62fc276bdabd.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/d31ddffeb8fc.mp3",
+    "source": "De-betten.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-betten.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 93
+   }
   },
   "wählen": {
    "ipa": "ˈvɛːlən",
-   "azure": "rules/azure/0673c21b01ff.mp3"
+   "azure": "rules/azure/0673c21b01ff.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/e24c78bb4e76.mp3",
+    "source": "De-wählen.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-w%C3%A4hlen.ogg",
+    "artist": "Katrin Boxberger, Bernadette Perrin-Riou",
+    "license": "CC BY 3.0 us",
+    "score": 95
+   }
   },
   "Wellen": {
    "ipa": "ˈvɛlən",
-   "azure": "rules/azure/b24f1dca0b43.mp3"
+   "azure": "rules/azure/b24f1dca0b43.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/211fa04ef914.mp3",
+    "source": "De-Wellen.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Wellen.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 95
+   }
   },
   "Lied": {
    "ipa": "liːt",
-   "azure": "rules/azure/79c3c470f6aa.mp3"
+   "azure": "rules/azure/79c3c470f6aa.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/bb4e41f56826.mp3",
+    "source": "De-Lied.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Lied.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 99
+   }
   },
   "litt": {
    "ipa": "lɪt",
-   "azure": "rules/azure/eae4a913e3c7.mp3"
+   "azure": "rules/azure/eae4a913e3c7.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/f6a49dd2ca85.mp3",
+    "source": "De-litt.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-litt.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 98
+   }
   },
   "riet": {
    "ipa": "ʁiːt",
-   "azure": "rules/azure/f05c396dbdef.mp3"
+   "azure": "rules/azure/f05c396dbdef.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/c208dad4a9ad.mp3",
+    "source": "De-riet.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-riet.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 99
+   }
   },
   "Ritt": {
    "ipa": "ʁɪt",
