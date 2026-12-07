@@ -3422,27 +3422,81 @@
   },
   "nass": {
    "ipa": "nas",
-   "azure": "rules/azure/dea0942feb57.mp3"
+   "azure": "rules/azure/dea0942feb57.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/5f3c4f1bcb85.mp3",
+    "source": "De-nass.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-nass.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 99
+   }
   },
   "Fass": {
    "ipa": "fas",
-   "azure": "rules/azure/8f6c6107573e.mp3"
+   "azure": "rules/azure/8f6c6107573e.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/49dc317e3b1c.mp3",
+    "source": "De-Fass.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Fass.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 99
+   }
   },
   "lassen": {
    "ipa": "ˈlasn̩",
-   "azure": "rules/azure/03aa7be1fbc8.mp3"
+   "azure": "rules/azure/03aa7be1fbc8.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/833c9d023bd1.mp3",
+    "source": "De-lassen.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-lassen.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 97
+   }
   },
   "Klasse": {
    "ipa": "ˈklasə",
-   "azure": "rules/azure/b98ac3093388.mp3"
+   "azure": "rules/azure/b98ac3093388.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/398b7e16b7e0.mp3",
+    "source": "De-Klasse.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Klasse.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 96
+   }
   },
   "besser": {
    "ipa": "ˈbɛsɐ",
-   "azure": "rules/azure/9909a5401c31.mp3"
+   "azure": "rules/azure/9909a5401c31.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/10dc9dac8256.mp3",
+    "source": "De-besser.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-besser.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   },
   "Messer": {
    "ipa": "ˈmɛsɐ",
-   "azure": "rules/azure/a813e760fb96.mp3"
+   "azure": "rules/azure/a813e760fb96.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/6bb6c9212e45.mp3",
+    "source": "De-Messer.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Messer.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   },
   "Schloss": {
    "ipa": "ʃlɔs",

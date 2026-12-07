@@ -4344,7 +4344,19 @@
   "cands": [
    "De-nass.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-nass.ogg": "ok: 99"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/5f3c4f1bcb85.mp3",
+   "source": "De-nass.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-nass.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "Fass": {
   "ipa": "fas",
@@ -4354,7 +4366,19 @@
   "cands": [
    "De-Fass.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Fass.ogg": "ok: 99"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/49dc317e3b1c.mp3",
+   "source": "De-Fass.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Fass.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "lassen": {
   "ipa": "ˈlasn̩",
@@ -4367,7 +4391,19 @@
    "De-lassen3.ogg",
    "De-at-lassen.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-lassen.ogg": "ok: 97"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/833c9d023bd1.mp3",
+   "source": "De-lassen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-lassen.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 97
+  },
+  "native_done": true
  },
  "Klasse": {
   "ipa": "ˈklasə",
@@ -4377,7 +4413,19 @@
   "cands": [
    "De-Klasse.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Klasse.ogg": "ok: 96"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/398b7e16b7e0.mp3",
+   "source": "De-Klasse.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Klasse.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 96
+  },
+  "native_done": true
  },
  "besser": {
   "ipa": "ˈbɛsɐ",
@@ -4388,7 +4436,19 @@
    "De-besser.ogg",
    "De-besser2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-besser.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/10dc9dac8256.mp3",
+   "source": "De-besser.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-besser.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "wissen": {
   "ipa": "ˈvɪsn̩",
@@ -4424,7 +4484,19 @@
    "LL-Q188 (deu)-Sebastian Wallroth-Messer.wav",
    "De-at-Messer.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Messer.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/6bb6c9212e45.mp3",
+   "source": "De-Messer.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Messer.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Schloss": {
   "ipa": "ʃlɔs",

@@ -1,6 +1,6 @@
 # Rules module word data
 
-271 of 271 words usable. 263 have a native recording, 0 have none on Commons (Azure only), 8 still pending.
+271 of 271 words usable. 269 have a native recording, 0 have none on Commons (Azure only), 2 still pending.
 
 ## Dropped words
 
@@ -272,11 +272,11 @@
 | Kuss | kʊs | german 100 |
 | Nuss | nʊs | german 100 |
 | Pass | pas | german 98 |
-| nass | nas | pending |
-| Fass | fas | pending |
-| lassen | ˈlasn̩ | pending |
-| Klasse | ˈklasə | pending |
-| besser | ˈbɛsɐ | pending |
-| Messer | ˈmɛsɐ | pending |
+| nass | nas | german 99 |
+| Fass | fas | german 99 |
+| lassen | ˈlasn̩ | german 97 |
+| Klasse | ˈklasə | german 96 |
+| besser | ˈbɛsɐ | german 100 |
+| Messer | ˈmɛsɐ | german 100 |
 | Schloss | ʃlɔs | pending |
 | Schüssel | ˈʃʏsl̩ | pending |
