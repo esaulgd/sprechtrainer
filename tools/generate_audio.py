@@ -9,6 +9,8 @@ Writes audio/<hash>.mp3 and audio/manifest.json (German text -> file name).
 The key is read from the environment and is never written anywhere.
 """
 import argparse, hashlib, json, os, re, sys, time, urllib.request, urllib.error
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import trim_audio  # noqa: E402  (cuts Azure's ~0.2 s of leading silence)
 from xml.sax.saxutils import escape
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -70,7 +72,7 @@ def main():
         name = file_for(t, voice)
         path = os.path.join(AUDIO_DIR, name)
         if a.force or not os.path.exists(path):
-            data = synth(t, voice, key, region)
+            data = trim_audio.trim_bytes(synth(t, voice, key, region))
             open(path, "wb").write(data); made += 1
             time.sleep(0.25)
         files[t] = name

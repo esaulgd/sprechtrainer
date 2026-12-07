@@ -17,7 +17,7 @@ Writes audio/native/*.mp3, audio/native/manifest.json and qa/native-selection.md
 import hashlib, json, os, re, subprocess, sys, time, urllib.error, urllib.parse, urllib.request, zipfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import check_audio  # noqa: E402  (to_wav16k, assess, summarize)
+import check_audio, trim_audio  # noqa: E402  (to_wav16k, assess, summarize; leading-silence trim)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "audio", "native")
@@ -90,8 +90,9 @@ def to_mp3(raw, src_name):
     ext = os.path.splitext(src_name)[1] or ".ogg"
     tmp = os.path.join("/tmp", "native_in" + ext)
     open(tmp, "wb").write(raw)
-    return subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-i", tmp, "-af", TRIM, "-ac", "1", "-ar", "24000",
-                           "-b:a", "64k", "-f", "mp3", "-"], check=True, capture_output=True).stdout
+    mp3 = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-i", tmp, "-af", TRIM, "-ac", "1", "-ar", "24000",
+                          "-b:a", "64k", "-f", "mp3", "-"], check=True, capture_output=True).stdout
+    return trim_audio.trim_bytes(mp3)   # silenceremove keeps up to 0.12 s; cut it to a quick start
 
 def duration(mp3):
     p = os.path.join("/tmp", "native_dur.mp3"); open(p, "wb").write(mp3)

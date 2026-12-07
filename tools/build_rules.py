@@ -18,7 +18,7 @@ Writes data/rules.json, audio/rules/*.mp3, audio/rules/azure/*.mp3 and qa/rules-
 import hashlib, json, os, re, sys, time, unicodedata, urllib.error, urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import check_audio, check_native, fetch_ipa, fetch_native, generate_audio  # noqa: E402
+import check_audio, check_native, fetch_ipa, fetch_native, generate_audio, trim_audio  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "audio", "rules")
@@ -182,7 +182,7 @@ def main():
     for w in good:
         fn = "rules/azure/" + hashlib.sha1(f"{VOICE}|{w}".encode()).hexdigest()[:12] + ".mp3"
         if not os.path.exists(os.path.join(ROOT, "audio", fn)):
-            open(os.path.join(ROOT, "audio", fn), "wb").write(generate_audio.synth(w, VOICE, key, region))
+            open(os.path.join(ROOT, "audio", fn), "wb").write(trim_audio.trim_bytes(generate_audio.synth(w, VOICE, key, region)))
             made += 1; time.sleep(0.25)
         state[w]["azure"] = fn
     print(f"Azure audio: {made} new files", flush=True)

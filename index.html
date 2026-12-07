@@ -549,7 +549,7 @@ input[type=checkbox]{width:20px;height:20px;accent-color:var(--accent)}
    Compiled to roughly follow Duolingo German Section 1 (units 1–4) and the
    free Memrise German lessons up to "Saying How Long You're Staying".
    The German text is the card's id: fixing a typo resets that card. */
-const APP_VERSION = "0.16";
+const APP_VERSION = "0.17";
 
 const VOCAB_RAW = `Café|hallo|hello
 Café|tschüss|bye
@@ -1447,26 +1447,23 @@ function renderCredits(){
     ? `${c} cards and ${rn} rule words have a recording by a native speaker from Wiktionary / Wikimedia Commons, used under these licenses:`
     : "No native recordings loaded yet.";
 }
+/* Audio files are downloaded ahead of time (the current and the next card) and kept in memory,
+   so tapping play starts the sound at once instead of waiting for the network. */
+const audioBlobs = new Map();   // url → object URL (ready) or a Promise (downloading)
+function prefetchAudio(url){
+  if (!url || audioBlobs.has(url)) return;
+  const p = fetch(url).then(r => r.ok ? r.blob() : null)
+    .then(b => { if (b) audioBlobs.set(url, URL.createObjectURL(b)); else audioBlobs.delete(url); })
+    .catch(() => audioBlobs.delete(url));
+  audioBlobs.set(url, p);
+}
+const readyUrl = url => { const v = audioBlobs.get(url); return typeof v === "string" ? v : url; };
 function preloadModel(text){
-  const f = modelFiles[text];
-  if (f && !modelEl.src.endsWith("audio/" + f)){ modelEl.src = "audio/" + f; try{ modelEl.load(); }catch(e){} }
+  if (modelFiles[text]) prefetchAudio("audio/" + modelFiles[text]);
+  const n = nativeCards[text] || {};
+  for (const id of ["german", "swiss", "austrian"]) if (n[id]) prefetchAudio("audio/" + n[id].file);
 }
-function playModelFile(file){
-  return new Promise(resolve => {
-    try{
-      if (!modelEl.src.endsWith("audio/" + file)) modelEl.src = "audio/" + file;
-      modelEl.currentTime = 0;
-      const rate = store.settings.slow ? 0.7 : 1;
-      modelEl.playbackRate = rate;
-      modelEl.preservesPitch = true; modelEl.webkitPreservesPitch = true;
-      let done = false;
-      const finish = () => { if (!done){ done = true; resolve(); } };
-      modelEl.onended = finish; modelEl.onerror = finish;
-      const p = modelEl.play();
-      if (p && p.catch) p.catch(finish);
-    }catch(e){ resolve(); }
-  });
-}
+function playModelFile(file){ return playFileOn(modelEl, "audio/" + file); }
 function speakModel(text){
   if (modelFiles[text]) return playModelFile(modelFiles[text]);
   return speakDevice(text);
@@ -1742,9 +1739,11 @@ function playSource(id, card){
   return speakDevice(card.de);
 }
 function playFileOn(el, url){
+  prefetchAudio(url);                       // for next time, if it wasn't downloaded yet
   return new Promise(resolve => {
     try{
-      if (!el.src.endsWith(url)) el.src = url;
+      const src = readyUrl(url);
+      if (el.dataset.src !== src){ el.src = src; el.dataset.src = src; }
       el.currentTime = 0;
       el.playbackRate = store.settings.slow ? 0.7 : 1;
       el.preservesPitch = true; el.webkitPreservesPitch = true;
@@ -1839,6 +1838,7 @@ function showNext(){
   const card = CARDS.find(c => c.id === item.id);
   cur = { item, card, rating: 0, recorded: 0, revealed: false };
   preloadModel(card.de);
+  if (queue[1]) preloadModel(queue[1].id);
   document.getElementById("ipa").hidden = true; document.getElementById("phtip").hidden = true;
   document.getElementById("c-group").textContent = card.group;
   document.getElementById("c-badge").textContent = item.isNew ? "New" : (item.failed ? "Again" : "Review");
@@ -2077,6 +2077,12 @@ function wordSources(word){
   if (!out.length && synth) out.push({ id: "phone", url: null, title: "Your phone's built-in voice" });
   return out;
 }
+function prefetchWord(word){ for (const s of wordSources(word)) if (s.url) prefetchAudio(s.url); }
+function prefetchItem(it){
+  if (!it) return;
+  if (it.type === "pair"){ prefetchWord(it.pair.long); prefetchWord(it.pair.short); }
+  else prefetchWord(it.word);
+}
 function playWordSource(word, src){
   if (!src) return Promise.resolve();
   if (!src.url) return speakDevice(word);
@@ -2161,6 +2167,8 @@ function startLesson(rule){
   document.getElementById("rl-text").innerHTML = rule.lesson;
   const ex = document.getElementById("rl-ex");
   ex.innerHTML = "";
+  if (rule.kind === "hear") usablePairs().slice(0, 4).forEach(p => { prefetchWord(p.long); prefetchWord(p.short); });
+  else usableWords(rule).slice(0, 4).forEach(w => prefetchWord(w.word));
   if (rule.kind === "hear"){
     document.getElementById("rl-exhead").textContent = "Pairs: tap to hear long, then short";
     for (const p of usablePairs().slice(0, 4)){
@@ -2208,6 +2216,7 @@ function showItem(){
   if (rMyUrl){ URL.revokeObjectURL(rMyUrl); rMyUrl = null; rMyAudio = null; }
   const { rule, items, i } = rcur;
   const step = `${i + 1} of ${items.length}`;
+  prefetchItem(items[i]); prefetchItem(items[i + 1]);
   if (rule.kind === "hear") return showQuiz(items[i], step);   // a pair, or a single word: long or short?
   const w = items[i];
   rcur.item = w; rcur.recorded = 0; rcur.revealed = false; rcur.rating = 0; rcur.last = null;
