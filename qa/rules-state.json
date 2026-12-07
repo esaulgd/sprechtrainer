@@ -4049,7 +4049,19 @@
    "De-groß2.ogg",
    "De-at-groß.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-groß.ogg": "ok: 99"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/130644131075.mp3",
+   "source": "De-groß.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-gro%C3%9F.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "Gruß": {
   "ipa": "ɡʁuːs",
@@ -4060,7 +4072,19 @@
    "De-Gruß.ogg",
    "De-Gruß2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Gruß.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/d2a8b50958c1.mp3",
+   "source": "De-Gruß.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Gru%C3%9F.ogg",
+   "artist": "Holunder Gabriel",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "süß": {
   "ipa": "zyːs",
@@ -4072,7 +4096,19 @@
    "De-süß2.ogg",
    "De-at-süß.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-süß.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/5d43db610530.mp3",
+   "source": "De-süß.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-s%C3%BC%C3%9F.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Soße": {
   "ipa": "ˈzoːsə",
@@ -4082,7 +4118,19 @@
   "cands": [
    "De-Soße.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Soße.ogg": "ok: 98"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/ddfcb6374934.mp3",
+   "source": "De-Soße.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-So%C3%9Fe.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 98
+  },
+  "native_done": true
  },
  "Grüße": {
   "ipa": "ˈɡʁyːsə",
@@ -4094,7 +4142,19 @@
    "De-Grüße2.ogg",
    "De-at-Grüße.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Grüße.ogg": "ok: 99"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/6597327cbca9.mp3",
+   "source": "De-Grüße.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Gr%C3%BC%C3%9Fe.ogg",
+   "artist": "Holunder Gabriel",
+   "license": "CC BY-SA 4.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "Füße": {
   "ipa": "ˈfyːsə",
@@ -4105,7 +4165,19 @@
    "De-Füße.ogg",
    "De-Füße2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Füße.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/c1738ede6631.mp3",
+   "source": "De-Füße.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-F%C3%BC%C3%9Fe.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "bloß": {
   "ipa": "bloːs",

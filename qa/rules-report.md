@@ -1,6 +1,6 @@
 # Rules module word data
 
-271 of 271 words usable. 251 have a native recording, 0 have none on Commons (Azure only), 20 still pending.
+271 of 271 words usable. 257 have a native recording, 0 have none on Commons (Azure only), 14 still pending.
 
 ## Dropped words
 
@@ -260,12 +260,12 @@
 | Post | pɔst | german 99 |
 | Straße | ˈʃtʁaːsə | german 100 |
 | Fuß | fuːs | german 100 |
-| groß | ɡʁoːs | pending |
-| Gruß | ɡʁuːs | pending |
-| süß | zyːs | pending |
-| Soße | ˈzoːsə | pending |
-| Grüße | ˈɡʁyːsə | pending |
-| Füße | ˈfyːsə | pending |
+| groß | ɡʁoːs | german 99 |
+| Gruß | ɡʁuːs | german 100 |
+| süß | zyːs | german 100 |
+| Soße | ˈzoːsə | german 98 |
+| Grüße | ˈɡʁyːsə | german 99 |
+| Füße | ˈfyːsə | german 100 |
 | bloß | bloːs | pending |
 | Maß | maːs | pending |
 | Fluss | flʊs | pending |
