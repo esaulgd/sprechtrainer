@@ -276,27 +276,81 @@
   },
   "Hölle": {
    "ipa": "ˈhœlə",
-   "azure": "rules/azure/905eeca15bd3.mp3"
+   "azure": "rules/azure/905eeca15bd3.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/f17f8d9a121c.mp3",
+    "source": "De-Hölle.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-H%C3%B6lle.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "Rate": {
    "ipa": "ˈʁaːtə",
-   "azure": "rules/azure/f7bb84bddcc4.mp3"
+   "azure": "rules/azure/f7bb84bddcc4.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/760e3ebfba4b.mp3",
+    "source": "De-Rate.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Rate.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 97
+   }
   },
   "Ratte": {
    "ipa": "ˈʁatə",
-   "azure": "rules/azure/0713905dd0d7.mp3"
+   "azure": "rules/azure/0713905dd0d7.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/e1f622ee56b0.mp3",
+    "source": "De-Ratte.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Ratte.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 95
+   }
   },
   "lahm": {
    "ipa": "laːm",
-   "azure": "rules/azure/e3d5476fd6a2.mp3"
+   "azure": "rules/azure/e3d5476fd6a2.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/7f1e7578cfd0.mp3",
+    "source": "De-lahm.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-lahm.ogg",
+    "artist": "Lars Engelmann",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   },
   "Lamm": {
    "ipa": "lam",
-   "azure": "rules/azure/67914bf2e179.mp3"
+   "azure": "rules/azure/67914bf2e179.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/ac5ce5dc0eed.mp3",
+    "source": "De-Lamm.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Lamm.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "fühlen": {
    "ipa": "ˈfyːlən",
-   "azure": "rules/azure/1fc91859c457.mp3"
+   "azure": "rules/azure/1fc91859c457.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/587bed7fcf34.mp3",
+    "source": "De-fühlen.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-f%C3%BChlen.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 96
+   }
   },
   "füllen": {
    "ipa": "ˈfʏlən",

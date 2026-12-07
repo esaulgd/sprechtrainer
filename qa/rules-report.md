@@ -1,6 +1,6 @@
 # Rules module word data
 
-271 of 271 words usable. 21 have a native recording, 0 have none on Commons (Azure only), 250 still pending.
+271 of 271 words usable. 27 have a native recording, 0 have none on Commons (Azure only), 244 still pending.
 
 ## Dropped words
 
@@ -30,12 +30,12 @@
 | Kahn | kaːn | german 99 |
 | kann | kan | german 98 |
 | Höhle | ˈhøːlə | german 100 |
-| Hölle | ˈhœlə | pending |
-| Rate | ˈʁaːtə | pending |
-| Ratte | ˈʁatə | pending |
-| lahm | laːm | pending |
-| Lamm | lam | pending |
-| fühlen | ˈfyːlən | pending |
+| Hölle | ˈhœlə | german 100 |
+| Rate | ˈʁaːtə | german 97 |
+| Ratte | ˈʁatə | german 95 |
+| lahm | laːm | german 100 |
+| Lamm | lam | german 100 |
+| fühlen | ˈfyːlən | german 96 |
 | füllen | ˈfʏlən | pending |
 | Mus | muːs | pending |
 | muss | mʊs | pending |

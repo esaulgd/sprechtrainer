@@ -486,7 +486,19 @@
    "De-Hölle.ogg",
    "De-at-Hölle.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Hölle.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/f17f8d9a121c.mp3",
+   "source": "De-Hölle.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-H%C3%B6lle.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Rate": {
   "ipa": "ˈʁaːtə",
@@ -497,7 +509,19 @@
    "De-Rate.ogg",
    "De-at-Rate.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Rate.ogg": "ok: 97"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/760e3ebfba4b.mp3",
+   "source": "De-Rate.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Rate.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 97
+  },
+  "native_done": true
  },
  "Ratte": {
   "ipa": "ˈʁatə",
@@ -507,7 +531,19 @@
   "cands": [
    "De-Ratte.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Ratte.ogg": "ok: 95"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/e1f622ee56b0.mp3",
+   "source": "De-Ratte.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Ratte.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 95
+  },
+  "native_done": true
  },
  "lahm": {
   "ipa": "laːm",
@@ -518,7 +554,19 @@
    "De-lahm.ogg",
    "De-lahm2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-lahm.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/7f1e7578cfd0.mp3",
+   "source": "De-lahm.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-lahm.ogg",
+   "artist": "Lars Engelmann",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Lamm": {
   "ipa": "lam",
@@ -528,7 +576,19 @@
   "cands": [
    "De-Lamm.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Lamm.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/ac5ce5dc0eed.mp3",
+   "source": "De-Lamm.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Lamm.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "fühlen": {
   "ipa": "ˈfyːlən",
@@ -539,7 +599,19 @@
    "De-fühlen.ogg",
    "De-fühlen2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-fühlen.ogg": "ok: 96"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/587bed7fcf34.mp3",
+   "source": "De-fühlen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-f%C3%BChlen.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 96
+  },
+  "native_done": true
  },
  "füllen": {
   "ipa": "ˈfʏlən",
