@@ -1,6 +1,6 @@
 # Rules module word data
 
-271 of 271 words usable. 269 have a native recording, 0 have none on Commons (Azure only), 2 still pending.
+271 of 271 words usable. 271 have a native recording, 0 have none on Commons (Azure only), 0 still pending.
 
 ## Dropped words
 
@@ -278,5 +278,5 @@
 | Klasse | ˈklasə | german 96 |
 | besser | ˈbɛsɐ | german 100 |
 | Messer | ˈmɛsɐ | german 100 |
-| Schloss | ʃlɔs | pending |
-| Schüssel | ˈʃʏsl̩ | pending |
+| Schloss | ʃlɔs | german 100 |
+| Schüssel | ˈʃʏsl̩ | german 100 |

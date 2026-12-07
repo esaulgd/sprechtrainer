@@ -4506,7 +4506,19 @@
   "cands": [
    "De-Schloss.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Schloss.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/bb1e67fc0235.mp3",
+   "source": "De-Schloss.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Schloss.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Schüssel": {
   "ipa": "ˈʃʏsl̩",
@@ -4516,7 +4528,19 @@
   "cands": [
    "De-Schüssel.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Schüssel.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/9ecac0506cd2.mp3",
+   "source": "De-Schüssel.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Sch%C3%BCssel.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Bann": {
   "ipa": "ban",
