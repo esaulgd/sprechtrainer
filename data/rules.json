@@ -1446,27 +1446,81 @@
   },
   "spucken": {
    "ipa": "ˈʃpʊkn̩",
-   "azure": "rules/azure/1112952e7d36.mp3"
+   "azure": "rules/azure/1112952e7d36.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/9b8cdfd33c29.mp3",
+    "source": "De-spucken.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-spucken.ogg",
+    "artist": "Own work",
+    "license": "CC BY-SA 3.0",
+    "score": 92
+   }
   },
   "Pute": {
    "ipa": "ˈpuːtə",
-   "azure": "rules/azure/7fd9bdc34f4a.mp3"
+   "azure": "rules/azure/7fd9bdc34f4a.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/90c255e4de31.mp3",
+    "source": "De-Pute.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Pute.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 95
+   }
   },
   "Putte": {
    "ipa": "ˈpʊtə",
-   "azure": "rules/azure/46ff3e31d5c0.mp3"
+   "azure": "rules/azure/46ff3e31d5c0.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/7706f2f7f8e1.mp3",
+    "source": "De-Putte.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Putte.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 95
+   }
   },
   "Zug": {
    "ipa": "t͡suːk",
-   "azure": "rules/azure/3c82f22daace.mp3"
+   "azure": "rules/azure/3c82f22daace.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/2e0a7c5cce36.mp3",
+    "source": "DE-Zug.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-R%C3%B6tz-Zug.oga",
+    "artist": "No machine-readable author provided. Redlinux assumed (based on copyright claims).",
+    "license": "Public domain",
+    "score": 99
+   }
   },
   "zuck": {
    "ipa": "t͡sʊk",
-   "azure": "rules/azure/c23f8a10f2ad.mp3"
+   "azure": "rules/azure/c23f8a10f2ad.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/c0b2612a6786.mp3",
+    "source": "De-zuck.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-zuck.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 99
+   }
   },
   "Düne": {
    "ipa": "ˈdyːnə",
-   "azure": "rules/azure/6f69acaa2c44.mp3"
+   "azure": "rules/azure/6f69acaa2c44.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/89cb9c8df88c.mp3",
+    "source": "De-Düne.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-D%C3%BCne.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 96
+   }
   },
   "dünne": {
    "ipa": "ˈdʏnə",

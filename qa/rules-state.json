@@ -4231,7 +4231,19 @@
    "De-spucken2.ogg",
    "De-spucken3.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-spucken.ogg": "ok: 92"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/9b8cdfd33c29.mp3",
+   "source": "De-spucken.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-spucken.ogg",
+   "artist": "Own work",
+   "license": "CC BY-SA 3.0",
+   "score": 92
+  },
+  "native_done": true
  },
  "Pute": {
   "ipa": "ˈpuːtə",
@@ -4241,7 +4253,19 @@
   "cands": [
    "De-Pute.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Pute.ogg": "ok: 95"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/90c255e4de31.mp3",
+   "source": "De-Pute.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Pute.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 95
+  },
+  "native_done": true
  },
  "Putte": {
   "ipa": "ˈpʊtə",
@@ -4251,7 +4275,19 @@
   "cands": [
    "De-Putte.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Putte.ogg": "ok: 95"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/7706f2f7f8e1.mp3",
+   "source": "De-Putte.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Putte.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 95
+  },
+  "native_done": true
  },
  "Zug": {
   "ipa": "t͡suːk",
@@ -4262,7 +4298,19 @@
    "DE-Zug.ogg",
    "De-Zug2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "DE-Zug.ogg": "ok: 99"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/2e0a7c5cce36.mp3",
+   "source": "DE-Zug.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-R%C3%B6tz-Zug.oga",
+   "artist": "No machine-readable author provided. Redlinux assumed (based on copyright claims).",
+   "license": "Public domain",
+   "score": 99
+  },
+  "native_done": true
  },
  "zuck": {
   "ipa": "t͡sʊk",
@@ -4272,7 +4320,19 @@
   "cands": [
    "De-zuck.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-zuck.ogg": "ok: 99"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/c0b2612a6786.mp3",
+   "source": "De-zuck.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-zuck.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "Düne": {
   "ipa": "ˈdyːnə",
@@ -4282,7 +4342,19 @@
   "cands": [
    "De-Düne.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Düne.ogg": "ok: 96"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/89cb9c8df88c.mp3",
+   "source": "De-Düne.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-D%C3%BCne.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 96
+  },
+  "native_done": true
  },
  "dünne": {
   "ipa": "ˈdʏnə",

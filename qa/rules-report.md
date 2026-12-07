@@ -1,6 +1,6 @@
 # Rules module word data
 
-271 of 271 words usable. 111 have a native recording, 0 have none on Commons (Azure only), 160 still pending.
+271 of 271 words usable. 117 have a native recording, 0 have none on Commons (Azure only), 154 still pending.
 
 ## Dropped words
 
@@ -120,12 +120,12 @@
 | Buße | ˈbuːsə | german 96 |
 | Busse | ˈbʊsə | german 100 |
 | spuken | ˈʃpuːkn̩ | german 95 |
-| spucken | ˈʃpʊkn̩ | pending |
-| Pute | ˈpuːtə | pending |
-| Putte | ˈpʊtə | pending |
-| Zug | t͡suːk | pending |
-| zuck | t͡sʊk | pending |
-| Düne | ˈdyːnə | pending |
+| spucken | ˈʃpʊkn̩ | german 92 |
+| Pute | ˈpuːtə | german 95 |
+| Putte | ˈpʊtə | german 95 |
+| Zug | t͡suːk | german 99 |
+| zuck | t͡sʊk | german 99 |
+| Düne | ˈdyːnə | german 96 |
 | dünne | ˈdʏnə | pending |
 | Wüste | ˈvyːstə | pending |
 | wüsste | ˈvʏstə | pending |
