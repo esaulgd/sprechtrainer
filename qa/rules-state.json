@@ -623,7 +623,19 @@
    "De-füllen2.ogg",
    "De-at-füllen.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-füllen.ogg": "ok: 90"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/fb7b8cd13f36.mp3",
+   "source": "De-füllen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-f%C3%BCllen.ogg",
+   "artist": "myself",
+   "license": "CC BY-SA 3.0",
+   "score": 90
+  },
+  "native_done": true
  },
  "Mus": {
   "ipa": "muːs",
@@ -633,7 +645,19 @@
   "cands": [
    "De-Mus.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Mus.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/45c8492930b6.mp3",
+   "source": "De-Mus.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Mus.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "muss": {
   "ipa": "mʊs",
@@ -644,7 +668,19 @@
    "De-muss.ogg",
    "De-muss2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-muss.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/7691f94a3502.mp3",
+   "source": "De-muss.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-muss.ogg",
+   "artist": "Dinock90",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "ihn": {
   "ipa": "iːn",
@@ -656,7 +692,19 @@
    "De-ihn2.ogg",
    "de-ihn.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-ihn.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/82a97b85a5a8.mp3",
+   "source": "De-ihn.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-ihn.ogg",
+   "artist": "joni",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "in": {
   "ipa": "ɪn",
@@ -667,7 +715,19 @@
    "De-in.ogg",
    "De-in2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-in.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/da6c72e805ac.mp3",
+   "source": "De-in.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-in.ogg",
+   "artist": "joni",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "den": {
   "ipa": "deːn",
@@ -678,7 +738,19 @@
    "De-den.ogg",
    "De-den2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-den.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/958734945aa3.mp3",
+   "source": "De-den.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-den.ogg",
+   "artist": "joni",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "denn": {
   "ipa": "dɛn",

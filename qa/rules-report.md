@@ -1,6 +1,6 @@
 # Rules module word data
 
-271 of 271 words usable. 27 have a native recording, 0 have none on Commons (Azure only), 244 still pending.
+271 of 271 words usable. 33 have a native recording, 0 have none on Commons (Azure only), 238 still pending.
 
 ## Dropped words
 
@@ -36,12 +36,12 @@
 | lahm | laːm | german 100 |
 | Lamm | lam | german 100 |
 | fühlen | ˈfyːlən | german 96 |
-| füllen | ˈfʏlən | pending |
-| Mus | muːs | pending |
-| muss | mʊs | pending |
-| ihn | iːn | pending |
-| in | ɪn | pending |
-| den | deːn | pending |
+| füllen | ˈfʏlən | german 90 |
+| Mus | muːs | german 100 |
+| muss | mʊs | german 100 |
+| ihn | iːn | german 100 |
+| in | ɪn | german 100 |
+| den | deːn | german 100 |
 | denn | dɛn | pending |
 | wen | veːn | pending |
 | wenn | vɛn | pending |
