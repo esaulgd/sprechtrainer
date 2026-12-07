@@ -822,27 +822,81 @@
   },
   "wessen": {
    "ipa": "ˈvɛsn̩",
-   "azure": "rules/azure/60c06c43dd37.mp3"
+   "azure": "rules/azure/60c06c43dd37.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/39b95f9348d0.mp3",
+    "source": "De-wessen.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-wessen.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 94
+   }
   },
   "Heer": {
    "ipa": "heːɐ̯",
-   "azure": "rules/azure/ce612b201cc6.mp3"
+   "azure": "rules/azure/ce612b201cc6.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/e1dd57191e21.mp3",
+    "source": "De-Heer.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Heer.ogg",
+    "artist": "unknown",
+    "license": "Public domain",
+    "score": 99
+   }
   },
   "Herr": {
    "ipa": "hɛʁ",
-   "azure": "rules/azure/a9f8d572b07e.mp3"
+   "azure": "rules/azure/a9f8d572b07e.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/1400e08ad5b7.mp3",
+    "source": "De-Herr.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Herr.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "Kehle": {
    "ipa": "ˈkeːlə",
-   "azure": "rules/azure/65595bd6e34d.mp3"
+   "azure": "rules/azure/65595bd6e34d.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/eef9a0af4e25.mp3",
+    "source": "De-Kehle.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Kehle.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "Kelle": {
    "ipa": "ˈkɛlə",
-   "azure": "rules/azure/2f76d367106e.mp3"
+   "azure": "rules/azure/2f76d367106e.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/7a3603b67d13.mp3",
+    "source": "De-Kelle.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Kelle.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 89
+   }
   },
   "beten": {
    "ipa": "ˈbeːtn̩",
-   "azure": "rules/azure/4c88da938ea7.mp3"
+   "azure": "rules/azure/4c88da938ea7.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/761233fc2ba7.mp3",
+    "source": "De-beten.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-beten.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 97
+   }
   },
   "betten": {
    "ipa": "ˈbɛtn̩",

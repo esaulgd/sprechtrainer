@@ -1,6 +1,6 @@
 # Rules module word data
 
-271 of 271 words usable. 63 have a native recording, 0 have none on Commons (Azure only), 208 still pending.
+271 of 271 words usable. 69 have a native recording, 0 have none on Commons (Azure only), 202 still pending.
 
 ## Dropped words
 
@@ -72,12 +72,12 @@
 | fehlen | ˈfeːlən | german 95 |
 | fällen | ˈfɛlən | german 95 |
 | Wesen | ˈveːzn̩ | german 95 |
-| wessen | ˈvɛsn̩ | pending |
-| Heer | heːɐ̯ | pending |
-| Herr | hɛʁ | pending |
-| Kehle | ˈkeːlə | pending |
-| Kelle | ˈkɛlə | pending |
-| beten | ˈbeːtn̩ | pending |
+| wessen | ˈvɛsn̩ | german 94 |
+| Heer | heːɐ̯ | german 99 |
+| Herr | hɛʁ | german 100 |
+| Kehle | ˈkeːlə | german 100 |
+| Kelle | ˈkɛlə | german 89 |
+| beten | ˈbeːtn̩ | german 97 |
 | betten | ˈbɛtn̩ | pending |
 | wählen | ˈvɛːlən | pending |
 | Wellen | ˈvɛlən | pending |
