@@ -1,6 +1,6 @@
 # Rules module word data
 
-271 of 271 words usable. 46 have a native recording, 0 have none on Commons (Azure only), 225 still pending.
+271 of 271 words usable. 52 have a native recording, 0 have none on Commons (Azure only), 219 still pending.
 
 ## Dropped words
 
@@ -55,12 +55,12 @@
 | Kamm | kam | german 100 |
 | Haken | ˈhaːkn̩ | german 93 |
 | hacken | ˈhakn̩ | german 93 |
-| Hase | ˈhaːzə | pending |
-| hasse | ˈhasə | pending |
-| Maße | ˈmaːsə | pending |
-| Masse | ˈmasə | pending |
-| fahl | faːl | pending |
-| Fall | fal | pending |
+| Hase | ˈhaːzə | german 98 |
+| hasse | ˈhasə | german 98 |
+| Maße | ˈmaːsə | german 98 |
+| Masse | ˈmasə | german 98 |
+| fahl | faːl | german 100 |
+| Fall | fal | german 100 |
 | Stahl | ʃtaːl | pending |
 | Stall | ʃtal | pending |
 | Aal | aːl | pending |

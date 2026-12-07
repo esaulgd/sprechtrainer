@@ -1714,7 +1714,19 @@
   "cands": [
    "De-Hase.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Hase.ogg": "ok: 98"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/f465a3c38148.mp3",
+   "source": "De-Hase.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Hase.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 98
+  },
+  "native_done": true
  },
  "Tage": {
   "ipa": "ˈtaːɡə",
@@ -2825,7 +2837,19 @@
   "cands": [
    "De-hasse.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-hasse.ogg": "ok: 98"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/91cb664e0566.mp3",
+   "source": "De-hasse.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-hasse.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 98
+  },
+  "native_done": true
  },
  "Maße": {
   "ipa": "ˈmaːsə",
@@ -2835,7 +2859,19 @@
   "cands": [
    "De-Maße.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Maße.ogg": "ok: 98"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/435ffedd106c.mp3",
+   "source": "De-Maße.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Ma%C3%9Fe.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 98
+  },
+  "native_done": true
  },
  "Masse": {
   "ipa": "ˈmasə",
@@ -2846,7 +2882,19 @@
    "De-Masse.ogg",
    "De-at-Masse.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Masse.ogg": "ok: 98"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/93bdcc642dc7.mp3",
+   "source": "De-Masse.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Masse.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 98
+  },
+  "native_done": true
  },
  "fahl": {
   "ipa": "faːl",
@@ -2857,7 +2905,19 @@
    "De-fahl.ogg",
    "De-at-fahl.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-fahl.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/9f9689826d3e.mp3",
+   "source": "De-fahl.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-fahl.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Fall": {
   "ipa": "fal",
@@ -2868,7 +2928,19 @@
    "De-Fall.ogg",
    "LL-Q188 (deu)-Sebastian Wallroth-Fall.wav"
   ],
-  "tried": {}
+  "tried": {
+   "De-Fall.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/96cf5a42038b.mp3",
+   "source": "De-Fall.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Fall.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Stahl": {
   "ipa": "ʃtaːl",

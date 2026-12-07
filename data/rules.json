@@ -601,27 +601,81 @@
   },
   "Hase": {
    "ipa": "ˈhaːzə",
-   "azure": "rules/azure/9ed94b8bbe28.mp3"
+   "azure": "rules/azure/9ed94b8bbe28.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/f465a3c38148.mp3",
+    "source": "De-Hase.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Hase.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 98
+   }
   },
   "hasse": {
    "ipa": "ˈhasə",
-   "azure": "rules/azure/6427a8b4cfff.mp3"
+   "azure": "rules/azure/6427a8b4cfff.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/91cb664e0566.mp3",
+    "source": "De-hasse.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-hasse.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 98
+   }
   },
   "Maße": {
    "ipa": "ˈmaːsə",
-   "azure": "rules/azure/41866b00ce08.mp3"
+   "azure": "rules/azure/41866b00ce08.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/435ffedd106c.mp3",
+    "source": "De-Maße.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Ma%C3%9Fe.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 98
+   }
   },
   "Masse": {
    "ipa": "ˈmasə",
-   "azure": "rules/azure/f63e3f0650e6.mp3"
+   "azure": "rules/azure/f63e3f0650e6.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/93bdcc642dc7.mp3",
+    "source": "De-Masse.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Masse.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 98
+   }
   },
   "fahl": {
    "ipa": "faːl",
-   "azure": "rules/azure/728bd77f2f34.mp3"
+   "azure": "rules/azure/728bd77f2f34.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/9f9689826d3e.mp3",
+    "source": "De-fahl.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-fahl.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "Fall": {
    "ipa": "fal",
-   "azure": "rules/azure/c3f8edbfff8a.mp3"
+   "azure": "rules/azure/c3f8edbfff8a.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/96cf5a42038b.mp3",
+    "source": "De-Fall.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Fall.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "Stahl": {
    "ipa": "ʃtaːl",
