@@ -1979,31 +1979,94 @@
   },
   "nehmen": {
    "ipa": "ˈneːmən",
-   "azure": "rules/azure/fda105d8cab6.mp3"
+   "azure": "rules/azure/fda105d8cab6.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/5a2a76fac6e0.mp3",
+    "source": "De-nehmen.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-nehmen.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 97
+   }
   },
   "Lehrer": {
    "ipa": "ˈleːʁɐ",
-   "azure": "rules/azure/f7bda2c00cfc.mp3"
+   "azure": "rules/azure/f7bda2c00cfc.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/d364056a0d9b.mp3",
+    "source": "De-Lehrer.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Lehrer.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   },
   "Stuhl": {
    "ipa": "ʃtuːl",
-   "azure": "rules/azure/d42fe8467bd4.mp3"
+   "azure": "rules/azure/d42fe8467bd4.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/7ea25a54e779.mp3",
+    "source": "De-Stuhl.OGG",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Stuhl.ogg",
+    "artist": "T.Voekler",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   },
   "Huhn": {
    "ipa": "huːn",
-   "azure": "rules/azure/562d611b3ed6.mp3"
+   "azure": "rules/azure/562d611b3ed6.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/a174516f8732.mp3",
+    "source": "De-Huhn.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Huhn.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 99
+   }
   },
   "Ohr": {
    "ipa": "oːɐ̯",
-   "azure": "rules/azure/77f4be4823fc.mp3"
+   "azure": "rules/azure/77f4be4823fc.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/d333c4cc1c99.mp3",
+    "source": "De-Ohr.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Ohr.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   },
   "mehr": {
    "ipa": "meːɐ̯",
-   "azure": "rules/azure/40aa2261d05b.mp3"
+   "azure": "rules/azure/40aa2261d05b.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/c917353c764b.mp3",
+    "source": "De-mehr.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-mehr.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   },
   "kühl": {
    "ipa": "kyːl",
-   "azure": "rules/azure/a44ce38dc00b.mp3"
+   "azure": "rules/azure/a44ce38dc00b.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/b67ead24b23a.mp3",
+    "source": "De-kühl.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-k%C3%BChl.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   },
   "Fehler": {
    "ipa": "ˈfeːlɐ",

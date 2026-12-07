@@ -1,6 +1,6 @@
 # Rules module word data
 
-271 of 271 words usable. 152 have a native recording, 0 have none on Commons (Azure only), 119 still pending.
+271 of 271 words usable. 159 have a native recording, 0 have none on Commons (Azure only), 112 still pending.
 
 ## Dropped words
 
@@ -161,13 +161,13 @@
 | Kuh | kuː | german 100 |
 | Schuh | ʃuː | german 100 |
 | Jahr | jaːɐ̯ | german 94 |
-| nehmen | ˈneːmən | pending |
-| Lehrer | ˈleːʁɐ | pending |
-| Stuhl | ʃtuːl | pending |
-| Huhn | huːn | pending |
-| Ohr | oːɐ̯ | pending |
-| mehr | meːɐ̯ | pending |
-| kühl | kyːl | pending |
+| nehmen | ˈneːmən | german 97 |
+| Lehrer | ˈleːʁɐ | german 100 |
+| Stuhl | ʃtuːl | german 100 |
+| Huhn | huːn | german 99 |
+| Ohr | oːɐ̯ | german 100 |
+| mehr | meːɐ̯ | german 100 |
+| kühl | kyːl | german 100 |
 | Fehler | ˈfeːlɐ | pending |
 | Mehl | meːl | pending |
 | früh | fʁyː | pending |
