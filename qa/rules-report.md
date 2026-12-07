@@ -1,6 +1,6 @@
 # Rules module word data
 
-271 of 271 words usable. 117 have a native recording, 0 have none on Commons (Azure only), 154 still pending.
+271 of 271 words usable. 123 have a native recording, 0 have none on Commons (Azure only), 148 still pending.
 
 ## Dropped words
 
@@ -126,12 +126,12 @@
 | Zug | t͡suːk | german 99 |
 | zuck | t͡sʊk | german 99 |
 | Düne | ˈdyːnə | german 96 |
-| dünne | ˈdʏnə | pending |
-| Wüste | ˈvyːstə | pending |
-| wüsste | ˈvʏstə | pending |
-| kommen | ˈkɔmən | pending |
-| Sonne | ˈzɔnə | pending |
-| Mutter | ˈmʊtɐ | pending |
+| dünne | ˈdʏnə | german 87 |
+| Wüste | ˈvyːstə | german 97 |
+| wüsste | ˈvʏstə | german 97 |
+| kommen | ˈkɔmən | german 96 |
+| Sonne | ˈzɔnə | german 99 |
+| Mutter | ˈmʊtɐ | german 99 |
 | Butter | ˈbʊtɐ | pending |
 | Wasser | ˈvasɐ | pending |
 | essen | ˈɛsn̩ | pending |

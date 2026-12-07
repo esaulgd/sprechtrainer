@@ -1524,27 +1524,81 @@
   },
   "dünne": {
    "ipa": "ˈdʏnə",
-   "azure": "rules/azure/bf8b50df670a.mp3"
+   "azure": "rules/azure/bf8b50df670a.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/70a421b1c6ae.mp3",
+    "source": "De-dünne.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-d%C3%BCnne.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 87
+   }
   },
   "Wüste": {
    "ipa": "ˈvyːstə",
-   "azure": "rules/azure/5ba86f644be3.mp3"
+   "azure": "rules/azure/5ba86f644be3.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/2c10d0913a6e.mp3",
+    "source": "De-Wüste.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-W%C3%BCste.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 97
+   }
   },
   "wüsste": {
    "ipa": "ˈvʏstə",
-   "azure": "rules/azure/562dbdd3efea.mp3"
+   "azure": "rules/azure/562dbdd3efea.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/5ed004b4d8ef.mp3",
+    "source": "De-wüsste.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-w%C3%BCsste.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 97
+   }
   },
   "kommen": {
    "ipa": "ˈkɔmən",
-   "azure": "rules/azure/5620e0a9483a.mp3"
+   "azure": "rules/azure/5620e0a9483a.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/01abd703643a.mp3",
+    "source": "De-kommen.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-kommen.ogg",
+    "artist": "User:Tosca",
+    "license": "CC BY-SA 3.0",
+    "score": 96
+   }
   },
   "Sonne": {
    "ipa": "ˈzɔnə",
-   "azure": "rules/azure/7692921bd163.mp3"
+   "azure": "rules/azure/7692921bd163.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/16a1128b7d01.mp3",
+    "source": "De-Sonne.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Sonne.ogg",
+    "artist": "unknown",
+    "license": "CC BY-SA 3.0",
+    "score": 99
+   }
   },
   "Mutter": {
    "ipa": "ˈmʊtɐ",
-   "azure": "rules/azure/71a4ad9e8223.mp3"
+   "azure": "rules/azure/71a4ad9e8223.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/04c4436a05e4.mp3",
+    "source": "De-Mutter.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Mutter.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 99
+   }
   },
   "Butter": {
    "ipa": "ˈbʊtɐ",
