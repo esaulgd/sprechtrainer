@@ -1966,7 +1966,19 @@
    "De-Liebe.ogg",
    "De-Liebe2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Liebe.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/0158496dda44.mp3",
+   "source": "De-Liebe.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Liebe.ogg",
+   "artist": "Pill",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Bier": {
   "ipa": "biːɐ̯",
@@ -1977,7 +1989,19 @@
    "De-Bier.ogg",
    "De-Bier2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Bier.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/98fd26fd2d94.mp3",
+   "source": "De-Bier.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Bier.ogg",
+   "artist": "unknown",
+   "license": "Public domain",
+   "score": 100
+  },
+  "native_done": true
  },
  "Brief": {
   "ipa": "bʁiːf",
@@ -1988,7 +2012,19 @@
    "De-Brief.ogg",
    "De-at-Brief.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Brief.ogg": "ok: 99"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/f0ac859bf349.mp3",
+   "source": "De-Brief.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Brief.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "viel": {
   "ipa": "fiːl",
@@ -1999,7 +2035,19 @@
    "De-viel.ogg",
    "De-viel2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-viel.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/1cdd09eb6182.mp3",
+   "source": "De-viel.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-viel.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "sieben": {
   "ipa": "ˈziːbn̩",
@@ -2011,7 +2059,19 @@
    "De-sieben2.ogg",
    "De-sieben3.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-sieben.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/2ea223cf2854.mp3",
+   "source": "De-sieben.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-sieben.ogg",
+   "artist": "joni",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "wie": {
   "ipa": "viː",
@@ -2029,7 +2089,19 @@
    "LL-Q188 (deu)-Sebastian Wallroth-wie.wav",
    "LL-Q188 (deu)-Student16 de-wie.wav"
   ],
-  "tried": {}
+  "tried": {
+   "De-wie.ogg": "ok: 98"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/7a8f7b9ac7f7.mp3",
+   "source": "De-wie.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-wie.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 98
+  },
+  "native_done": true
  },
  "nie": {
   "ipa": "niː",
@@ -2039,7 +2111,19 @@
   "cands": [
    "De-nie.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-nie.ogg": "ok: 90"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/51409e1b25a1.mp3",
+   "source": "De-nie.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-nie.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 90
+  },
+  "native_done": true
  },
  "hier": {
   "ipa": "hiːɐ̯",

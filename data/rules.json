@@ -2148,31 +2148,94 @@
   },
   "Liebe": {
    "ipa": "ˈliːbə",
-   "azure": "rules/azure/a22b1efb49a8.mp3"
+   "azure": "rules/azure/a22b1efb49a8.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/0158496dda44.mp3",
+    "source": "De-Liebe.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Liebe.ogg",
+    "artist": "Pill",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   },
   "Bier": {
    "ipa": "biːɐ̯",
-   "azure": "rules/azure/325115d3a05c.mp3"
+   "azure": "rules/azure/325115d3a05c.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/98fd26fd2d94.mp3",
+    "source": "De-Bier.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Bier.ogg",
+    "artist": "unknown",
+    "license": "Public domain",
+    "score": 100
+   }
   },
   "Brief": {
    "ipa": "bʁiːf",
-   "azure": "rules/azure/c18c74cfed83.mp3"
+   "azure": "rules/azure/c18c74cfed83.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/f0ac859bf349.mp3",
+    "source": "De-Brief.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Brief.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 99
+   }
   },
   "viel": {
    "ipa": "fiːl",
-   "azure": "rules/azure/1d63b7064252.mp3"
+   "azure": "rules/azure/1d63b7064252.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/1cdd09eb6182.mp3",
+    "source": "De-viel.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-viel.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   },
   "sieben": {
    "ipa": "ˈziːbn̩",
-   "azure": "rules/azure/9c050b409ddc.mp3"
+   "azure": "rules/azure/9c050b409ddc.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/2ea223cf2854.mp3",
+    "source": "De-sieben.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-sieben.ogg",
+    "artist": "joni",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   },
   "wie": {
    "ipa": "viː",
-   "azure": "rules/azure/21ff92f35526.mp3"
+   "azure": "rules/azure/21ff92f35526.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/7a8f7b9ac7f7.mp3",
+    "source": "De-wie.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-wie.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 98
+   }
   },
   "nie": {
    "ipa": "niː",
-   "azure": "rules/azure/b245083a2b11.mp3"
+   "azure": "rules/azure/b245083a2b11.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/51409e1b25a1.mp3",
+    "source": "De-nie.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-nie.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 90
+   }
   },
   "hier": {
    "ipa": "hiːɐ̯",

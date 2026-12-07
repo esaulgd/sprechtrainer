@@ -1,6 +1,6 @@
 # Rules module word data
 
-271 of 271 words usable. 165 have a native recording, 0 have none on Commons (Azure only), 106 still pending.
+271 of 271 words usable. 172 have a native recording, 0 have none on Commons (Azure only), 99 still pending.
 
 ## Dropped words
 
@@ -174,13 +174,13 @@
 | Bohne | ˈboːnə | german 99 |
 | Sahne | ˈzaːnə | german 100 |
 | Söhne | ˈzøːnə | german 98 |
-| Liebe | ˈliːbə | pending |
-| Bier | biːɐ̯ | pending |
-| Brief | bʁiːf | pending |
-| viel | fiːl | pending |
-| sieben | ˈziːbn̩ | pending |
-| wie | viː | pending |
-| nie | niː | pending |
+| Liebe | ˈliːbə | german 100 |
+| Bier | biːɐ̯ | german 100 |
+| Brief | bʁiːf | german 99 |
+| viel | fiːl | german 100 |
+| sieben | ˈziːbn̩ | german 100 |
+| wie | viː | german 98 |
+| nie | niː | german 90 |
 | hier | hiːɐ̯ | pending |
 | Tier | tiːɐ̯ | pending |
 | fliegen | ˈfliːɡn̩ | pending |
