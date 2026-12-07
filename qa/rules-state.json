@@ -2906,7 +2906,19 @@
   "cands": [
    "De-Besen.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Besen.ogg": "ok: 95"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/fd3b5ff040ed.mp3",
+   "source": "De-Besen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Besen.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 95
+  },
+  "native_done": true
  },
  "Igel": {
   "ipa": "ˈiːɡl̩",
@@ -2916,7 +2928,19 @@
   "cands": [
    "De-Igel.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Igel.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/c614a34e8579.mp3",
+   "source": "De-Igel.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Igel.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Kino": {
   "ipa": "ˈkiːno",
@@ -2927,7 +2951,19 @@
    "De-Kino.ogg",
    "De-at-Kino.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Kino.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/5fe30d0a97b0.mp3",
+   "source": "De-Kino.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Kino.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "gute": {
   "ipa": "ˈɡuːtə",
@@ -2937,7 +2973,19 @@
   "cands": [
    "De-gute.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-gute.ogg": "ok: 95"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/edc51dc13f21.mp3",
+   "source": "De-gute.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-gute.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 95
+  },
+  "native_done": true
  },
  "Blume": {
   "ipa": "ˈbluːmə",
@@ -2949,7 +2997,19 @@
    "De-Blume.ogg",
    "De-Blume2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Blume.OGG": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/c490f3555c16.mp3",
+   "source": "De-Blume.OGG",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Blume.ogg",
+   "artist": "T.Voekler",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Tube": {
   "ipa": "ˈtuːbə",
@@ -2959,7 +3019,19 @@
   "cands": [
    "De-Tube.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Tube.ogg": "ok: 99"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/9d6f9e3e5d98.mp3",
+   "source": "De-Tube.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Tube.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "Hafen": {
   "ipa": "ˈhaːfn̩",

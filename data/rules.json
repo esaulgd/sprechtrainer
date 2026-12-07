@@ -2629,27 +2629,81 @@
   },
   "Besen": {
    "ipa": "ˈbeːzn̩",
-   "azure": "rules/azure/d1cc7647a188.mp3"
+   "azure": "rules/azure/d1cc7647a188.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/fd3b5ff040ed.mp3",
+    "source": "De-Besen.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Besen.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 95
+   }
   },
   "Igel": {
    "ipa": "ˈiːɡl̩",
-   "azure": "rules/azure/a6bef73a6e25.mp3"
+   "azure": "rules/azure/a6bef73a6e25.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/c614a34e8579.mp3",
+    "source": "De-Igel.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Igel.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "Kino": {
    "ipa": "ˈkiːno",
-   "azure": "rules/azure/c4ff82a3771f.mp3"
+   "azure": "rules/azure/c4ff82a3771f.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/5fe30d0a97b0.mp3",
+    "source": "De-Kino.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Kino.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "gute": {
    "ipa": "ˈɡuːtə",
-   "azure": "rules/azure/e0464e8b2344.mp3"
+   "azure": "rules/azure/e0464e8b2344.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/edc51dc13f21.mp3",
+    "source": "De-gute.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-gute.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 95
+   }
   },
   "Blume": {
    "ipa": "ˈbluːmə",
-   "azure": "rules/azure/4b3e57663a0e.mp3"
+   "azure": "rules/azure/4b3e57663a0e.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/c490f3555c16.mp3",
+    "source": "De-Blume.OGG",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Blume.ogg",
+    "artist": "T.Voekler",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   },
   "Tube": {
    "ipa": "ˈtuːbə",
-   "azure": "rules/azure/2bdc4fa4ec85.mp3"
+   "azure": "rules/azure/2bdc4fa4ec85.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/9d6f9e3e5d98.mp3",
+    "source": "De-Tube.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Tube.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 99
+   }
   },
   "Hafen": {
    "ipa": "ˈhaːfn̩",

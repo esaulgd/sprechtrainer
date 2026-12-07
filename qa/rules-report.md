@@ -1,6 +1,6 @@
 # Rules module word data
 
-271 of 271 words usable. 202 have a native recording, 0 have none on Commons (Azure only), 69 still pending.
+271 of 271 words usable. 208 have a native recording, 0 have none on Commons (Azure only), 63 still pending.
 
 ## Dropped words
 
@@ -211,12 +211,12 @@
 | leben | ˈleːbn̩ | german 100 |
 | lesen | ˈleːzn̩ | german 96 |
 | Regen | ˈʁeːɡn̩ | german 97 |
-| Besen | ˈbeːzn̩ | pending |
-| Igel | ˈiːɡl̩ | pending |
-| Kino | ˈkiːno | pending |
-| gute | ˈɡuːtə | pending |
-| Blume | ˈbluːmə | pending |
-| Tube | ˈtuːbə | pending |
+| Besen | ˈbeːzn̩ | german 95 |
+| Igel | ˈiːɡl̩ | german 100 |
+| Kino | ˈkiːno | german 100 |
+| gute | ˈɡuːtə | german 95 |
+| Blume | ˈbluːmə | german 100 |
+| Tube | ˈtuːbə | german 99 |
 | Hafen | ˈhaːfn̩ | pending |
 | schlafen | ˈʃlaːfn̩ | pending |
 | Käse | ˈkɛːzə | pending |
