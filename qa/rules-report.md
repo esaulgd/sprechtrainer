@@ -1,6 +1,6 @@
 # Rules module word data
 
-271 of 271 words usable. 52 have a native recording, 0 have none on Commons (Azure only), 219 still pending.
+271 of 271 words usable. 58 have a native recording, 0 have none on Commons (Azure only), 213 still pending.
 
 ## Dropped words
 
@@ -61,12 +61,12 @@
 | Masse | ˈmasə | german 98 |
 | fahl | faːl | german 100 |
 | Fall | fal | german 100 |
-| Stahl | ʃtaːl | pending |
-| Stall | ʃtal | pending |
-| Aal | aːl | pending |
-| all | al | pending |
-| Schlaf | ʃlaːf | pending |
-| schlaff | ʃlaf | pending |
+| Stahl | ʃtaːl | german 100 |
+| Stall | ʃtal | german 100 |
+| Aal | aːl | german 100 |
+| all | al | german 100 |
+| Schlaf | ʃlaːf | german 100 |
+| schlaff | ʃlaf | german 100 |
 | stehlen | ˈʃteːlən | pending |
 | stellen | ˈʃtɛlən | pending |
 | fehlen | ˈfeːlən | pending |

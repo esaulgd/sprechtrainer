@@ -2950,7 +2950,19 @@
   "cands": [
    "De-Stahl.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Stahl.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/7c59e9980036.mp3",
+   "source": "De-Stahl.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Stahl.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Stall": {
   "ipa": "ʃtal",
@@ -2960,7 +2972,19 @@
   "cands": [
    "De-Stall.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Stall.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/ab2c19ce2fec.mp3",
+   "source": "De-Stall.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Stall.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Aal": {
   "ipa": "aːl",
@@ -2972,7 +2996,19 @@
    "De-Aal2.ogg",
    "De-at-Aal.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Aal.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/a7363a838471.mp3",
+   "source": "De-Aal.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Aal.ogg",
+   "artist": "Arnim Faryn",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "all": {
   "ipa": "al",
@@ -2983,7 +3019,19 @@
    "De-all.ogg",
    "De-all2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-all.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/49b6d38cd1ab.mp3",
+   "source": "De-all.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-all.ogg",
+   "artist": "Dinock90",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Schlaf": {
   "ipa": "ʃlaːf",
@@ -2994,7 +3042,19 @@
    "De-Schlaf.ogg",
    "De-at-Schlaf.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Schlaf.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/3a7c63eaeacd.mp3",
+   "source": "De-Schlaf.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Schlaf.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "schlaff": {
   "ipa": "ʃlaf",
@@ -3004,7 +3064,19 @@
   "cands": [
    "De-schlaff.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-schlaff.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/9b03aab4d3a8.mp3",
+   "source": "De-schlaff.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-schlaff.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "stehlen": {
   "ipa": "ˈʃteːlən",

@@ -679,27 +679,81 @@
   },
   "Stahl": {
    "ipa": "ʃtaːl",
-   "azure": "rules/azure/30a8c8b9e428.mp3"
+   "azure": "rules/azure/30a8c8b9e428.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/7c59e9980036.mp3",
+    "source": "De-Stahl.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Stahl.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "Stall": {
    "ipa": "ʃtal",
-   "azure": "rules/azure/ab17f468ff42.mp3"
+   "azure": "rules/azure/ab17f468ff42.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/ab2c19ce2fec.mp3",
+    "source": "De-Stall.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Stall.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "Aal": {
    "ipa": "aːl",
-   "azure": "rules/azure/07da8e578153.mp3"
+   "azure": "rules/azure/07da8e578153.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/a7363a838471.mp3",
+    "source": "De-Aal.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Aal.ogg",
+    "artist": "Arnim Faryn",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   },
   "all": {
    "ipa": "al",
-   "azure": "rules/azure/96d36c59ef2a.mp3"
+   "azure": "rules/azure/96d36c59ef2a.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/49b6d38cd1ab.mp3",
+    "source": "De-all.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-all.ogg",
+    "artist": "Dinock90",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "Schlaf": {
    "ipa": "ʃlaːf",
-   "azure": "rules/azure/8e8fcc11054f.mp3"
+   "azure": "rules/azure/8e8fcc11054f.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/3a7c63eaeacd.mp3",
+    "source": "De-Schlaf.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Schlaf.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "schlaff": {
    "ipa": "ʃlaf",
-   "azure": "rules/azure/f737adfb70b9.mp3"
+   "azure": "rules/azure/f737adfb70b9.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/9b03aab4d3a8.mp3",
+    "source": "De-schlaff.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-schlaff.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "stehlen": {
    "ipa": "ˈʃteːlən",
