@@ -1,6 +1,6 @@
 # Rules module word data
 
-271 of 271 words usable. 220 have a native recording, 0 have none on Commons (Azure only), 51 still pending.
+271 of 271 words usable. 226 have a native recording, 0 have none on Commons (Azure only), 45 still pending.
 
 ## Dropped words
 
@@ -229,12 +229,12 @@
 | Kind | kɪnt | german 99 |
 | Wind | vɪnt | german 99 |
 | Bild | bɪlt | german 100 |
-| Hund | hʊnt | pending |
-| Mund | mʊnt | pending |
-| Welt | vɛlt | pending |
-| Geld | ɡɛlt | pending |
-| Feld | fɛlt | pending |
-| Gold | ɡɔlt | pending |
+| Hund | hʊnt | german 98 |
+| Mund | mʊnt | german 99 |
+| Welt | vɛlt | german 100 |
+| Geld | ɡɛlt | german 100 |
+| Feld | fɛlt | german 99 |
+| Gold | ɡɔlt | german 98 |
 | alt | alt | pending |
 | kalt | kalt | pending |
 | halten | ˈhaltn̩ | pending |

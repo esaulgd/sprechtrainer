@@ -2863,27 +2863,81 @@
   },
   "Hund": {
    "ipa": "hʊnt",
-   "azure": "rules/azure/bbe417d8616e.mp3"
+   "azure": "rules/azure/bbe417d8616e.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/97d5981888a3.mp3",
+    "source": "De-Hund.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Hund.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 98
+   }
   },
   "Mund": {
    "ipa": "mʊnt",
-   "azure": "rules/azure/74363882f64f.mp3"
+   "azure": "rules/azure/74363882f64f.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/dd86d2792a90.mp3",
+    "source": "De-Mund.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Mund.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 99
+   }
   },
   "Welt": {
    "ipa": "vɛlt",
-   "azure": "rules/azure/e6df0a18405f.mp3"
+   "azure": "rules/azure/e6df0a18405f.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/e064e7fa21cb.mp3",
+    "source": "De-Welt.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Welt.ogg",
+    "artist": "Dinock90",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "Geld": {
    "ipa": "ɡɛlt",
-   "azure": "rules/azure/aedc7028a253.mp3"
+   "azure": "rules/azure/aedc7028a253.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/c162e8fb6062.mp3",
+    "source": "De-Geld.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Geld.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   },
   "Feld": {
    "ipa": "fɛlt",
-   "azure": "rules/azure/2a9b2da34315.mp3"
+   "azure": "rules/azure/2a9b2da34315.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/e9472a904e99.mp3",
+    "source": "De-Feld.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Feld.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 99
+   }
   },
   "Gold": {
    "ipa": "ɡɔlt",
-   "azure": "rules/azure/6e5355cca717.mp3"
+   "azure": "rules/azure/6e5355cca717.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/9d6608279059.mp3",
+    "source": "De-Gold.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Gold.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 98
+   }
   },
   "alt": {
    "ipa": "alt",

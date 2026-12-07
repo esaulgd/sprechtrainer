@@ -3324,7 +3324,19 @@
    "De-Hund2.ogg",
    "De-at-Hund.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Hund.ogg": "ok: 98"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/97d5981888a3.mp3",
+   "source": "De-Hund.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Hund.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 98
+  },
+  "native_done": true
  },
  "Mund": {
   "ipa": "mʊnt",
@@ -3335,7 +3347,19 @@
    "De-Mund.ogg",
    "De-Mund2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Mund.ogg": "ok: 99"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/dd86d2792a90.mp3",
+   "source": "De-Mund.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Mund.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "Welt": {
   "ipa": "vɛlt",
@@ -3348,7 +3372,19 @@
    "LL-Q188 (deu)-Sebastian Wallroth-Welt.wav",
    "De-at-Welt.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Welt.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/e064e7fa21cb.mp3",
+   "source": "De-Welt.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Welt.ogg",
+   "artist": "Dinock90",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Geld": {
   "ipa": "ɡɛlt",
@@ -3359,7 +3395,19 @@
    "De-Geld.ogg",
    "De-Geld2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Geld.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/c162e8fb6062.mp3",
+   "source": "De-Geld.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Geld.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Feld": {
   "ipa": "fɛlt",
@@ -3371,7 +3419,19 @@
    "De-Feld2.ogg",
    "De-at-Feld.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Feld.ogg": "ok: 99"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/e9472a904e99.mp3",
+   "source": "De-Feld.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Feld.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "Gold": {
   "ipa": "ɡɔlt",
@@ -3382,7 +3442,19 @@
    "De-Gold.ogg",
    "De-at-Gold.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Gold.ogg": "ok: 98"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/9d6608279059.mp3",
+   "source": "De-Gold.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Gold.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 98
+  },
+  "native_done": true
  },
  "alt": {
   "ipa": "alt",
