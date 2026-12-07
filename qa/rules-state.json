@@ -2298,7 +2298,19 @@
    "De-Meer2.ogg",
    "De-at-Meer.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Meer.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/0b277b2c7aed.mp3",
+   "source": "De-Meer.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Meer.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "See": {
   "ipa": "zeː",
@@ -2310,7 +2322,19 @@
    "De-See.ogg",
    "De-See2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-See.OGG": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/1983ec0fed7c.mp3",
+   "source": "De-See.OGG",
+   "page": "https://commons.wikimedia.org/wiki/File:De-See.OGG",
+   "artist": "T.Voekler",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Tee": {
   "ipa": "teː",
@@ -2322,7 +2346,19 @@
    "De-Tee2.ogg",
    "De-Tee3.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Tee.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/70ea0df41e5d.mp3",
+   "source": "De-Tee.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Tee.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "leer": {
   "ipa": "leːɐ̯",
@@ -2332,7 +2368,19 @@
   "cands": [
    "De-leer.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-leer.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/db4c0b2be0cc.mp3",
+   "source": "De-leer.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-leer.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Klee": {
   "ipa": "kleː",
@@ -2342,7 +2390,19 @@
   "cands": [
    "De-Klee.oga"
   ],
-  "tried": {}
+  "tried": {
+   "De-Klee.oga": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/01e16db7cff9.mp3",
+   "source": "De-Klee.oga",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Klee.oga",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Boot": {
   "ipa": "boːt",
@@ -2354,7 +2414,19 @@
    "De-Boot2.ogg",
    "De-at-Boot.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Boot.ogg": "ok: 98"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/0f5853c0ef3d.mp3",
+   "source": "De-Boot.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Boot.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 98
+  },
+  "native_done": true
  },
  "Moos": {
   "ipa": "moːs",

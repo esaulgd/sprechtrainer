@@ -1,6 +1,6 @@
 # Rules module word data
 
-271 of 271 words usable. 178 have a native recording, 0 have none on Commons (Azure only), 93 still pending.
+271 of 271 words usable. 184 have a native recording, 0 have none on Commons (Azure only), 87 still pending.
 
 ## Dropped words
 
@@ -187,12 +187,12 @@
 | Wiese | ˈviːzə | german 98 |
 | tief | tiːf | german 100 |
 | Dieb | diːp | german 99 |
-| Meer | meːɐ̯ | pending |
-| See | zeː | pending |
-| Tee | teː | pending |
-| leer | leːɐ̯ | pending |
-| Klee | kleː | pending |
-| Boot | boːt | pending |
+| Meer | meːɐ̯ | german 100 |
+| See | zeː | german 100 |
+| Tee | teː | german 100 |
+| leer | leːɐ̯ | german 100 |
+| Klee | kleː | german 100 |
+| Boot | boːt | german 98 |
 | Moos | moːs | pending |
 | Haar | haːɐ̯ | pending |
 | Paar | paːɐ̯ | pending |
