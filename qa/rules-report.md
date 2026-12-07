@@ -1,6 +1,6 @@
 # Rules module word data
 
-196 of 196 words usable. 2 have a native recording, 0 have none on Commons (Azure only), 194 still pending.
+196 of 196 words usable. 8 have a native recording, 0 have none on Commons (Azure only), 188 still pending.
 
 ## Dropped words
 
@@ -11,12 +11,12 @@
 |---|---|---|
 | Staat | ʃtaːt | german 98 |
 | Stadt | ʃtat | german 89 |
-| Beet | beːt | pending |
-| Bett | bɛt | pending |
-| Miete | ˈmiːtə | pending |
-| Mitte | ˈmɪtə | pending |
-| Ofen | ˈoːfn̩ | pending |
-| offen | ˈɔfn̩ | pending |
+| Beet | beːt | german 99 |
+| Bett | bɛt | german 100 |
+| Miete | ˈmiːtə | german 98 |
+| Mitte | ˈmɪtə | german 96 |
+| Ofen | ˈoːfn̩ | german 94 |
+| offen | ˈɔfn̩ | german 93 |
 | Hüte | ˈhyːtə | pending |
 | Hütte | ˈhʏtə | pending |
 | Saat | zaːt | pending |

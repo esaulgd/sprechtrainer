@@ -29,27 +29,81 @@
   },
   "Beet": {
    "ipa": "beːt",
-   "azure": "rules/azure/6d86e48965a1.mp3"
+   "azure": "rules/azure/6d86e48965a1.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/26fc66629529.mp3",
+    "source": "De-Beet.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Beet.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 99
+   }
   },
   "Bett": {
    "ipa": "bɛt",
-   "azure": "rules/azure/06c722f44dbb.mp3"
+   "azure": "rules/azure/06c722f44dbb.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/ce6e1798d4c5.mp3",
+    "source": "De-Bett.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Bett.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   },
   "Miete": {
    "ipa": "ˈmiːtə",
-   "azure": "rules/azure/41ac0b043385.mp3"
+   "azure": "rules/azure/41ac0b043385.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/916b6a23f08e.mp3",
+    "source": "De-Miete.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Miete.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 98
+   }
   },
   "Mitte": {
    "ipa": "ˈmɪtə",
-   "azure": "rules/azure/3bd21e1cb42e.mp3"
+   "azure": "rules/azure/3bd21e1cb42e.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/c56e66f18bc8.mp3",
+    "source": "De-Mitte.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Mitte.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 96
+   }
   },
   "Ofen": {
    "ipa": "ˈoːfn̩",
-   "azure": "rules/azure/07379f45c294.mp3"
+   "azure": "rules/azure/07379f45c294.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/e301ee397f3e.mp3",
+    "source": "DE-Ofen.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:DE-Ofen.ogg",
+    "artist": "No machine-readable author provided. Redlinux assumed (based on copyright claims).",
+    "license": "Public domain",
+    "score": 94
+   }
   },
   "offen": {
    "ipa": "ˈɔfn̩",
-   "azure": "rules/azure/7682e98d6215.mp3"
+   "azure": "rules/azure/7682e98d6215.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/e0877ebb6baf.mp3",
+    "source": "DE-offen.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:DE-offen.ogg",
+    "artist": "No machine-readable author provided. Redlinux assumed (based on copyright claims).",
+    "license": "Public domain",
+    "score": 93
+   }
   },
   "Hüte": {
    "ipa": "ˈhyːtə",

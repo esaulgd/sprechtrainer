@@ -55,7 +55,19 @@
   "cands": [
    "De-Beet.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Beet.ogg": "ok: 99"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/26fc66629529.mp3",
+   "source": "De-Beet.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Beet.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "Bett": {
   "ipa": "bɛt",
@@ -67,7 +79,19 @@
    "De-Bett2.ogg",
    "De-at-Bett.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Bett.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/ce6e1798d4c5.mp3",
+   "source": "De-Bett.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Bett.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Miete": {
   "ipa": "ˈmiːtə",
@@ -78,7 +102,19 @@
    "De-Miete.ogg",
    "De-at-Miete.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Miete.ogg": "ok: 98"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/916b6a23f08e.mp3",
+   "source": "De-Miete.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Miete.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 98
+  },
+  "native_done": true
  },
  "Mitte": {
   "ipa": "ˈmɪtə",
@@ -89,7 +125,19 @@
    "De-Mitte.ogg",
    "De-at-Mitte.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Mitte.ogg": "ok: 96"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/c56e66f18bc8.mp3",
+   "source": "De-Mitte.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Mitte.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 96
+  },
+  "native_done": true
  },
  "Ofen": {
   "ipa": "ˈoːfn̩",
@@ -100,7 +148,19 @@
    "DE-Ofen.ogg",
    "De-Ofen.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "DE-Ofen.ogg": "ok: 94"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/e301ee397f3e.mp3",
+   "source": "DE-Ofen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:DE-Ofen.ogg",
+   "artist": "No machine-readable author provided. Redlinux assumed (based on copyright claims).",
+   "license": "Public domain",
+   "score": 94
+  },
+  "native_done": true
  },
  "offen": {
   "ipa": "ˈɔfn̩",
@@ -111,7 +171,19 @@
    "DE-offen.ogg",
    "De-offen.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "DE-offen.ogg": "ok: 93"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/e0877ebb6baf.mp3",
+   "source": "DE-offen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:DE-offen.ogg",
+   "artist": "No machine-readable author provided. Redlinux assumed (based on copyright claims).",
+   "license": "Public domain",
+   "score": 93
+  },
+  "native_done": true
  },
  "Hüte": {
   "ipa": "ˈhyːtə",
