@@ -1,6 +1,6 @@
 # Rules module word data
 
-271 of 271 words usable. 233 have a native recording, 0 have none on Commons (Azure only), 38 still pending.
+271 of 271 words usable. 239 have a native recording, 0 have none on Commons (Azure only), 32 still pending.
 
 ## Dropped words
 
@@ -242,12 +242,12 @@
 | Ende | ˈɛndə | german 99 |
 | Ente | ˈɛntə | german 95 |
 | Lampe | ˈlampə | german 100 |
-| Tante | ˈtantə | pending |
-| Hemd | hɛmt | pending |
-| Wolke | ˈvɔlkə | pending |
-| Gift | ɡɪft | pending |
-| Luft | lʊft | pending |
-| Heft | hɛft | pending |
+| Tante | ˈtantə | german 96 |
+| Hemd | hɛmt | german 98 |
+| Wolke | ˈvɔlkə | german 100 |
+| Gift | ɡɪft | german 100 |
+| Luft | lʊft | german 100 |
+| Heft | hɛft | german 99 |
 | oft | ɔft | pending |
 | Saft | zaft | pending |
 | Senf | zɛnf | pending |

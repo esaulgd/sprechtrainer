@@ -3032,27 +3032,81 @@
   },
   "Tante": {
    "ipa": "ˈtantə",
-   "azure": "rules/azure/7373f4f3aa7c.mp3"
+   "azure": "rules/azure/7373f4f3aa7c.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/b57d702351af.mp3",
+    "source": "De-Tante.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Tante.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 96
+   }
   },
   "Hemd": {
    "ipa": "hɛmt",
-   "azure": "rules/azure/eebf2cc1d482.mp3"
+   "azure": "rules/azure/eebf2cc1d482.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/c4877a57ce06.mp3",
+    "source": "De-Hemd.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Hemd.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 98
+   }
   },
   "Wolke": {
    "ipa": "ˈvɔlkə",
-   "azure": "rules/azure/95820bd54675.mp3"
+   "azure": "rules/azure/95820bd54675.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/261ff682fc42.mp3",
+    "source": "De-Wolke.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Wolke.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   },
   "Gift": {
    "ipa": "ɡɪft",
-   "azure": "rules/azure/c7262a1a3e03.mp3"
+   "azure": "rules/azure/c7262a1a3e03.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/e61ac5a6084c.mp3",
+    "source": "De-Gift.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Gift.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "Luft": {
    "ipa": "lʊft",
-   "azure": "rules/azure/60256f24ce99.mp3"
+   "azure": "rules/azure/60256f24ce99.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/af5784a48ce8.mp3",
+    "source": "De-Luft.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Luft.ogg",
+    "artist": "Sebastian Negraszus",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   },
   "Heft": {
    "ipa": "hɛft",
-   "azure": "rules/azure/e78fcc6f004a.mp3"
+   "azure": "rules/azure/e78fcc6f004a.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/a6c8e64860d3.mp3",
+    "source": "De-Heft.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Heft.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 99
+   }
   },
   "oft": {
    "ipa": "ɔft",

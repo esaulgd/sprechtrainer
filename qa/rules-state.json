@@ -3629,7 +3629,19 @@
    "De-Tante.ogg",
    "De-Tante2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Tante.ogg": "ok: 96"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/b57d702351af.mp3",
+   "source": "De-Tante.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Tante.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 96
+  },
+  "native_done": true
  },
  "Hemd": {
   "ipa": "hɛmt",
@@ -3641,7 +3653,19 @@
    "De-Hemd2.ogg",
    "De-at-Hemd.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Hemd.ogg": "ok: 98"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/c4877a57ce06.mp3",
+   "source": "De-Hemd.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Hemd.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 98
+  },
+  "native_done": true
  },
  "Wolke": {
   "ipa": "ˈvɔlkə",
@@ -3653,7 +3677,19 @@
    "De-Wolke2.ogg",
    "LL-Q188 (deu)-Sebastian Wallroth-Wolke.wav"
   ],
-  "tried": {}
+  "tried": {
+   "De-Wolke.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/261ff682fc42.mp3",
+   "source": "De-Wolke.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Wolke.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Gift": {
   "ipa": "ɡɪft",
@@ -3663,7 +3699,19 @@
   "cands": [
    "De-Gift.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Gift.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/e61ac5a6084c.mp3",
+   "source": "De-Gift.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Gift.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Luft": {
   "ipa": "lʊft",
@@ -3675,7 +3723,19 @@
    "De-Luft2.ogg",
    "De-Luft3.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Luft.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/af5784a48ce8.mp3",
+   "source": "De-Luft.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Luft.ogg",
+   "artist": "Sebastian Negraszus",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Heft": {
   "ipa": "hɛft",
@@ -3687,7 +3747,19 @@
    "De-Heft2.ogg",
    "De-at-Heft.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Heft.ogg": "ok: 99"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/a6c8e64860d3.mp3",
+   "source": "De-Heft.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Heft.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "oft": {
   "ipa": "ɔft",
