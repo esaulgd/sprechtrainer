@@ -1,6 +1,6 @@
 # Rules module word data
 
-271 of 271 words usable. 133 have a native recording, 0 have none on Commons (Azure only), 138 still pending.
+271 of 271 words usable. 139 have a native recording, 0 have none on Commons (Azure only), 132 still pending.
 
 ## Dropped words
 
@@ -142,12 +142,12 @@
 | Himmel | ˈhɪml̩ | german 100 |
 | Suppe | ˈzʊpə | german 100 |
 | Teller | ˈtɛlɐ | german 100 |
-| voll | fɔl | pending |
-| dünn | dʏn | pending |
-| Löffel | ˈlœfl̩ | pending |
-| Kissen | ˈkɪsn̩ | pending |
-| Decke | ˈdɛkə | pending |
-| backen | ˈbakn̩ | pending |
+| voll | fɔl | german 100 |
+| dünn | dʏn | german 100 |
+| Löffel | ˈlœfl̩ | german 99 |
+| Kissen | ˈkɪsn̩ | german 95 |
+| Decke | ˈdɛkə | german 95 |
+| backen | ˈbakn̩ | german 94 |
 | Socke | ˈzɔkə | pending |
 | Brücke | ˈbʁʏkə | pending |
 | Rock | ʁɔk | pending |

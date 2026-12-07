@@ -1179,7 +1179,19 @@
    "De-voll.ogg",
    "De-at-voll.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-voll.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/a3217fdd92f4.mp3",
+   "source": "De-voll.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-voll.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "dünn": {
   "ipa": "dʏn",
@@ -1190,7 +1202,19 @@
    "De-dünn.ogg",
    "De-dünn2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-dünn.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/11c8fa3f83f9.mp3",
+   "source": "De-dünn.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-d%C3%BCnn.ogg",
+   "artist": "Bleibein",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Löffel": {
   "ipa": "ˈlœfl̩",
@@ -1201,7 +1225,19 @@
    "De-Löffel.ogg",
    "De-at-Löffel.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Löffel.ogg": "ok: 99"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/a1cfe6dfaa16.mp3",
+   "source": "De-Löffel.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-L%C3%B6ffel.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "Kissen": {
   "ipa": "ˈkɪsn̩",
@@ -1211,7 +1247,19 @@
   "cands": [
    "De-Kissen.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Kissen.ogg": "ok: 95"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/9f38ab90e444.mp3",
+   "source": "De-Kissen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Kissen.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 95
+  },
+  "native_done": true
  },
  "Decke": {
   "ipa": "ˈdɛkə",
@@ -1222,7 +1270,19 @@
    "De-Decke.ogg",
    "De-at-Decke.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Decke.ogg": "ok: 95"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/b01cf4081a5b.mp3",
+   "source": "De-Decke.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Decke.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 95
+  },
+  "native_done": true
  },
  "backen": {
   "ipa": "ˈbakn̩",
@@ -1232,7 +1292,19 @@
   "cands": [
    "De-backen.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-backen.ogg": "ok: 94"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/06af154b70d9.mp3",
+   "source": "De-backen.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-backen.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 94
+  },
+  "native_done": true
  },
  "Socke": {
   "ipa": "ˈzɔkə",
