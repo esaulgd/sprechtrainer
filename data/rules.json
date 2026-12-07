@@ -185,31 +185,94 @@
   },
   "bieten": {
    "ipa": "ˈbiːtn̩",
-   "azure": "rules/azure/b4b583398ad0.mp3"
+   "azure": "rules/azure/b4b583398ad0.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/0962aa0da56c.mp3",
+    "source": "De-bieten.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-bieten.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 92
+   }
   },
   "bitten": {
    "ipa": "ˈbɪtn̩",
-   "azure": "rules/azure/e07fec7be7eb.mp3"
+   "azure": "rules/azure/e07fec7be7eb.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/92e93a5c7e3d.mp3",
+    "source": "De-bitten.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-bitten.ogg",
+    "artist": "Kampy",
+    "license": "CC BY-SA 3.0",
+    "score": 96
+   }
   },
   "Schal": {
    "ipa": "ʃaːl",
-   "azure": "rules/azure/c2806dc0dc38.mp3"
+   "azure": "rules/azure/c2806dc0dc38.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/417aa1523608.mp3",
+    "source": "De-Schal.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Schal.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "Schall": {
    "ipa": "ʃal",
-   "azure": "rules/azure/8a31d5175549.mp3"
+   "azure": "rules/azure/8a31d5175549.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/890f88e0fe76.mp3",
+    "source": "De-Schall.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Schall.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "Kahn": {
    "ipa": "kaːn",
-   "azure": "rules/azure/76e9a64c8406.mp3"
+   "azure": "rules/azure/76e9a64c8406.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/ff3788d2203f.mp3",
+    "source": "De-Kahn.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Kahn.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 99
+   }
   },
   "kann": {
    "ipa": "kan",
-   "azure": "rules/azure/fb3b1486d625.mp3"
+   "azure": "rules/azure/fb3b1486d625.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/b465402a5070.mp3",
+    "source": "De-kann.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-kann.ogg",
+    "artist": "Dinock90",
+    "license": "CC BY-SA 4.0",
+    "score": 98
+   }
   },
   "Höhle": {
    "ipa": "ˈhøːlə",
-   "azure": "rules/azure/2bb148858a9c.mp3"
+   "azure": "rules/azure/2bb148858a9c.mp3",
+   "native": {
+    "origin": "german",
+    "file": "rules/c010872d4d70.mp3",
+    "source": "De-Höhle.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:De-H%C3%B6hle.ogg",
+    "artist": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
   },
   "Hölle": {
    "ipa": "ˈhœlə",
@@ -278,6 +341,334 @@
   "still": {
    "ipa": "ʃtɪl",
    "azure": "rules/azure/196a41a64614.mp3"
+  },
+  "Bahn": {
+   "ipa": "baːn",
+   "azure": "rules/azure/93a4a47c91d0.mp3"
+  },
+  "Bann": {
+   "ipa": "ban",
+   "azure": "rules/azure/9b23f059c0ad.mp3"
+  },
+  "Wahn": {
+   "ipa": "vaːn",
+   "azure": "rules/azure/a97da3388326.mp3"
+  },
+  "wann": {
+   "ipa": "van",
+   "azure": "rules/azure/7504ade9fe3f.mp3"
+  },
+  "kam": {
+   "ipa": "kaːm",
+   "azure": "rules/azure/5fe6168a7f08.mp3"
+  },
+  "Kamm": {
+   "ipa": "kam",
+   "azure": "rules/azure/0a2a8dab60a8.mp3"
+  },
+  "Haken": {
+   "ipa": "ˈhaːkn̩",
+   "azure": "rules/azure/be3ca65f0059.mp3"
+  },
+  "hacken": {
+   "ipa": "ˈhakn̩",
+   "azure": "rules/azure/71cf6de0cfb4.mp3"
+  },
+  "Hase": {
+   "ipa": "ˈhaːzə",
+   "azure": "rules/azure/9ed94b8bbe28.mp3"
+  },
+  "hasse": {
+   "ipa": "ˈhasə",
+   "azure": "rules/azure/6427a8b4cfff.mp3"
+  },
+  "Maße": {
+   "ipa": "ˈmaːsə",
+   "azure": "rules/azure/41866b00ce08.mp3"
+  },
+  "Masse": {
+   "ipa": "ˈmasə",
+   "azure": "rules/azure/f63e3f0650e6.mp3"
+  },
+  "fahl": {
+   "ipa": "faːl",
+   "azure": "rules/azure/728bd77f2f34.mp3"
+  },
+  "Fall": {
+   "ipa": "fal",
+   "azure": "rules/azure/c3f8edbfff8a.mp3"
+  },
+  "Stahl": {
+   "ipa": "ʃtaːl",
+   "azure": "rules/azure/30a8c8b9e428.mp3"
+  },
+  "Stall": {
+   "ipa": "ʃtal",
+   "azure": "rules/azure/ab17f468ff42.mp3"
+  },
+  "Aal": {
+   "ipa": "aːl",
+   "azure": "rules/azure/07da8e578153.mp3"
+  },
+  "all": {
+   "ipa": "al",
+   "azure": "rules/azure/96d36c59ef2a.mp3"
+  },
+  "Schlaf": {
+   "ipa": "ʃlaːf",
+   "azure": "rules/azure/8e8fcc11054f.mp3"
+  },
+  "schlaff": {
+   "ipa": "ʃlaf",
+   "azure": "rules/azure/f737adfb70b9.mp3"
+  },
+  "stehlen": {
+   "ipa": "ˈʃteːlən",
+   "azure": "rules/azure/46c513d92882.mp3"
+  },
+  "stellen": {
+   "ipa": "ˈʃtɛlən",
+   "azure": "rules/azure/a4b6373d2c70.mp3"
+  },
+  "fehlen": {
+   "ipa": "ˈfeːlən",
+   "azure": "rules/azure/02f178325410.mp3"
+  },
+  "fällen": {
+   "ipa": "ˈfɛlən",
+   "azure": "rules/azure/98b3209526bc.mp3"
+  },
+  "Wesen": {
+   "ipa": "ˈveːzn̩",
+   "azure": "rules/azure/8aee1f709735.mp3"
+  },
+  "wessen": {
+   "ipa": "ˈvɛsn̩",
+   "azure": "rules/azure/60c06c43dd37.mp3"
+  },
+  "Heer": {
+   "ipa": "heːɐ̯",
+   "azure": "rules/azure/ce612b201cc6.mp3"
+  },
+  "Herr": {
+   "ipa": "hɛʁ",
+   "azure": "rules/azure/a9f8d572b07e.mp3"
+  },
+  "Kehle": {
+   "ipa": "ˈkeːlə",
+   "azure": "rules/azure/65595bd6e34d.mp3"
+  },
+  "Kelle": {
+   "ipa": "ˈkɛlə",
+   "azure": "rules/azure/2f76d367106e.mp3"
+  },
+  "beten": {
+   "ipa": "ˈbeːtn̩",
+   "azure": "rules/azure/4c88da938ea7.mp3"
+  },
+  "betten": {
+   "ipa": "ˈbɛtn̩",
+   "azure": "rules/azure/62fc276bdabd.mp3"
+  },
+  "wählen": {
+   "ipa": "ˈvɛːlən",
+   "azure": "rules/azure/0673c21b01ff.mp3"
+  },
+  "Wellen": {
+   "ipa": "ˈvɛlən",
+   "azure": "rules/azure/b24f1dca0b43.mp3"
+  },
+  "Lied": {
+   "ipa": "liːt",
+   "azure": "rules/azure/79c3c470f6aa.mp3"
+  },
+  "litt": {
+   "ipa": "lɪt",
+   "azure": "rules/azure/eae4a913e3c7.mp3"
+  },
+  "riet": {
+   "ipa": "ʁiːt",
+   "azure": "rules/azure/f05c396dbdef.mp3"
+  },
+  "Ritt": {
+   "ipa": "ʁɪt",
+   "azure": "rules/azure/12b14c1955e5.mp3"
+  },
+  "schief": {
+   "ipa": "ʃiːf",
+   "azure": "rules/azure/63faa825f022.mp3"
+  },
+  "Schiff": {
+   "ipa": "ʃɪf",
+   "azure": "rules/azure/241df905b197.mp3"
+  },
+  "ihm": {
+   "ipa": "iːm",
+   "azure": "rules/azure/f232bab38d62.mp3"
+  },
+  "im": {
+   "ipa": "ɪm",
+   "azure": "rules/azure/869a27ace027.mp3"
+  },
+  "wir": {
+   "ipa": "viːɐ̯",
+   "azure": "rules/azure/6ba5fc325032.mp3"
+  },
+  "wirr": {
+   "ipa": "vɪʁ",
+   "azure": "rules/azure/4f05e52eac96.mp3"
+  },
+  "Stiele": {
+   "ipa": "ˈʃtiːlə",
+   "azure": "rules/azure/62bf9243d24d.mp3"
+  },
+  "Stille": {
+   "ipa": "ˈʃtɪlə",
+   "azure": "rules/azure/14cf8f52bc6b.mp3"
+  },
+  "Riese": {
+   "ipa": "ˈʁiːzə",
+   "azure": "rules/azure/ab2490b93a58.mp3"
+  },
+  "Risse": {
+   "ipa": "ˈʁɪsə",
+   "azure": "rules/azure/d94fde1663cf.mp3"
+  },
+  "Wiesen": {
+   "ipa": "ˈviːzn̩",
+   "azure": "rules/azure/8dba0233fbe6.mp3"
+  },
+  "wissen": {
+   "ipa": "ˈvɪsn̩",
+   "azure": "rules/azure/e25e5216b7ff.mp3"
+  },
+  "Schote": {
+   "ipa": "ˈʃoːtə",
+   "azure": "rules/azure/b53698038827.mp3"
+  },
+  "Schotte": {
+   "ipa": "ˈʃɔtə",
+   "azure": "rules/azure/f6cb0b2288ea.mp3"
+  },
+  "Rose": {
+   "ipa": "ˈʁoːzə",
+   "azure": "rules/azure/decb0c3099af.mp3"
+  },
+  "Rosse": {
+   "ipa": "ˈʁɔsə",
+   "azure": "rules/azure/314b64f01be1.mp3"
+  },
+  "Polen": {
+   "ipa": "ˈpoːlən",
+   "azure": "rules/azure/1a9a611fbabc.mp3"
+  },
+  "Pollen": {
+   "ipa": "ˈpɔlən",
+   "azure": "rules/azure/a49c322f4f69.mp3"
+  },
+  "Robe": {
+   "ipa": "ˈʁoːbə",
+   "azure": "rules/azure/96494349decb.mp3"
+  },
+  "Robbe": {
+   "ipa": "ˈʁɔbə",
+   "azure": "rules/azure/f8597f15acdb.mp3"
+  },
+  "bog": {
+   "ipa": "boːk",
+   "azure": "rules/azure/83e38dece32d.mp3"
+  },
+  "Bock": {
+   "ipa": "bɔk",
+   "azure": "rules/azure/2bc82d33bbbc.mp3"
+  },
+  "Schoß": {
+   "ipa": "ʃoːs",
+   "azure": "rules/azure/84d6b1b0b17f.mp3"
+  },
+  "schoss": {
+   "ipa": "ʃɔs",
+   "azure": "rules/azure/aa8215f7f8c6.mp3"
+  },
+  "Floß": {
+   "ipa": "floːs",
+   "azure": "rules/azure/9666867e8885.mp3"
+  },
+  "floss": {
+   "ipa": "flɔs",
+   "azure": "rules/azure/54f68ea60bf7.mp3"
+  },
+  "rote": {
+   "ipa": "ˈʁoːtə",
+   "azure": "rules/azure/588eb2f9cd8b.mp3"
+  },
+  "Rotte": {
+   "ipa": "ˈʁɔtə",
+   "azure": "rules/azure/8eac693c0faa.mp3"
+  },
+  "Koma": {
+   "ipa": "ˈkoːma",
+   "azure": "rules/azure/a275296a1097.mp3"
+  },
+  "Komma": {
+   "ipa": "ˈkɔma",
+   "azure": "rules/azure/261c73aa93fa.mp3"
+  },
+  "Ruhm": {
+   "ipa": "ʁuːm",
+   "azure": "rules/azure/d7d70508aaac.mp3"
+  },
+  "Rum": {
+   "ipa": "ʁʊm",
+   "azure": "rules/azure/e06cae43414b.mp3"
+  },
+  "Buße": {
+   "ipa": "ˈbuːsə",
+   "azure": "rules/azure/19413b62034e.mp3"
+  },
+  "Busse": {
+   "ipa": "ˈbʊsə",
+   "azure": "rules/azure/ec77b194737c.mp3"
+  },
+  "spuken": {
+   "ipa": "ˈʃpuːkn̩",
+   "azure": "rules/azure/e7a0ccb82b0d.mp3"
+  },
+  "spucken": {
+   "ipa": "ˈʃpʊkn̩",
+   "azure": "rules/azure/1112952e7d36.mp3"
+  },
+  "Pute": {
+   "ipa": "ˈpuːtə",
+   "azure": "rules/azure/7fd9bdc34f4a.mp3"
+  },
+  "Putte": {
+   "ipa": "ˈpʊtə",
+   "azure": "rules/azure/46ff3e31d5c0.mp3"
+  },
+  "Zug": {
+   "ipa": "t͡suːk",
+   "azure": "rules/azure/3c82f22daace.mp3"
+  },
+  "zuck": {
+   "ipa": "t͡sʊk",
+   "azure": "rules/azure/c23f8a10f2ad.mp3"
+  },
+  "Düne": {
+   "ipa": "ˈdyːnə",
+   "azure": "rules/azure/6f69acaa2c44.mp3"
+  },
+  "dünne": {
+   "ipa": "ˈdʏnə",
+   "azure": "rules/azure/bf8b50df670a.mp3"
+  },
+  "Wüste": {
+   "ipa": "ˈvyːstə",
+   "azure": "rules/azure/5ba86f644be3.mp3"
+  },
+  "wüsste": {
+   "ipa": "ˈvʏstə",
+   "azure": "rules/azure/562dbdd3efea.mp3"
   },
   "kommen": {
    "ipa": "ˈkɔmən",
@@ -387,10 +778,6 @@
    "ipa": "uːɐ̯",
    "azure": "rules/azure/42b96369e345.mp3"
   },
-  "Bahn": {
-   "ipa": "baːn",
-   "azure": "rules/azure/93a4a47c91d0.mp3"
-  },
   "sehr": {
    "ipa": "zeːɐ̯",
    "azure": "rules/azure/1a4004aaddd9.mp3"
@@ -463,10 +850,6 @@
    "ipa": "ˈzøːnə",
    "azure": "rules/azure/9df1fe001971.mp3"
   },
-  "wählen": {
-   "ipa": "ˈvɛːlən",
-   "azure": "rules/azure/0673c21b01ff.mp3"
-  },
   "Liebe": {
    "ipa": "ˈliːbə",
    "azure": "rules/azure/a22b1efb49a8.mp3"
@@ -510,10 +893,6 @@
   "Wiese": {
    "ipa": "ˈviːzə",
    "azure": "rules/azure/f9b825015b73.mp3"
-  },
-  "Lied": {
-   "ipa": "liːt",
-   "azure": "rules/azure/79c3c470f6aa.mp3"
   },
   "tief": {
    "ipa": "tiːf",
@@ -571,10 +950,6 @@
    "ipa": "ˈnaːzə",
    "azure": "rules/azure/a419f27d8f38.mp3"
   },
-  "Hase": {
-   "ipa": "ˈhaːzə",
-   "azure": "rules/azure/9ed94b8bbe28.mp3"
-  },
   "Tage": {
    "ipa": "ˈtaːɡə",
    "azure": "rules/azure/6b50716d091d.mp3"
@@ -594,10 +969,6 @@
   "Hose": {
    "ipa": "ˈhoːzə",
    "azure": "rules/azure/0e5defd0f602.mp3"
-  },
-  "Rose": {
-   "ipa": "ˈʁoːzə",
-   "azure": "rules/azure/decb0c3099af.mp3"
   },
   "Dose": {
    "ipa": "ˈdoːzə",
@@ -851,10 +1222,6 @@
    "ipa": "bloːs",
    "azure": "rules/azure/6540bcf5b555.mp3"
   },
-  "Floß": {
-   "ipa": "floːs",
-   "azure": "rules/azure/9666867e8885.mp3"
-  },
   "Maß": {
    "ipa": "maːs",
    "azure": "rules/azure/2efbe5644376.mp3"
@@ -894,10 +1261,6 @@
   "besser": {
    "ipa": "ˈbɛsɐ",
    "azure": "rules/azure/9909a5401c31.mp3"
-  },
-  "wissen": {
-   "ipa": "ˈvɪsn̩",
-   "azure": "rules/azure/e25e5216b7ff.mp3"
   },
   "Messer": {
    "ipa": "ˈmɛsɐ",

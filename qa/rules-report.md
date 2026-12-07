@@ -1,6 +1,6 @@
 # Rules module word data
 
-196 of 196 words usable. 14 have a native recording, 0 have none on Commons (Azure only), 182 still pending.
+271 of 271 words usable. 21 have a native recording, 0 have none on Commons (Azure only), 250 still pending.
 
 ## Dropped words
 
@@ -23,13 +23,13 @@
 | satt | zat | german 99 |
 | Wahl | vaːl | german 100 |
 | Wall | val | german 89 |
-| bieten | ˈbiːtn̩ | pending |
-| bitten | ˈbɪtn̩ | pending |
-| Schal | ʃaːl | pending |
-| Schall | ʃal | pending |
-| Kahn | kaːn | pending |
-| kann | kan | pending |
-| Höhle | ˈhøːlə | pending |
+| bieten | ˈbiːtn̩ | german 92 |
+| bitten | ˈbɪtn̩ | german 96 |
+| Schal | ʃaːl | german 100 |
+| Schall | ʃal | german 100 |
+| Kahn | kaːn | german 99 |
+| kann | kan | german 98 |
+| Höhle | ˈhøːlə | german 100 |
 | Hölle | ˈhœlə | pending |
 | Rate | ˈʁaːtə | pending |
 | Ratte | ˈʁatə | pending |
@@ -47,6 +47,88 @@
 | wenn | vɛn | pending |
 | Stil | ʃtiːl | pending |
 | still | ʃtɪl | pending |
+| Bahn | baːn | pending |
+| Bann | ban | pending |
+| Wahn | vaːn | pending |
+| wann | van | pending |
+| kam | kaːm | pending |
+| Kamm | kam | pending |
+| Haken | ˈhaːkn̩ | pending |
+| hacken | ˈhakn̩ | pending |
+| Hase | ˈhaːzə | pending |
+| hasse | ˈhasə | pending |
+| Maße | ˈmaːsə | pending |
+| Masse | ˈmasə | pending |
+| fahl | faːl | pending |
+| Fall | fal | pending |
+| Stahl | ʃtaːl | pending |
+| Stall | ʃtal | pending |
+| Aal | aːl | pending |
+| all | al | pending |
+| Schlaf | ʃlaːf | pending |
+| schlaff | ʃlaf | pending |
+| stehlen | ˈʃteːlən | pending |
+| stellen | ˈʃtɛlən | pending |
+| fehlen | ˈfeːlən | pending |
+| fällen | ˈfɛlən | pending |
+| Wesen | ˈveːzn̩ | pending |
+| wessen | ˈvɛsn̩ | pending |
+| Heer | heːɐ̯ | pending |
+| Herr | hɛʁ | pending |
+| Kehle | ˈkeːlə | pending |
+| Kelle | ˈkɛlə | pending |
+| beten | ˈbeːtn̩ | pending |
+| betten | ˈbɛtn̩ | pending |
+| wählen | ˈvɛːlən | pending |
+| Wellen | ˈvɛlən | pending |
+| Lied | liːt | pending |
+| litt | lɪt | pending |
+| riet | ʁiːt | pending |
+| Ritt | ʁɪt | pending |
+| schief | ʃiːf | pending |
+| Schiff | ʃɪf | pending |
+| ihm | iːm | pending |
+| im | ɪm | pending |
+| wir | viːɐ̯ | pending |
+| wirr | vɪʁ | pending |
+| Stiele | ˈʃtiːlə | pending |
+| Stille | ˈʃtɪlə | pending |
+| Riese | ˈʁiːzə | pending |
+| Risse | ˈʁɪsə | pending |
+| Wiesen | ˈviːzn̩ | pending |
+| wissen | ˈvɪsn̩ | pending |
+| Schote | ˈʃoːtə | pending |
+| Schotte | ˈʃɔtə | pending |
+| Rose | ˈʁoːzə | pending |
+| Rosse | ˈʁɔsə | pending |
+| Polen | ˈpoːlən | pending |
+| Pollen | ˈpɔlən | pending |
+| Robe | ˈʁoːbə | pending |
+| Robbe | ˈʁɔbə | pending |
+| bog | boːk | pending |
+| Bock | bɔk | pending |
+| Schoß | ʃoːs | pending |
+| schoss | ʃɔs | pending |
+| Floß | floːs | pending |
+| floss | flɔs | pending |
+| rote | ˈʁoːtə | pending |
+| Rotte | ˈʁɔtə | pending |
+| Koma | ˈkoːma | pending |
+| Komma | ˈkɔma | pending |
+| Ruhm | ʁuːm | pending |
+| Rum | ʁʊm | pending |
+| Buße | ˈbuːsə | pending |
+| Busse | ˈbʊsə | pending |
+| spuken | ˈʃpuːkn̩ | pending |
+| spucken | ˈʃpʊkn̩ | pending |
+| Pute | ˈpuːtə | pending |
+| Putte | ˈpʊtə | pending |
+| Zug | t͡suːk | pending |
+| zuck | t͡sʊk | pending |
+| Düne | ˈdyːnə | pending |
+| dünne | ˈdʏnə | pending |
+| Wüste | ˈvyːstə | pending |
+| wüsste | ˈvʏstə | pending |
 | kommen | ˈkɔmən | pending |
 | Sonne | ˈzɔnə | pending |
 | Mutter | ˈmʊtɐ | pending |
@@ -74,7 +156,6 @@
 | Sohn | zoːn | pending |
 | fahren | ˈfaːʁən | pending |
 | Uhr | uːɐ̯ | pending |
-| Bahn | baːn | pending |
 | sehr | zeːɐ̯ | pending |
 | wohnen | ˈvoːnən | pending |
 | Kuh | kuː | pending |
@@ -93,7 +174,6 @@
 | Bohne | ˈboːnə | pending |
 | Sahne | ˈzaːnə | pending |
 | Söhne | ˈzøːnə | pending |
-| wählen | ˈvɛːlən | pending |
 | Liebe | ˈliːbə | pending |
 | Bier | biːɐ̯ | pending |
 | Brief | bʁiːf | pending |
@@ -105,7 +185,6 @@
 | Tier | tiːɐ̯ | pending |
 | fliegen | ˈfliːɡn̩ | pending |
 | Wiese | ˈviːzə | pending |
-| Lied | liːt | pending |
 | tief | tiːf | pending |
 | Dieb | diːp | pending |
 | Meer | meːɐ̯ | pending |
@@ -120,13 +199,11 @@
 | Saal | zaːl | pending |
 | Name | ˈnaːmə | pending |
 | Nase | ˈnaːzə | pending |
-| Hase | ˈhaːzə | pending |
 | Tage | ˈtaːɡə | pending |
 | Wagen | ˈvaːɡn̩ | pending |
 | malen | ˈmaːlən | pending |
 | sagen | ˈzaːɡn̩ | pending |
 | Hose | ˈhoːzə | pending |
-| Rose | ˈʁoːzə | pending |
 | Dose | ˈdoːzə | pending |
 | loben | ˈloːbn̩ | pending |
 | oben | ˈoːbn̩ | pending |
@@ -190,7 +267,6 @@
 | Grüße | ˈɡʁyːsə | pending |
 | Füße | ˈfyːsə | pending |
 | bloß | bloːs | pending |
-| Floß | floːs | pending |
 | Maß | maːs | pending |
 | Fluss | flʊs | pending |
 | Kuss | kʊs | pending |
@@ -201,7 +277,6 @@
 | lassen | ˈlasn̩ | pending |
 | Klasse | ˈklasə | pending |
 | besser | ˈbɛsɐ | pending |
-| wissen | ˈvɪsn̩ | pending |
 | Messer | ˈmɛsɐ | pending |
 | Schloss | ʃlɔs | pending |
 | Schüssel | ˈʃʏsl̩ | pending |

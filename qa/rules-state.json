@@ -327,7 +327,19 @@
   "cands": [
    "De-bieten.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-bieten.ogg": "ok: 92"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/0962aa0da56c.mp3",
+   "source": "De-bieten.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-bieten.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 92
+  },
+  "native_done": true
  },
  "bitten": {
   "ipa": "ˈbɪtn̩",
@@ -339,7 +351,19 @@
    "De-bitten2.ogg",
    "De-at-bitten.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-bitten.ogg": "ok: 96"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/92e93a5c7e3d.mp3",
+   "source": "De-bitten.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-bitten.ogg",
+   "artist": "Kampy",
+   "license": "CC BY-SA 3.0",
+   "score": 96
+  },
+  "native_done": true
  },
  "Schal": {
   "ipa": "ʃaːl",
@@ -349,7 +373,19 @@
   "cands": [
    "De-Schal.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Schal.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/417aa1523608.mp3",
+   "source": "De-Schal.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Schal.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Schall": {
   "ipa": "ʃal",
@@ -359,7 +395,19 @@
   "cands": [
    "De-Schall.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Schall.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/890f88e0fe76.mp3",
+   "source": "De-Schall.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Schall.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Kahn": {
   "ipa": "kaːn",
@@ -369,7 +417,19 @@
   "cands": [
    "De-Kahn.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Kahn.ogg": "ok: 99"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/ff3788d2203f.mp3",
+   "source": "De-Kahn.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Kahn.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "kann": {
   "ipa": "kan",
@@ -380,7 +440,19 @@
    "De-kann.ogg",
    "De-kann2.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-kann.ogg": "ok: 98"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/b465402a5070.mp3",
+   "source": "De-kann.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-kann.ogg",
+   "artist": "Dinock90",
+   "license": "CC BY-SA 4.0",
+   "score": 98
+  },
+  "native_done": true
  },
  "Höhle": {
   "ipa": "ˈhøːlə",
@@ -391,7 +463,19 @@
    "De-Höhle.ogg",
    "De-at-Höhle.ogg"
   ],
-  "tried": {}
+  "tried": {
+   "De-Höhle.ogg": "ok: 100"
+  },
+  "native": {
+   "origin": "german",
+   "file": "rules/c010872d4d70.mp3",
+   "source": "De-Höhle.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:De-H%C3%B6hle.ogg",
+   "artist": "Jeuwre",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Hölle": {
   "ipa": "ˈhœlə",
@@ -2355,6 +2439,797 @@
   "azure": "rules/azure/35ef3fae0a76.mp3",
   "cands": [
    "De-Schüssel.ogg"
+  ],
+  "tried": {}
+ },
+ "Bann": {
+  "ipa": "ban",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/9b23f059c0ad.mp3",
+  "cands": [
+   "De-Bann.ogg"
+  ],
+  "tried": {}
+ },
+ "Wahn": {
+  "ipa": "vaːn",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/a97da3388326.mp3",
+  "cands": [
+   "De-Wahn.ogg"
+  ],
+  "tried": {}
+ },
+ "wann": {
+  "ipa": "van",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/7504ade9fe3f.mp3",
+  "cands": [
+   "De-wann.ogg",
+   "LL-Q188 (deu)-Lucas Werkmeister-wann.wav"
+  ],
+  "tried": {}
+ },
+ "kam": {
+  "ipa": "kaːm",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/5fe6168a7f08.mp3",
+  "cands": [
+   "De-kam.ogg"
+  ],
+  "tried": {}
+ },
+ "Kamm": {
+  "ipa": "kam",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/0a2a8dab60a8.mp3",
+  "cands": [
+   "De-Kamm.ogg",
+   "De-at-Kamm.ogg"
+  ],
+  "tried": {}
+ },
+ "Haken": {
+  "ipa": "ˈhaːkn̩",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/be3ca65f0059.mp3",
+  "cands": [
+   "De-Haken.ogg",
+   "De-Haken2.ogg",
+   "De-at-Haken.ogg"
+  ],
+  "tried": {}
+ },
+ "hacken": {
+  "ipa": "ˈhakn̩",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/71cf6de0cfb4.mp3",
+  "cands": [
+   "De-hacken.ogg",
+   "De-hacken2.ogg"
+  ],
+  "tried": {}
+ },
+ "hasse": {
+  "ipa": "ˈhasə",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/6427a8b4cfff.mp3",
+  "cands": [
+   "De-hasse.ogg"
+  ],
+  "tried": {}
+ },
+ "Maße": {
+  "ipa": "ˈmaːsə",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/41866b00ce08.mp3",
+  "cands": [
+   "De-Maße.ogg"
+  ],
+  "tried": {}
+ },
+ "Masse": {
+  "ipa": "ˈmasə",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/f63e3f0650e6.mp3",
+  "cands": [
+   "De-Masse.ogg",
+   "De-at-Masse.ogg"
+  ],
+  "tried": {}
+ },
+ "fahl": {
+  "ipa": "faːl",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/728bd77f2f34.mp3",
+  "cands": [
+   "De-fahl.ogg",
+   "De-at-fahl.ogg"
+  ],
+  "tried": {}
+ },
+ "Fall": {
+  "ipa": "fal",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/c3f8edbfff8a.mp3",
+  "cands": [
+   "De-Fall.ogg",
+   "LL-Q188 (deu)-Sebastian Wallroth-Fall.wav"
+  ],
+  "tried": {}
+ },
+ "Stahl": {
+  "ipa": "ʃtaːl",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/30a8c8b9e428.mp3",
+  "cands": [
+   "De-Stahl.ogg"
+  ],
+  "tried": {}
+ },
+ "Stall": {
+  "ipa": "ʃtal",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/ab17f468ff42.mp3",
+  "cands": [
+   "De-Stall.ogg"
+  ],
+  "tried": {}
+ },
+ "Aal": {
+  "ipa": "aːl",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/07da8e578153.mp3",
+  "cands": [
+   "De-Aal.ogg",
+   "De-Aal2.ogg",
+   "De-at-Aal.ogg"
+  ],
+  "tried": {}
+ },
+ "all": {
+  "ipa": "al",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/96d36c59ef2a.mp3",
+  "cands": [
+   "De-all.ogg",
+   "De-all2.ogg"
+  ],
+  "tried": {}
+ },
+ "Schlaf": {
+  "ipa": "ʃlaːf",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/8e8fcc11054f.mp3",
+  "cands": [
+   "De-Schlaf.ogg",
+   "De-at-Schlaf.ogg"
+  ],
+  "tried": {}
+ },
+ "schlaff": {
+  "ipa": "ʃlaf",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/f737adfb70b9.mp3",
+  "cands": [
+   "De-schlaff.ogg"
+  ],
+  "tried": {}
+ },
+ "stehlen": {
+  "ipa": "ˈʃteːlən",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/46c513d92882.mp3",
+  "cands": [
+   "De-stehlen.ogg",
+   "De-stehlen2.ogg"
+  ],
+  "tried": {}
+ },
+ "stellen": {
+  "ipa": "ˈʃtɛlən",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/a4b6373d2c70.mp3",
+  "cands": [
+   "De-stellen.ogg",
+   "De-stellen2.ogg",
+   "De-at-stellen.ogg"
+  ],
+  "tried": {}
+ },
+ "fehlen": {
+  "ipa": "ˈfeːlən",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/02f178325410.mp3",
+  "cands": [
+   "De-fehlen.ogg",
+   "De-fehlen2.ogg",
+   "De-at-fehlen.ogg"
+  ],
+  "tried": {}
+ },
+ "fällen": {
+  "ipa": "ˈfɛlən",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/98b3209526bc.mp3",
+  "cands": [
+   "De-fällen.ogg"
+  ],
+  "tried": {}
+ },
+ "Wesen": {
+  "ipa": "ˈveːzn̩",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/8aee1f709735.mp3",
+  "cands": [
+   "De-Wesen.ogg",
+   "LL-Q188 (deu)-Sebastian Wallroth-Wesen.wav"
+  ],
+  "tried": {}
+ },
+ "wessen": {
+  "ipa": "ˈvɛsn̩",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/60c06c43dd37.mp3",
+  "cands": [
+   "De-wessen.ogg"
+  ],
+  "tried": {}
+ },
+ "Heer": {
+  "ipa": "heːɐ̯",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/ce612b201cc6.mp3",
+  "cands": [
+   "De-Heer.ogg",
+   "De-Heer2.ogg"
+  ],
+  "tried": {}
+ },
+ "Herr": {
+  "ipa": "hɛʁ",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/a9f8d572b07e.mp3",
+  "cands": [
+   "De-Herr.ogg",
+   "De-at-Herr.ogg"
+  ],
+  "tried": {}
+ },
+ "Kehle": {
+  "ipa": "ˈkeːlə",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/65595bd6e34d.mp3",
+  "cands": [
+   "De-Kehle.ogg"
+  ],
+  "tried": {}
+ },
+ "Kelle": {
+  "ipa": "ˈkɛlə",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/2f76d367106e.mp3",
+  "cands": [
+   "De-Kelle.ogg"
+  ],
+  "tried": {}
+ },
+ "beten": {
+  "ipa": "ˈbeːtn̩",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/4c88da938ea7.mp3",
+  "cands": [
+   "De-beten.ogg",
+   "De-beten2.ogg",
+   "De-at-beten.ogg"
+  ],
+  "tried": {}
+ },
+ "betten": {
+  "ipa": "ˈbɛtn̩",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/62fc276bdabd.mp3",
+  "cands": [
+   "De-betten.ogg",
+   "De-at-Betten.ogg"
+  ],
+  "tried": {}
+ },
+ "Wellen": {
+  "ipa": "ˈvɛlən",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/b24f1dca0b43.mp3",
+  "cands": [
+   "De-Wellen.ogg",
+   "De-at-Wellen.ogg"
+  ],
+  "tried": {}
+ },
+ "litt": {
+  "ipa": "lɪt",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/eae4a913e3c7.mp3",
+  "cands": [
+   "De-litt.ogg"
+  ],
+  "tried": {}
+ },
+ "riet": {
+  "ipa": "ʁiːt",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/f05c396dbdef.mp3",
+  "cands": [
+   "De-riet.ogg",
+   "De-at-riet.ogg"
+  ],
+  "tried": {}
+ },
+ "Ritt": {
+  "ipa": "ʁɪt",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/12b14c1955e5.mp3",
+  "cands": [
+   "De-Ritt.ogg",
+   "De-Ritt2.ogg"
+  ],
+  "tried": {}
+ },
+ "schief": {
+  "ipa": "ʃiːf",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/63faa825f022.mp3",
+  "cands": [
+   "De-schief.ogg",
+   "De-at-schief.ogg"
+  ],
+  "tried": {}
+ },
+ "Schiff": {
+  "ipa": "ʃɪf",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/241df905b197.mp3",
+  "cands": [
+   "De-Schiff.ogg",
+   "De-Schiff2.ogg",
+   "De-at-Schiff.ogg"
+  ],
+  "tried": {}
+ },
+ "ihm": {
+  "ipa": "iːm",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/f232bab38d62.mp3",
+  "cands": [
+   "De-ihm.ogg",
+   "De-ihm2.ogg"
+  ],
+  "tried": {}
+ },
+ "im": {
+  "ipa": "ɪm",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/869a27ace027.mp3",
+  "cands": [
+   "De-im.ogg",
+   "De-im2.ogg"
+  ],
+  "tried": {}
+ },
+ "wir": {
+  "ipa": "viːɐ̯",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/6ba5fc325032.mp3",
+  "cands": [
+   "De-wir.ogg",
+   "De-wir2.ogg"
+  ],
+  "tried": {}
+ },
+ "wirr": {
+  "ipa": "vɪʁ",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/4f05e52eac96.mp3",
+  "cands": [
+   "De-wirr.ogg"
+  ],
+  "tried": {}
+ },
+ "Stiele": {
+  "ipa": "ˈʃtiːlə",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/62bf9243d24d.mp3",
+  "cands": [
+   "De-Stiele.ogg"
+  ],
+  "tried": {}
+ },
+ "Stille": {
+  "ipa": "ˈʃtɪlə",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/14cf8f52bc6b.mp3",
+  "cands": [
+   "De-Stille.ogg"
+  ],
+  "tried": {}
+ },
+ "Riese": {
+  "ipa": "ˈʁiːzə",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/ab2490b93a58.mp3",
+  "cands": [
+   "De-Riese.ogg"
+  ],
+  "tried": {}
+ },
+ "Risse": {
+  "ipa": "ˈʁɪsə",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/d94fde1663cf.mp3",
+  "cands": [
+   "De-Risse.ogg"
+  ],
+  "tried": {}
+ },
+ "Wiesen": {
+  "ipa": "ˈviːzn̩",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/8dba0233fbe6.mp3",
+  "cands": [
+   "De-Wiesen.ogg"
+  ],
+  "tried": {}
+ },
+ "Schote": {
+  "ipa": "ˈʃoːtə",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/b53698038827.mp3",
+  "cands": [
+   "De-Schote.ogg"
+  ],
+  "tried": {}
+ },
+ "Schotte": {
+  "ipa": "ˈʃɔtə",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/f6cb0b2288ea.mp3",
+  "cands": [
+   "De-Schotte.ogg"
+  ],
+  "tried": {}
+ },
+ "Rosse": {
+  "ipa": "ˈʁɔsə",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/314b64f01be1.mp3",
+  "cands": [
+   "De-Rosse.ogg"
+  ],
+  "tried": {}
+ },
+ "Polen": {
+  "ipa": "ˈpoːlən",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/1a9a611fbabc.mp3",
+  "cands": [
+   "De-Polen.ogg",
+   "De-Polen2.ogg",
+   "De-at-Polen.ogg"
+  ],
+  "tried": {}
+ },
+ "Pollen": {
+  "ipa": "ˈpɔlən",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/a49c322f4f69.mp3",
+  "cands": [
+   "De-Pollen.ogg",
+   "De-at-Pollen.ogg"
+  ],
+  "tried": {}
+ },
+ "Robe": {
+  "ipa": "ˈʁoːbə",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/96494349decb.mp3",
+  "cands": [
+   "De-Robe.ogg"
+  ],
+  "tried": {}
+ },
+ "Robbe": {
+  "ipa": "ˈʁɔbə",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/f8597f15acdb.mp3",
+  "cands": [
+   "De-Robbe.ogg"
+  ],
+  "tried": {}
+ },
+ "bog": {
+  "ipa": "boːk",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/83e38dece32d.mp3",
+  "cands": [
+   "De-bog.ogg",
+   "De-at-bog.ogg"
+  ],
+  "tried": {}
+ },
+ "Bock": {
+  "ipa": "bɔk",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/2bc82d33bbbc.mp3",
+  "cands": [
+   "De-Bock.ogg"
+  ],
+  "tried": {}
+ },
+ "Schoß": {
+  "ipa": "ʃoːs",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/84d6b1b0b17f.mp3",
+  "cands": [
+   "De-Schoß.ogg"
+  ],
+  "tried": {}
+ },
+ "schoss": {
+  "ipa": "ʃɔs",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/aa8215f7f8c6.mp3",
+  "cands": [
+   "De-schoss.ogg"
+  ],
+  "tried": {}
+ },
+ "floss": {
+  "ipa": "flɔs",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/54f68ea60bf7.mp3",
+  "cands": [
+   "De-floss.ogg"
+  ],
+  "tried": {}
+ },
+ "rote": {
+  "ipa": "ˈʁoːtə",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/588eb2f9cd8b.mp3",
+  "cands": [
+   "De-rote.ogg"
+  ],
+  "tried": {}
+ },
+ "Rotte": {
+  "ipa": "ˈʁɔtə",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/8eac693c0faa.mp3",
+  "cands": [
+   "De-Rotte.ogg"
+  ],
+  "tried": {}
+ },
+ "Koma": {
+  "ipa": "ˈkoːma",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/a275296a1097.mp3",
+  "cands": [
+   "De-Koma.ogg"
+  ],
+  "tried": {}
+ },
+ "Komma": {
+  "ipa": "ˈkɔma",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/261c73aa93fa.mp3",
+  "cands": [
+   "De-Komma.ogg"
+  ],
+  "tried": {}
+ },
+ "Ruhm": {
+  "ipa": "ʁuːm",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/d7d70508aaac.mp3",
+  "cands": [
+   "De-Ruhm.ogg"
+  ],
+  "tried": {}
+ },
+ "Rum": {
+  "ipa": "ʁʊm",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/e06cae43414b.mp3",
+  "cands": [
+   "De-Rum.ogg"
+  ],
+  "tried": {}
+ },
+ "Buße": {
+  "ipa": "ˈbuːsə",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/19413b62034e.mp3",
+  "cands": [
+   "De-Buße.ogg"
+  ],
+  "tried": {}
+ },
+ "Busse": {
+  "ipa": "ˈbʊsə",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/ec77b194737c.mp3",
+  "cands": [
+   "De-Busse.ogg",
+   "De-Busse2.ogg"
+  ],
+  "tried": {}
+ },
+ "spuken": {
+  "ipa": "ˈʃpuːkn̩",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/e7a0ccb82b0d.mp3",
+  "cands": [
+   "De-spuken.ogg",
+   "De-spuken2.ogg"
+  ],
+  "tried": {}
+ },
+ "spucken": {
+  "ipa": "ˈʃpʊkn̩",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/1112952e7d36.mp3",
+  "cands": [
+   "De-spucken.ogg",
+   "De-spucken2.ogg",
+   "De-spucken3.ogg"
+  ],
+  "tried": {}
+ },
+ "Pute": {
+  "ipa": "ˈpuːtə",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/7fd9bdc34f4a.mp3",
+  "cands": [
+   "De-Pute.ogg"
+  ],
+  "tried": {}
+ },
+ "Putte": {
+  "ipa": "ˈpʊtə",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/46ff3e31d5c0.mp3",
+  "cands": [
+   "De-Putte.ogg"
+  ],
+  "tried": {}
+ },
+ "Zug": {
+  "ipa": "t͡suːk",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/3c82f22daace.mp3",
+  "cands": [
+   "DE-Zug.ogg",
+   "De-Zug2.ogg"
+  ],
+  "tried": {}
+ },
+ "zuck": {
+  "ipa": "t͡sʊk",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/c23f8a10f2ad.mp3",
+  "cands": [
+   "De-zuck.ogg"
+  ],
+  "tried": {}
+ },
+ "Düne": {
+  "ipa": "ˈdyːnə",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/6f69acaa2c44.mp3",
+  "cands": [
+   "De-Düne.ogg"
+  ],
+  "tried": {}
+ },
+ "dünne": {
+  "ipa": "ˈdʏnə",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/bf8b50df670a.mp3",
+  "cands": [
+   "De-dünne.ogg"
+  ],
+  "tried": {}
+ },
+ "Wüste": {
+  "ipa": "ˈvyːstə",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/5ba86f644be3.mp3",
+  "cands": [
+   "De-Wüste.ogg"
+  ],
+  "tried": {}
+ },
+ "wüsste": {
+  "ipa": "ˈvʏstə",
+  "ok": true,
+  "why": "",
+  "azure": "rules/azure/562dbdd3efea.mp3",
+  "cands": [
+   "De-wüsste.ogg"
   ],
   "tried": {}
  }
