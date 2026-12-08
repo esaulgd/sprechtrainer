@@ -1,40 +1,40 @@
 # EnVoice Trainer card data
 
-157 cards. IPA for 157. 0 have a native US recording, 45 have none (Azure only), 112 still pending.
+157 cards. IPA for 157. 6 have a native US recording, 20 have none (Azure only), 131 still pending.
 
 | Card | IPA | Native |
 |---|---|---|
-| ship | ʃɪp | none: en-us-ship.ogg (error: could not convert string to float: 'N/A') |
-| sheep | ˈʃiːp | none: En-us-sheep.ogg (error: could not convert string to float: 'N/A'); LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-sheep.wav (error: could not convert string to float: 'N/A') |
+| ship | ʃɪp | 100 |
+| sheep | ˈʃiːp | 100 |
 | live | ˈlɪv | none on Wiktionary |
-| leave | ˈliːv | none: en-us-leave.ogg (error: could not convert string to float: 'N/A') |
-| sit | sɪt | none: en-us-sit.ogg (error: could not convert string to float: 'N/A') |
-| seat | siːt | none: en-us-seat.ogg (error: could not convert string to float: 'N/A') |
-| fill | fɪl | none: en-us-fill.ogg (error: could not convert string to float: 'N/A') |
-| feel | fiːl | none: en-us-feel.ogg (error: could not convert string to float: 'N/A') |
-| beach | biːt͡ʃ | none: en-us-beach.ogg (error: could not convert string to float: 'N/A') |
-| sheet | ʃit | none: En-us-sheet.ogg (error: could not convert string to float: 'N/A') |
-| busy | ˈbɪz.i | none: en-us-busy.ogg (error: could not convert string to float: 'N/A') |
+| leave | ˈliːv | 100 |
+| sit | sɪt | 99 |
+| seat | siːt | 100 |
+| fill | fɪl | 100 |
+| feel | fiːl | pending |
+| beach | biːt͡ʃ | pending |
+| sheet | ʃit | pending |
+| busy | ˈbɪz.i | pending |
 | women | ˈwɪmɪn | none on Wiktionary |
-| cat | ˈkæt | none: En-us-cat.ogg (error: could not convert string to float: 'N/A'); LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-cat.wav (error: could not convert string to float: 'N/A') |
-| cut | kʌt | none: En-us-cut.ogg (error: could not convert string to float: 'N/A') |
-| hot | hɑt | none: en-us-hot.ogg (error: could not convert string to float: 'N/A') |
-| bad | bæd | none: en-us-bad.ogg (error: could not convert string to float: 'N/A') |
-| bed | bɛd | none: En-us-bed.ogg (error: could not convert string to float: 'N/A') |
-| man | ˈmæn | none: en-us-man.ogg (error: could not convert string to float: 'N/A') |
-| money | ˈmʌn.i | none: en-us-money.ogg (error: could not convert string to float: 'N/A') |
-| love | lʌv | none: En-us-love.ogg (error: could not convert string to float: 'N/A') |
-| country | ˈkʌntɹi | none: en-us-country.ogg (error: could not convert string to float: 'N/A'); LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-country.wav (error: could not convert string to float: 'N/A') |
+| cat | ˈkæt | pending |
+| cut | kʌt | pending |
+| hot | hɑt | pending |
+| bad | bæd | pending |
+| bed | bɛd | pending |
+| man | ˈmæn | pending |
+| money | ˈmʌn.i | pending |
+| love | lʌv | pending |
+| country | ˈkʌntɹi | pending |
 | does | doʊz | none on Wiktionary |
-| full | fʊl | none: en-us-full.ogg (error: could not convert string to float: 'N/A') |
+| full | fʊl | pending |
 | fool | ful | none on Wiktionary |
-| pull | pʊl | none: En-us-pull.ogg (error: could not convert string to float: 'N/A') |
+| pull | pʊl | pending |
 | pool | pul | none on Wiktionary |
-| good | ɡʊd | none: En-us-good.ogg (error: could not convert string to float: 'N/A') |
+| good | ɡʊd | pending |
 | food | fu̟d | none on Wiktionary |
-| could | kʊd | none: en-us-could.ogg (error: could not convert string to float: 'N/A') |
-| woman | ˈwʊmən | none: en-us-woman.ogg (error: could not convert string to float: 'N/A') |
-| comfortable | ˈkʌmf.tə.bəl | none: En-us-comfortable.ogg (error: could not convert string to float: 'N/A') |
+| could | kʊd | pending |
+| woman | ˈwʊmən | pending |
+| comfortable | ˈkʌmf.tə.bəl | pending |
 | vegetable | ˈvɛd͡ʒ.tə.bəl | pending |
 | chocolate | ˈtʃɔklət | pending |
 | interesting | ˈɪntəɹəstɪŋ | pending |

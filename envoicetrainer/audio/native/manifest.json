@@ -1,4 +1,71 @@
 {
  "source": "Wiktionary / Wikimedia Commons, US recordings",
- "cards": {}
+ "cards": {
+  "ship": {
+   "word": "ship",
+   "us": {
+    "file": "native/b643885efa61.mp3",
+    "source": "en-us-ship.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-ship.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "sheep": {
+   "word": "sheep",
+   "us": {
+    "file": "native/8ab991fcc408.mp3",
+    "source": "En-us-sheep.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-sheep.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "leave": {
+   "word": "leave",
+   "us": {
+    "file": "native/d251bc0755d5.mp3",
+    "source": "en-us-leave.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-leave.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "sit": {
+   "word": "sit",
+   "us": {
+    "file": "native/dcfb56baae21.mp3",
+    "source": "en-us-sit.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-sit.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 99
+   }
+  },
+  "seat": {
+   "word": "seat",
+   "us": {
+    "file": "native/9bca094f1675.mp3",
+    "source": "en-us-seat.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-seat.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "fill": {
+   "word": "fill",
+   "us": {
+    "file": "native/1cb43181e43b.mp3",
+    "source": "en-us-fill.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-fill.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  }
+ }
 }

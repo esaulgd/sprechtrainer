@@ -6,15 +6,23 @@
   ],
   "azure": "96e4079f76cc.mp3",
   "tried": {
-   "en-us-ship.ogg": "error: could not convert string to float: 'N/A'"
+   "en-us-ship.ogg": "ok: 100"
   },
-  "native_done": true,
   "pron": [
    "* {{IPA|en|/ʃɪp/|a=UK,US,CA,AU}}",
    "** {{audio|en|en-uk-a ship.ogg|a=UK|text=a ship}}",
    "** {{audio|en|en-us-ship.ogg|a=US}}",
    "* {{IPA|en|/ʃəp/|a=NZ}}"
-  ]
+  ],
+  "native": {
+   "file": "native/b643885efa61.mp3",
+   "source": "en-us-ship.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-ship.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "sheep": {
   "ipa": "ˈʃiːp",
@@ -24,16 +32,23 @@
   ],
   "azure": "ddf35473b764.mp3",
   "tried": {
-   "En-us-sheep.ogg": "error: could not convert string to float: 'N/A'",
-   "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-sheep.wav": "error: could not convert string to float: 'N/A'"
+   "En-us-sheep.ogg": "ok: 100"
   },
-  "native_done": true,
   "pron": [
    "* {{IPA|en|/ˈʃiːp/|[ˈʃɪi̯p]}}",
    "** {{audio|en|En-uk-a sheep.ogg|a=RP}}",
    "** {{audio|en|En-us-sheep.ogg|a=GA}}",
    "** {{audio|en|LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-sheep.wav|a=GA}}"
-  ]
+  ],
+  "native": {
+   "file": "native/8ab991fcc408.mp3",
+   "source": "En-us-sheep.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-sheep.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "live": {
   "ipa": "ˈlɪv",
@@ -56,16 +71,24 @@
   ],
   "azure": "cfc4305dd22a.mp3",
   "tried": {
-   "en-us-leave.ogg": "error: could not convert string to float: 'N/A'"
+   "en-us-leave.ogg": "ok: 100"
   },
-  "native_done": true,
   "pron": [
    "* {{IPA|en|/ˈliːv/|[ˈlɪi̯v]}}",
    "** {{audio|en|en-uk-to leave.ogg|a=UK|text=to leave}}",
    "** {{audio|en|en-us-leave.ogg|a=US}}",
    "** {{audio|en|en-au-leave.ogg|a=AU}}",
    "* {{IPA|en|/li/|a=AAVE}}"
-  ]
+  ],
+  "native": {
+   "file": "native/d251bc0755d5.mp3",
+   "source": "en-us-leave.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-leave.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "sit": {
   "ipa": "sɪt",
@@ -74,14 +97,22 @@
   ],
   "azure": "8c907b551a3a.mp3",
   "tried": {
-   "en-us-sit.ogg": "error: could not convert string to float: 'N/A'"
+   "en-us-sit.ogg": "ok: 99"
   },
-  "native_done": true,
   "pron": [
    "* {{enPR|sĭt}}, {{IPA|en|/sɪt/|a=RP,GA,AU}}",
    "** {{audio|en|en-us-sit.ogg|a=US}}",
    "** {{audio|en|en-au-sit.ogg|a=AU}}"
-  ]
+  ],
+  "native": {
+   "file": "native/dcfb56baae21.mp3",
+   "source": "en-us-sit.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-sit.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "seat": {
   "ipa": "siːt",
@@ -90,13 +121,21 @@
   ],
   "azure": "3bae0d4761b5.mp3",
   "tried": {
-   "en-us-seat.ogg": "error: could not convert string to float: 'N/A'"
+   "en-us-seat.ogg": "ok: 100"
   },
-  "native_done": true,
   "pron": [
    "* {{IPA|en|/siːt/}}",
    "* {{audio|en|en-us-seat.ogg|a=US}}"
-  ]
+  ],
+  "native": {
+   "file": "native/9bca094f1675.mp3",
+   "source": "en-us-seat.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-seat.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "fill": {
   "ipa": "fɪl",
@@ -105,13 +144,21 @@
   ],
   "azure": "21644763ba37.mp3",
   "tried": {
-   "en-us-fill.ogg": "error: could not convert string to float: 'N/A'"
+   "en-us-fill.ogg": "ok: 100"
   },
   "pron": [
    "* {{IPA|en|/fɪl/|[ˈfɪɫ]}}",
    "** {{audio|en|en-us-fill.ogg|a=US}}",
    "*** {{IPA|en|/fɪʊ̯/|[ˈfɪʊ̯]|a=l-vocalization}}"
   ],
+  "native": {
+   "file": "native/1cb43181e43b.mp3",
+   "source": "en-us-fill.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-fill.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
   "native_done": true
  },
  "feel": {
@@ -125,10 +172,7 @@
    "** {{audio|en|LL-Q1860 (eng)-Vealhurl-feel.wav|a=Southern England}}",
    "** {{audio|en|en-us-feel.ogg|a=US}}"
   ],
-  "tried": {
-   "en-us-feel.ogg": "error: could not convert string to float: 'N/A'"
-  },
-  "native_done": true
+  "tried": {}
  },
  "beach": {
   "ipa": "biːt͡ʃ",
@@ -141,10 +185,7 @@
    "** {{audio|en|En-uk-beach.ogg|a=UK}}",
    "** {{audio|en|en-us-beach.ogg|a=US}}"
   ],
-  "tried": {
-   "en-us-beach.ogg": "error: could not convert string to float: 'N/A'"
-  },
-  "native_done": true
+  "tried": {}
  },
  "sheet": {
   "ipa": "ʃit",
@@ -158,10 +199,7 @@
    "* {{IPA|en|/ʃit/|a=US}}",
    "** {{audio|en|En-us-sheet.ogg|a=US}}"
   ],
-  "tried": {
-   "En-us-sheet.ogg": "error: could not convert string to float: 'N/A'"
-  },
-  "native_done": true
+  "tried": {}
  },
  "busy": {
   "ipa": "ˈbɪz.i",
@@ -175,10 +213,7 @@
    "* {{audio|en|En-uk-busy.ogg|a=UK}}",
    "* {{audio|en|LL-Q1860 (eng)-Vealhurl-busy.wav|a=Southern England}}"
   ],
-  "tried": {
-   "en-us-busy.ogg": "error: could not convert string to float: 'N/A'"
-  },
-  "native_done": true
+  "tried": {}
  },
  "women": {
   "ipa": "ˈwɪmɪn",
@@ -208,11 +243,7 @@
    "* {{audio|en|En-uk-a cat.ogg|a=RP|text=a cat}}",
    "* {{audio|en|En-us-cat.ogg|a=GA}}"
   ],
-  "tried": {
-   "En-us-cat.ogg": "error: could not convert string to float: 'N/A'",
-   "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-cat.wav": "error: could not convert string to float: 'N/A'"
-  },
-  "native_done": true
+  "tried": {}
  },
  "cut": {
   "ipa": "kʌt",
@@ -228,10 +259,7 @@
    "* {{audio|en|En-us-cut.ogg|a=US}}",
    "* {{audio|en|En-au-cut.ogg|a=AU}}"
   ],
-  "tried": {
-   "En-us-cut.ogg": "error: could not convert string to float: 'N/A'"
-  },
-  "native_done": true
+  "tried": {}
  },
  "hot": {
   "ipa": "hɑt",
@@ -247,10 +275,7 @@
    "** {{audio|en|en-us-hot.ogg|a=US}}",
    "* {{IPA|en|/hɒt/|a=CA}}"
   ],
-  "tried": {
-   "en-us-hot.ogg": "error: could not convert string to float: 'N/A'"
-  },
-  "native_done": true
+  "tried": {}
  },
  "bad": {
   "ipa": "bæd",
@@ -266,10 +291,7 @@
    "* {{IPA|en|/bɛəd/|a=æ-tensing,NYC,New Orleans,Philadelphia,Baltimore}}",
    "* {{audio|en|en-uk-bad.ogg|a=UK}}"
   ],
-  "tried": {
-   "en-us-bad.ogg": "error: could not convert string to float: 'N/A'"
-  },
-  "native_done": true
+  "tried": {}
  },
  "bed": {
   "ipa": "bɛd",
@@ -284,10 +306,7 @@
    "* {{IPA|en|[beː]|a=AAVE,some speakers}}",
    "* {{IPA|en|/bed/|[be̝d]|a=AU,NZ,SG,South African}}"
   ],
-  "tried": {
-   "En-us-bed.ogg": "error: could not convert string to float: 'N/A'"
-  },
-  "native_done": true
+  "tried": {}
  },
  "man": {
   "ipa": "ˈmæn",
@@ -303,10 +322,7 @@
    "** {{audio|en|en-uk-man.ogg|a=SSB,bad-lad split}}",
    "* {{IPA|en|[ˈman]|a=Jamaica}}"
   ],
-  "tried": {
-   "en-us-man.ogg": "error: could not convert string to float: 'N/A'"
-  },
-  "native_done": true
+  "tried": {}
  },
  "money": {
   "ipa": "ˈmʌn.i",
@@ -322,10 +338,7 @@
    "* {{IPA|en|/ˈmʊn.i/|a=Northern England}}",
    "* {{IPA|en|a=Scotland|/ˈmʌn.e/}}"
   ],
-  "tried": {
-   "en-us-money.ogg": "error: could not convert string to float: 'N/A'"
-  },
-  "native_done": true
+  "tried": {}
  },
  "love": {
   "ipa": "lʌv",
@@ -341,10 +354,7 @@
    "* {{IPA|en|/lɐv/|[lä̝v]|~|[lɐ̞v]|a=AU,NZ}}",
    "* {{IPA|en|/lʌ/|a=AAVE}}"
   ],
-  "tried": {
-   "En-us-love.ogg": "error: could not convert string to float: 'N/A'"
-  },
-  "native_done": true
+  "tried": {}
  },
  "country": {
   "ipa": "ˈkʌntɹi",
@@ -361,11 +371,7 @@
    "** {{IPA|en|/ˈkʌntɹɪj/|a=SSB}}",
    "** {{IPA|en|/ˈkʊntɹi/|a=Northern England,Midlands}}"
   ],
-  "tried": {
-   "en-us-country.ogg": "error: could not convert string to float: 'N/A'",
-   "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-country.wav": "error: could not convert string to float: 'N/A'"
-  },
-  "native_done": true
+  "tried": {}
  },
  "does": {
   "ipa": "doʊz",
@@ -393,10 +399,7 @@
    "** {{audio|en|EN-AU ck1 full.ogg|a=AU}}",
    "* {{IPA|en|/fʉl/|a=Scotland,Northern Ireland}}"
   ],
-  "tried": {
-   "en-us-full.ogg": "error: could not convert string to float: 'N/A'"
-  },
-  "native_done": true
+  "tried": {}
  },
  "fool": {
   "ipa": "ful",
@@ -426,10 +429,7 @@
    "* {{IPA|en|/puːl/|a=full-fool<!--''[[full]]–[[fool]]'' merger-->}}",
    "* {{audio|en|En-au-pull.ogg|a=AU}}"
   ],
-  "tried": {
-   "En-us-pull.ogg": "error: could not convert string to float: 'N/A'"
-  },
-  "native_done": true
+  "tried": {}
  },
  "pool": {
   "ipa": "pul",
@@ -458,10 +458,7 @@
    "* {{IPA|en|/ɡɵd/|a=SSB}}",
    "** {{IPA|en|/ɡʉd/|a=Scotland,NI}}"
   ],
-  "tried": {
-   "En-us-good.ogg": "error: could not convert string to float: 'N/A'"
-  },
-  "native_done": true
+  "tried": {}
  },
  "food": {
   "ipa": "fu̟d",
@@ -491,10 +488,7 @@
    "** {{audio|en|en-us-could.ogg|a=US,strong form}}",
    "* {{IPA| en|/kɵd/|[kʰɵd]|a=SSB,strong form}}"
   ],
-  "tried": {
-   "en-us-could.ogg": "error: could not convert string to float: 'N/A'"
-  },
-  "native_done": true
+  "tried": {}
  },
  "woman": {
   "ipa": "ˈwʊmən",
@@ -510,10 +504,7 @@
    "** {{audio|en|En-uk-woman.ogg|a=SSB}}",
    "* {{IPA|en|/ˈwʉmən/|a=Scotland,NI}}"
   ],
-  "tried": {
-   "en-us-woman.ogg": "error: could not convert string to float: 'N/A'"
-  },
-  "native_done": true
+  "tried": {}
  },
  "comfortable": {
   "ipa": "ˈkʌmf.tə.bəl",
@@ -529,10 +520,7 @@
    "* {{IPA|en|[ˈkɵ̠mfəɹ̠θ̠əb(ə)l]|[-ft̪ɾəb(ə)l]|a=Ottawa-Valley}}",
    "** {{IPA|en|/ˈkɐmf.tə.bəl/|[ˈkʰɐɱf.tə.bɫ̩]}}"
   ],
-  "tried": {
-   "En-us-comfortable.ogg": "error: could not convert string to float: 'N/A'"
-  },
-  "native_done": true
+  "tried": {}
  },
  "vegetable": {
   "ipa": "ˈvɛd͡ʒ.tə.bəl",
