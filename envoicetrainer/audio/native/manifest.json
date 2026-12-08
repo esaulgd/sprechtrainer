@@ -1342,6 +1342,72 @@
     "license": "CC BY-SA 3.0",
     "score": 98
    }
+  },
+  "red": {
+   "word": "red",
+   "us": {
+    "file": "native/7fa4caa154fe.mp3",
+    "source": "en-us-red.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-red.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "girl": {
+   "word": "girl",
+   "us": {
+    "file": "native/2757640f54cb.mp3",
+    "source": "en-us-girl.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-girl.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "mirror": {
+   "word": "mirror",
+   "us": {
+    "file": "native/7b62bc685c88.mp3",
+    "source": "En-us-mirror.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-mirror.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 99
+   }
+  },
+  "colonel": {
+   "word": "colonel",
+   "us": {
+    "file": "native/25090d966dba.mp3",
+    "source": "en-us-colonel.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-colonel.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 94
+   }
+  },
+  "specifically": {
+   "word": "specifically",
+   "us": {
+    "file": "native/c25766c95ef7.mp3",
+    "source": "en-us-specifically.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-specifically.ogg",
+    "artist": "Steve Shives",
+    "license": "CC0",
+    "score": 98
+   }
+  },
+  "particularly": {
+   "word": "particularly",
+   "us": {
+    "file": "native/440e29dd7b2d.mp3",
+    "source": "en-us-particularly.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-particularly.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   }
  }
 }

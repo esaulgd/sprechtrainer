@@ -1,6 +1,6 @@
 # EnVoice Trainer card data
 
-157 cards. IPA for 157. 122 have a native US recording, 20 have none (Azure only), 15 still pending.
+157 cards. IPA for 157. 128 have a native US recording, 20 have none (Azure only), 9 still pending.
 
 | Card | IPA | Native |
 |---|---|---|
@@ -142,14 +142,14 @@
 | city | ˈsɪt.i/ [ˈsɪɾ.i | 93 |
 | party | ˈpɑɹti | 100 |
 | button | ˈbʌt.ən | 98 |
-| red | ɹɛd | pending |
-| girl | ˈɡɜɹl | pending |
-| mirror | ˈmiɹɚ | pending |
+| red | ɹɛd | 100 |
+| girl | ˈɡɜɹl | 100 |
+| mirror | ˈmiɹɚ | 99 |
 | rural | ˈɹʊɹəl | none on Wiktionary |
 | squirrel | ˈskwɝl | none on Wiktionary |
-| colonel | ˈkɝnəl | pending |
-| specifically | spɪˈsɪf.ɪ.kli | pending |
-| particularly | pɚˈtɪkjəlɚli | pending |
+| colonel | ˈkɝnəl | 94 |
+| specifically | spɪˈsɪf.ɪ.kli | 98 |
+| particularly | pɚˈtɪkjəlɚli | 100 |
 | entrepreneur | ˌɑn.tɹə.pɹəˈnɝ | pending |
 | thoroughly | ˈθʌɹ.ə.li | pending |
 | anonymous | əˈnɑ.nə.məs | pending |

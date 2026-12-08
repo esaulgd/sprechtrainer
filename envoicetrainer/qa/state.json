@@ -3361,7 +3361,18 @@
    "* {{IPA|en|/ɹed/|a=AU,NZ}}",
    "* {{IPA|en|/ɾɛd/|a=Scotland,Wales}}"
   ],
-  "tried": {}
+  "tried": {
+   "en-us-red.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/7fa4caa154fe.mp3",
+   "source": "en-us-red.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-red.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "girl": {
   "ipa": "ˈɡɜɹl",
@@ -3376,7 +3387,19 @@
    "** {{audio|en|en-us-girl.ogg|a=US}}",
    "* {{IPA|en|/ˈɡøːl/|[ˈɡʏw]|a=NZ}}",
    "* {{IPA|en|/ˈɡɪɾəl/|[ˈɡɪɾəɫ]|a=Scotland}}"
-  ]
+  ],
+  "tried": {
+   "en-us-girl.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/2757640f54cb.mp3",
+   "source": "en-us-girl.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-girl.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "mirror": {
   "ipa": "ˈmiɹɚ",
@@ -3391,7 +3414,19 @@
    "* {{audio|en|En-us-mirror.ogg|a=California}}",
    "* {{IPA|en|/ˈmɪɹəɹ/|/ˈmɜɹ/|a=IE}}",
    "* {{IPA|en|/ˈməɹə/|a=NZ}}"
-  ]
+  ],
+  "tried": {
+   "En-us-mirror.ogg": "ok: 99"
+  },
+  "native": {
+   "file": "native/7b62bc685c88.mp3",
+   "source": "En-us-mirror.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-mirror.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "rural": {
   "ipa": "ˈɹʊɹəl",
@@ -3435,7 +3470,19 @@
    "** {{IPA|en|/ˈkʌɾnəl/|[ˈkʌɾnl̩]|a=Scotland}}",
    "** {{IPA|en|/ˈkeːnəl/|[ˈkeːnl̩]|~|[ˈkɛːnl̩]|~|[ˈkɜːnl̩]|a=Scouse,fair-fur}}",
    "** {{IPA|en|/ˈkɛːnəl/|[ˈkɛːnl̩]|~|[ˈkɛ̠ːnl̩]||a=Humberside,Teesside,fair-fur}}"
-  ]
+  ],
+  "tried": {
+   "en-us-colonel.ogg": "ok: 94"
+  },
+  "native": {
+   "file": "native/25090d966dba.mp3",
+   "source": "en-us-colonel.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-colonel.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 94
+  },
+  "native_done": true
  },
  "specifically": {
   "ipa": "spɪˈsɪf.ɪ.kli",
@@ -3447,7 +3494,19 @@
    "* {{IPA|en|/spɪˈsɪf.ɪ.kli/|/spəˈsɪf.ɪ.kli/|a=RP,GA,CA,AU}}",
    "* {{audio|en|en-us-specifically.ogg|a=US}}",
    "* {{IPA|en|/spəˈsəf.ə.kli/|a=NZ}}"
-  ]
+  ],
+  "tried": {
+   "en-us-specifically.ogg": "ok: 98"
+  },
+  "native": {
+   "file": "native/c25766c95ef7.mp3",
+   "source": "en-us-specifically.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-specifically.ogg",
+   "artist": "Steve Shives",
+   "license": "CC0",
+   "score": 98
+  },
+  "native_done": true
  },
  "particularly": {
   "ipa": "pɚˈtɪkjəlɚli",
@@ -3462,7 +3521,19 @@
    "** {{audio|en|en-us-particularly.ogg|a=US}}",
    "** {{IPA|en|/pəˈtɪkjəlɚli/|a=r-dissimilation}}",
    "** {{IPA|en|/pɚˈtɪkjɚli/|a=[[haplology]]}}"
-  ]
+  ],
+  "tried": {
+   "en-us-particularly.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/440e29dd7b2d.mp3",
+   "source": "en-us-particularly.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-particularly.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "entrepreneur": {
   "ipa": "ˌɑn.tɹə.pɹəˈnɝ",
@@ -3476,7 +3547,8 @@
    "* {{IPA|en|/ˌɑn.tɹə.pɹəˈnɝ/|/ˌɑn.tɹə.pɹəˈnʊɚ/|a=US}}",
    "* {{audio|en|en-us-entrepreneur.ogg|a=US}}",
    "* {{IPA|en|/ˌɑn.tɹə.pɹəˈnɝ/|a=CA}}"
-  ]
+  ],
+  "tried": {}
  },
  "thoroughly": {
   "ipa": "ˈθʌɹ.ə.li",
