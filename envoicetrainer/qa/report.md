@@ -1,6 +1,6 @@
 # EnVoice Trainer card data
 
-157 cards. IPA for 157. 12 have a native US recording, 20 have none (Azure only), 125 still pending.
+157 cards. IPA for 157. 18 have a native US recording, 20 have none (Azure only), 119 still pending.
 
 | Card | IPA | Native |
 |---|---|---|
@@ -18,12 +18,12 @@
 | women | ˈwɪmɪn | none on Wiktionary |
 | cat | ˈkæt | 100 |
 | cut | kʌt | 100 |
-| hot | hɑt | pending |
-| bad | bæd | pending |
-| bed | bɛd | pending |
-| man | ˈmæn | pending |
-| money | ˈmʌn.i | pending |
-| love | lʌv | pending |
+| hot | hɑt | 100 |
+| bad | bæd | 100 |
+| bed | bɛd | 100 |
+| man | ˈmæn | 100 |
+| money | ˈmʌn.i | 100 |
+| love | lʌv | 100 |
 | country | ˈkʌntɹi | pending |
 | does | doʊz | none on Wiktionary |
 | full | fʊl | pending |

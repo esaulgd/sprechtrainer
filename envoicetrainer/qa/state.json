@@ -341,7 +341,18 @@
    "** {{audio|en|en-us-hot.ogg|a=US}}",
    "* {{IPA|en|/hɒt/|a=CA}}"
   ],
-  "tried": {}
+  "tried": {
+   "en-us-hot.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/c54c75bb0430.mp3",
+   "source": "en-us-hot.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-hot.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "bad": {
   "ipa": "bæd",
@@ -357,7 +368,18 @@
    "* {{IPA|en|/bɛəd/|a=æ-tensing,NYC,New Orleans,Philadelphia,Baltimore}}",
    "* {{audio|en|en-uk-bad.ogg|a=UK}}"
   ],
-  "tried": {}
+  "tried": {
+   "en-us-bad.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/0c395172501b.mp3",
+   "source": "en-us-bad.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-bad.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "bed": {
   "ipa": "bɛd",
@@ -372,7 +394,18 @@
    "* {{IPA|en|[beː]|a=AAVE,some speakers}}",
    "* {{IPA|en|/bed/|[be̝d]|a=AU,NZ,SG,South African}}"
   ],
-  "tried": {}
+  "tried": {
+   "En-us-bed.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/4edc470f18b0.mp3",
+   "source": "En-us-bed.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-bed.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "man": {
   "ipa": "ˈmæn",
@@ -388,7 +421,18 @@
    "** {{audio|en|en-uk-man.ogg|a=SSB,bad-lad split}}",
    "* {{IPA|en|[ˈman]|a=Jamaica}}"
   ],
-  "tried": {}
+  "tried": {
+   "en-us-man.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/5e7bbc859a0e.mp3",
+   "source": "en-us-man.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-man.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "money": {
   "ipa": "ˈmʌn.i",
@@ -404,7 +448,18 @@
    "* {{IPA|en|/ˈmʊn.i/|a=Northern England}}",
    "* {{IPA|en|a=Scotland|/ˈmʌn.e/}}"
   ],
-  "tried": {}
+  "tried": {
+   "en-us-money.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/a07d8c22129e.mp3",
+   "source": "en-us-money.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-money.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "love": {
   "ipa": "lʌv",
@@ -420,7 +475,18 @@
    "* {{IPA|en|/lɐv/|[lä̝v]|~|[lɐ̞v]|a=AU,NZ}}",
    "* {{IPA|en|/lʌ/|a=AAVE}}"
   ],
-  "tried": {}
+  "tried": {
+   "En-us-love.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/1b79bfde1370.mp3",
+   "source": "En-us-love.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-love.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "country": {
   "ipa": "ˈkʌntɹi",

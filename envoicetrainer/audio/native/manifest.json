@@ -132,6 +132,72 @@
     "license": "CC BY-SA 3.0",
     "score": 100
    }
+  },
+  "hot": {
+   "word": "hot",
+   "us": {
+    "file": "native/c54c75bb0430.mp3",
+    "source": "en-us-hot.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-hot.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "bad": {
+   "word": "bad",
+   "us": {
+    "file": "native/0c395172501b.mp3",
+    "source": "en-us-bad.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-bad.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "bed": {
+   "word": "bed",
+   "us": {
+    "file": "native/4edc470f18b0.mp3",
+    "source": "En-us-bed.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-bed.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "man": {
+   "word": "man",
+   "us": {
+    "file": "native/5e7bbc859a0e.mp3",
+    "source": "en-us-man.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-man.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "money": {
+   "word": "money",
+   "us": {
+    "file": "native/a07d8c22129e.mp3",
+    "source": "en-us-money.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-money.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "love": {
+   "word": "love",
+   "us": {
+    "file": "native/1b79bfde1370.mp3",
+    "source": "En-us-love.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-love.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   }
  }
 }
