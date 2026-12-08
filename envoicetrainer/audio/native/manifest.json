@@ -1078,6 +1078,72 @@
     "license": "CC BY-SA 3.0",
     "score": 100
    }
+  },
+  "salmon": {
+   "word": "salmon",
+   "us": {
+    "file": "native/8dd598a2eed0.mp3",
+    "source": "En-us-salmon.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-salmon.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 95
+   }
+  },
+  "island": {
+   "word": "island",
+   "us": {
+    "file": "native/c515b91d2eee.mp3",
+    "source": "En-us-island.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-island.ogg",
+    "artist": "stalker of Amanda T and Amanda found out Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "receipt": {
+   "word": "receipt",
+   "us": {
+    "file": "native/e06bab2aae19.mp3",
+    "source": "en-us-receipt.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-receipt.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "knife": {
+   "word": "knife",
+   "us": {
+    "file": "native/b429ea290ab6.mp3",
+    "source": "En-us-knife.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-knife.ogg",
+    "artist": "Dvortygirl",
+    "license": "Public domain",
+    "score": 100
+   }
+  },
+  "know": {
+   "word": "know",
+   "us": {
+    "file": "native/1c0b3800bcb9.mp3",
+    "source": "en-us-know.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-know.ogg",
+    "artist": "Dvortygirl",
+    "license": "Public domain",
+    "score": 95
+   }
+  },
+  "listen": {
+   "word": "listen",
+   "us": {
+    "file": "native/ef6784213282.mp3",
+    "source": "en-us-listen.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-listen.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 98
+   }
   }
  }
 }
