@@ -7,13 +7,16 @@
 //   PASSPHRASE     any phrase; the app sends it in the x-passphrase header
 // CORS (Function App → API → CORS): allow https://esaulgd.github.io
 //
-// Request:  POST /api/assess?text=<reference text>   body: 16 kHz mono 16-bit WAV
-// Response: Azure's pronunciation-assessment JSON (de-DE), passed through unchanged.
+// Request:  POST /api/assess?text=<reference text>[&lang=en-US]   body: 16 kHz mono 16-bit WAV
+//           lang: de-DE (default, Sprechtrainer) or en-US (EnVoice Trainer)
+// Response: Azure's pronunciation-assessment JSON, passed through unchanged. For en-US it also
+//           names each phoneme in IPA and lists the sounds Azure heard instead (NBestPhonemes).
 
 const { app } = require("@azure/functions");
 
 const MAX_BYTES = 1_200_000;   // ~37 s of 16 kHz audio; Azure scores at most 30 s
 const MAX_TEXT = 300;
+const LANGS = ["de-DE", "en-US"];
 
 async function handler(request, context) {
     const json = (status, obj) => ({ status, jsonBody: obj });
@@ -27,6 +30,9 @@ async function handler(request, context) {
     const text = (request.query.get("text") || "").trim();
     if (!text || text.length > MAX_TEXT) return json(400, { error: "missing or too long text" });
 
+    const lang = request.query.get("lang") || "de-DE";
+    if (!LANGS.includes(lang)) return json(400, { error: "unsupported language" });
+
     const audio = Buffer.from(await request.arrayBuffer());
     if (audio.length < 1000 || audio.length > MAX_BYTES) return json(400, { error: "audio too short or too long" });
 
@@ -37,8 +43,9 @@ async function handler(request, context) {
       Dimension: "Comprehensive",
       EnableMiscue: true
     };
+    if (lang === "en-US") { params.PhonemeAlphabet = "IPA"; params.NBestPhonemeCount = 5; }
     const url = `https://${region}.stt.speech.microsoft.com/speech/recognition/conversation/cognitiveservices/v1` +
-                `?language=de-DE&format=detailed`;
+                `?language=${lang}&format=detailed`;
     try {
       const res = await fetch(url, {
         method: "POST",
