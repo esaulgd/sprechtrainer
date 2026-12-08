@@ -462,6 +462,72 @@
     "license": "CC BY-SA 3.0",
     "score": 100
    }
+  },
+  "small": {
+   "word": "small",
+   "us": {
+    "file": "native/a6da2d4af72a.mp3",
+    "source": "en-us-small.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-small.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "snow": {
+   "word": "snow",
+   "us": {
+    "file": "native/99db2c27c0f3.mp3",
+    "source": "En-us-snow.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-snow.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "months": {
+   "word": "months",
+   "us": {
+    "file": "native/46da9c5e963d.mp3",
+    "source": "en-us-months.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-months.ogg",
+    "artist": "No machine-readable author provided. Dvortygirl assumed (based on copyright claims).",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "sixth": {
+   "word": "sixth",
+   "us": {
+    "file": "native/dee8878720b3.mp3",
+    "source": "en-us-sixth.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-sixth.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 99
+   }
+  },
+  "sixths": {
+   "word": "sixths",
+   "us": {
+    "file": "native/f91ad90f54d5.mp3",
+    "source": "en-us-sixths.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-sixths.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 97
+   }
+  },
+  "clothes": {
+   "word": "clothes",
+   "us": {
+    "file": "native/3ad9390200f4.mp3",
+    "source": "en-us-clothes.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-clothes.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   }
  }
 }

@@ -1194,7 +1194,18 @@
    "** {{IPA|en|/smaːl/|a=Northumbria}}",
    "* {{IPA|en|/smoːl/|a=AU,NZ}}"
   ],
-  "tried": {}
+  "tried": {
+   "en-us-small.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/a6da2d4af72a.mp3",
+   "source": "en-us-small.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-small.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "snow": {
   "ipa": "snoʊ̯",
@@ -1209,7 +1220,19 @@
    "** {{audio|en|En-us-snow.ogg|a=GA}}",
    "* {{IPA|en|/sno/|a=Scotland}}",
    "* {{IPA|en|/snou̯/|a=Wales,non-toe-tow}}"
-  ]
+  ],
+  "tried": {
+   "En-us-snow.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/99db2c27c0f3.mp3",
+   "source": "En-us-snow.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-snow.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "strategy": {
   "ipa": "ˈstɹæt.ɪ.d͡ʒi",
@@ -1234,7 +1257,19 @@
    "* {{IPA|en|/mʌnθs/|a=GA,RP}}",
    "* {{audio|en|en-us-months.ogg|a=US}}",
    "* {{IPA|en|/mʌnts/|/mʌns/|[mʌ̃ⁿˀfs̄]|[mʌn̪ˀt̪s]|a=informal}}"
-  ]
+  ],
+  "tried": {
+   "en-us-months.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/46da9c5e963d.mp3",
+   "source": "en-us-months.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-months.ogg",
+   "artist": "No machine-readable author provided. Dvortygirl assumed (based on copyright claims).",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "sixth": {
   "ipa": "sɪksθ",
@@ -1247,7 +1282,19 @@
    "* {{audio|en|en-us-6th.ogg|a=US}}",
    "* {{audio|en|en-us-sixth.ogg|a=US}}",
    "* {{audio|en|LL-Q1860 (eng)-Back ache-Sixth.wav|a=UK}}"
-  ]
+  ],
+  "tried": {
+   "en-us-sixth.ogg": "ok: 99"
+  },
+  "native": {
+   "file": "native/dee8878720b3.mp3",
+   "source": "en-us-sixth.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-sixth.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "sixths": {
   "ipa": "sɪksθs",
@@ -1259,7 +1306,19 @@
    "* {{IPA|en|/sɪksθs/|a=standard}}",
    "** {{audio|en|en-us-sixths.ogg|a=US}}",
    "* {{IPA|en|/sɪks(ː)/|/sɪkθs/|a=reduced}}"
-  ]
+  ],
+  "tried": {
+   "en-us-sixths.ogg": "ok: 97"
+  },
+  "native": {
+   "file": "native/f91ad90f54d5.mp3",
+   "source": "en-us-sixths.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-sixths.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 97
+  },
+  "native_done": true
  },
  "clothes": {
   "ipa": "kloʊz",
@@ -1274,7 +1333,19 @@
    "** {{audio|en|en-us-clothes.ogg|a=US}}",
    "** {{audio|en|en-us-clothes-2.ogg|a=US}}",
    "* {{IPA|en|/klo(ð)z/|a=Scotland}}"
-  ]
+  ],
+  "tried": {
+   "en-us-clothes.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/3ad9390200f4.mp3",
+   "source": "en-us-clothes.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-clothes.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "texts": {
   "ipa": "tɛksts",
@@ -1295,7 +1366,8 @@
    "* {{IPA|en|/ˈɑːskt/|[ˈɑːsk̚t]|/ˈɑːst/|a=RP}}",
    "* {{IPA|en|/ˈæskt/|[ˈæsk̚t]|/ˈæst/|a=GenAm}}",
    "* {{audio|en|en-us-asked.ogg|a=US}}"
-  ]
+  ],
+  "tried": {}
  },
  "fifth": {
   "ipa": "fɪfθ",
