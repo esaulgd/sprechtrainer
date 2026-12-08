@@ -605,6 +605,72 @@
     "license": "CC BY-SA 3.0",
     "score": 100
    }
+  },
+  "through": {
+   "word": "through",
+   "us": {
+    "file": "native/80b25181d55a.mp3",
+    "source": "en-us-through.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-through.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "though": {
+   "word": "though",
+   "us": {
+    "file": "native/57e1610fe280.mp3",
+    "source": "En-us-though.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-though.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 98
+   }
+  },
+  "thorough": {
+   "word": "thorough",
+   "us": {
+    "file": "native/690eff67a05f.mp3",
+    "source": "en-us-thorough.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-thorough.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "breathe": {
+   "word": "breathe",
+   "us": {
+    "file": "native/7cd83e8466f8.mp3",
+    "source": "En-us-breathe.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-breathe.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "breath": {
+   "word": "breath",
+   "us": {
+    "file": "native/60d17a5f4d01.mp3",
+    "source": "en-us-breath.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-breath.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "birthday": {
+   "word": "birthday",
+   "us": {
+    "file": "native/581280441cc9.mp3",
+    "source": "En-us-birthday.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-birthday.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   }
  }
 }

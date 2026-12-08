@@ -1551,7 +1551,18 @@
    "** {{audio|en|en-us-through.ogg|a=US}}",
    "* {{IPA|en|/θɹʉː/|a=AU,NZ}}"
   ],
-  "tried": {}
+  "tried": {
+   "en-us-through.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/80b25181d55a.mp3",
+   "source": "en-us-through.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-through.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "though": {
   "ipa": "ðoʊ",
@@ -1563,7 +1574,19 @@
    "* {{enPR|''th''ō|a=RP}}, {{IPA|en|/ðəʊ/}}",
    "* {{enPR|''th''ō|a=GA}}, {{IPA|en|/ðoʊ/}}",
    "* {{audio|en|En-us-though.ogg|a=GA}}"
-  ]
+  ],
+  "tried": {
+   "En-us-though.ogg": "ok: 98"
+  },
+  "native": {
+   "file": "native/57e1610fe280.mp3",
+   "source": "En-us-though.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-though.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 98
+  },
+  "native_done": true
  },
  "thorough": {
   "ipa": "ˈθʌɹoʊ",
@@ -1578,7 +1601,19 @@
    "* {{IPA|en|/ˈθʌɾə/|a=Scotland,Wales}}",
    "* {{IPA|en|/ˈθʌɹoʊ/|a=GA}}",
    "** {{audio|en|En-us-ne-thorough.ogg|a=US,non-hurry-furry}}"
-  ]
+  ],
+  "tried": {
+   "en-us-thorough.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/690eff67a05f.mp3",
+   "source": "en-us-thorough.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-thorough.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "breathe": {
   "ipa": "bɹið",
@@ -1593,7 +1628,19 @@
    "* {{IPA|en|/bɾið/|[bɾiːð]|a=Scotland}}",
    "* {{IPA|en|/bɾiːð/|a=Wales}}",
    "* {{IPA|en|/bɹiːv/|a=England,th-fronting}}"
-  ]
+  ],
+  "tried": {
+   "En-us-breathe.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/7cd83e8466f8.mp3",
+   "source": "En-us-breathe.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-breathe.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "breath": {
   "ipa": "bɹɛθ",
@@ -1607,7 +1654,19 @@
    "* {{IPA|en|/bɹeθ/|a=AU,NZ}}",
    "* {{IPA|en|/bɾɛθ/|a=Scotland,Wales}}",
    "* {{IPA|en|/brɛːθ/|/brɛθ/|a=Early Modern}}<ref>{{R:en:Dobson:1957|II|30|502}}</ref>"
-  ]
+  ],
+  "tried": {
+   "en-us-breath.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/60d17a5f4d01.mp3",
+   "source": "en-us-breath.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-breath.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "birthday": {
   "ipa": "ˈbɝθˌdeɪ",
@@ -1621,7 +1680,19 @@
    "* {{audio|en|En-uk-birthday.ogg|a=UK}}",
    "* {{enPR|bûrthʹdā'|a=US,Canada}}, {{IPA|en|/ˈbɝθˌdeɪ/}}",
    "* {{audio|en|En-us-birthday.ogg|a=US}}"
-  ]
+  ],
+  "tried": {
+   "En-us-birthday.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/581280441cc9.mp3",
+   "source": "En-us-birthday.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-birthday.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Thursday": {
   "ipa": "ˈθɝz.deɪ",
@@ -1636,7 +1707,8 @@
    "* {{IPA|en|/ˈθɝz.deɪ/|/-.di/|a=GA}} ({{enPR|thûrzˈ -dā|-dē}})",
    "** {{audio|en|En-us-Thursday.ogg|a=GA}}",
    "* {{IPA|en|/ˈθɘːz.dæɪ̯/|a=AU}}"
-  ]
+  ],
+  "tried": {}
  },
  "mouth": {
   "ipa": "maʊθ",
