@@ -38,7 +38,7 @@
    "approx": false
   },
   "sheet": {
-   "ipa": "ʃiːt",
+   "ipa": "ʃit",
    "approx": false
   },
   "busy": {
@@ -94,7 +94,7 @@
    "approx": false
   },
   "fool": {
-   "ipa": "fuːl",
+   "ipa": "ful",
    "approx": false
   },
   "pull": {
@@ -102,7 +102,7 @@
    "approx": false
   },
   "pool": {
-   "ipa": "puːl",
+   "ipa": "pul",
    "approx": false
   },
   "good": {
@@ -110,11 +110,11 @@
    "approx": false
   },
   "food": {
-   "ipa": "fuːd",
+   "ipa": "fu̟d",
    "approx": false
   },
   "could": {
-   "ipa": "kəd",
+   "ipa": "kʊd",
    "approx": false
   },
   "woman": {
@@ -129,16 +129,12 @@
    "ipa": "ˈvɛd͡ʒ.tə.bəl",
    "approx": false
   },
-  "chocolate": {
-   "ipa": "ˈtʃɒklət",
-   "approx": false
-  },
   "interesting": {
-   "ipa": "ˈɪntɹəstɪŋ",
+   "ipa": "ˈɪntəɹəstɪŋ",
    "approx": false
   },
   "different": {
-   "ipa": "ˈdɪf.ə.ɹənt",
+   "ipa": "ˈdɪf.ɚ.ənt",
    "approx": false
   },
   "every": {
@@ -154,7 +150,7 @@
    "approx": false
   },
   "restaurant": {
-   "ipa": "ˈɹɛs.tɹɒnt",
+   "ipa": "ˈɹɛs.tɹɑnt",
    "approx": false
   },
   "business": {
@@ -174,15 +170,15 @@
    "approx": false
   },
   "school": {
-   "ipa": "skuːl",
+   "ipa": "skul",
    "approx": false
   },
   "street": {
-   "ipa": "stɹiːt",
+   "ipa": "stɹit",
    "approx": false
   },
   "strength": {
-   "ipa": "stɹɛŋθ",
+   "ipa": "st̠͡ɹ̠ɛŋkθ",
    "approx": false
   },
   "study": {
@@ -197,16 +193,12 @@
    "ipa": "skaɪ",
    "approx": false
   },
-  "small": {
-   "ipa": "smɔl",
-   "approx": false
-  },
   "snow": {
    "ipa": "snəʊ̯",
    "approx": false
   },
   "strategy": {
-   "ipa": "ˈstɹæt.ɪ.d͡ʒɪ",
+   "ipa": "ˈstɹæt.ɪ.d͡ʒi",
    "approx": false
   },
   "months": {
@@ -217,12 +209,8 @@
    "ipa": "sɪksθ",
    "approx": false
   },
-  "sixths": {
-   "ipa": "sɪksθs",
-   "approx": false
-  },
   "clothes": {
-   "ipa": "kləʊz",
+   "ipa": "kloʊz",
    "approx": false
   },
   "texts": {
@@ -230,7 +218,7 @@
    "approx": false
   },
   "asked": {
-   "ipa": "ˈɑːskt",
+   "ipa": "ˈæskt",
    "approx": false
   },
   "fifth": {
@@ -242,23 +230,19 @@
    "approx": false
   },
   "world": {
-   "ipa": "wɜːld",
+   "ipa": "wɝld",
    "approx": false
   },
   "three": {
-   "ipa": "θɹɪj",
+   "ipa": "θɹiː",
    "approx": false
   },
   "think": {
    "ipa": "ˈθɪŋk",
    "approx": false
   },
-  "thought": {
-   "ipa": "θɔt",
-   "approx": false
-  },
   "through": {
-   "ipa": "θɹuː",
+   "ipa": "θɹu",
    "approx": false
   },
   "though": {
@@ -266,11 +250,11 @@
    "approx": false
   },
   "thorough": {
-   "ipa": "ˈθʌɹə",
+   "ipa": "ˈθʌɹoʊ",
    "approx": false
   },
   "breathe": {
-   "ipa": "bɹiːð",
+   "ipa": "bɹið",
    "approx": false
   },
   "breath": {
@@ -278,11 +262,11 @@
    "approx": false
   },
   "birthday": {
-   "ipa": "ˈbɜːθ.deɪ",
+   "ipa": "ˈbɝθˌdeɪ",
    "approx": false
   },
   "Thursday": {
-   "ipa": "ˈθɜːz.deɪ",
+   "ipa": "ˈθɝz.deɪ",
    "approx": false
   },
   "mouth": {
@@ -294,7 +278,7 @@
    "approx": false
   },
   "vote": {
-   "ipa": "vəʊt",
+   "ipa": "voʊt",
    "approx": false
   },
   "voice": {
@@ -302,15 +286,15 @@
    "approx": false
   },
   "never": {
-   "ipa": "ˈnɛv.ə",
+   "ipa": "ˈnɛv.ɚ",
    "approx": false
   },
   "believe": {
-   "ipa": "bɪˈliːv",
+   "ipa": "bɪˈliv",
    "approx": false
   },
   "nervous": {
-   "ipa": "ˈnɜːvəs",
+   "ipa": "ˈnɝvəs",
    "approx": false
   },
   "visit": {
@@ -322,15 +306,11 @@
    "approx": false
   },
   "zero": {
-   "ipa": "ˈzɪəɹəʊ",
-   "approx": false
-  },
-  "easy": {
-   "ipa": "ˈiːzi",
+   "ipa": "ˈzɪɹoʊ",
    "approx": false
   },
   "music": {
-   "ipa": "ˈmjuːzɪk",
+   "ipa": "ˈmju.zɪk",
    "approx": false
   },
   "president": {
@@ -338,15 +318,15 @@
    "approx": false
   },
   "lose": {
-   "ipa": "luːz",
+   "ipa": "luz",
    "approx": false
   },
   "loose": {
-   "ipa": "luːs",
+   "ipa": "lus",
    "approx": false
   },
   "cousin": {
-   "ipa": "ˈkʌzn̩",
+   "ipa": "ˈkʌzn",
    "approx": false
   },
   "is": {
@@ -358,23 +338,19 @@
    "approx": false
   },
   "behind": {
-   "ipa": "bɪˈhaɪnd",
+   "ipa": "ˈbiˌhaɪnd",
    "approx": false
   },
   "who": {
-   "ipa": "huː",
+   "ipa": "hu",
    "approx": false
   },
   "whole": {
-   "ipa": "həʊl",
+   "ipa": "hoʊl",
    "approx": false
   },
   "hungry": {
    "ipa": "ˈhʌŋ.ɡɹi",
-   "approx": false
-  },
-  "hotel": {
-   "ipa": "həʊˈtɛl",
    "approx": false
   },
   "hour": {
@@ -382,19 +358,19 @@
    "approx": false
   },
   "honest": {
-   "ipa": "ˈɒn.ɪst",
+   "ipa": "ˈɑ.nɪst",
    "approx": false
   },
   "walked": {
-   "ipa": "wɔːkt",
+   "ipa": "wɔkt",
    "approx": false
   },
   "wanted": {
-   "ipa": "ˈwɒn.tɪd",
+   "ipa": "ˈwɑn.tɪd",
    "approx": false
   },
   "called": {
-   "ipa": "kɔːld",
+   "ipa": "kɔld",
    "approx": false
   },
   "laughed": {
@@ -402,15 +378,15 @@
    "approx": false
   },
   "needed": {
-   "ipa": "ˈniː.dɪd",
+   "ipa": "ˈni.dɪd",
    "approx": false
   },
   "washed": {
-   "ipa": "wɒʃt",
+   "ipa": "wɑʃt",
    "approx": false
   },
   "stopped": {
-   "ipa": "stɒpt",
+   "ipa": "stɑpt",
    "approx": false
   },
   "played": {
@@ -419,10 +395,6 @@
   },
   "finished": {
    "ipa": "ˈfɪnɪʃt",
-   "approx": false
-  },
-  "decided": {
-   "ipa": "dɪˈsaɪ̯.dɪd",
    "approx": false
   },
   "debt": {
@@ -442,7 +414,7 @@
    "approx": false
   },
   "receipt": {
-   "ipa": "ɹɪˈsiːt",
+   "ipa": "ɹɪˈsit",
    "approx": false
   },
   "knife": {
@@ -450,7 +422,7 @@
    "approx": false
   },
   "know": {
-   "ipa": "nəʊ",
+   "ipa": "noʊ",
    "approx": false
   },
   "listen": {
@@ -462,15 +434,15 @@
    "approx": false
   },
   "walk": {
-   "ipa": "wɔːk",
+   "ipa": "wɔk",
    "approx": false
   },
   "subtle": {
-   "ipa": "ˈsʌtl̩",
+   "ipa": "ˈsʌtəl",
    "approx": false
   },
   "foreign": {
-   "ipa": "ˈfɒɹɪn",
+   "ipa": "ˈfɔɹɪn",
    "approx": false
   },
   "Wednesday": {
@@ -478,15 +450,15 @@
    "approx": false
   },
   "photograph": {
-   "ipa": "ˈfəʊ.təˌɡɹɑːf",
+   "ipa": "ˈfoʊ.təˌɡɹæf",
    "approx": false
   },
   "photography": {
-   "ipa": "fəˈtɒɡ.ɹə.fi",
+   "ipa": "fəˈtɑ.ɡɹə.fi",
    "approx": false
   },
   "photographer": {
-   "ipa": "fəˈtɒɡ.ɹə.fə",
+   "ipa": "fəˈtɑ.ɡɹə.fɚ",
    "approx": false
   },
   "a record": {
@@ -506,15 +478,11 @@
    "approx": false
   },
   "economy": {
-   "ipa": "ɪˈkɒ.nə.mi",
+   "ipa": "iˈkɑ.nə.mi",
    "approx": false
   },
   "economic": {
-   "ipa": "ˌiːkəˈnɒmɪk",
-   "approx": false
-  },
-  "determine": {
-   "ipa": "dɪˈtɜː.mɪn",
+   "ipa": "ˌɛkəˈnɑmɪk",
    "approx": false
   },
   "analysis": {
@@ -529,12 +497,8 @@
    "ipa": "kəˈneɪ.di.ən",
    "approx": false
   },
-  "water": {
-   "ipa": "ˈwɔː.tə",
-   "approx": false
-  },
   "better": {
-   "ipa": "ˈbɛt.ə",
+   "ipa": "ˈbɛɾ.ɚ",
    "approx": false
   },
   "little": {
@@ -542,11 +506,11 @@
    "approx": false
   },
   "city": {
-   "ipa": "ˈsɪti",
+   "ipa": "ˈsɪt.i/ [ˈsɪɾ.i",
    "approx": false
   },
   "party": {
-   "ipa": "ˈpɑːti",
+   "ipa": "ˈpɑɹti",
    "approx": false
   },
   "button": {
@@ -558,23 +522,23 @@
    "approx": false
   },
   "girl": {
-   "ipa": "ˈɡɜːl",
+   "ipa": "ˈɡɜɹl",
    "approx": false
   },
   "mirror": {
-   "ipa": "ˈmɪɹə",
+   "ipa": "ˈmiɹɚ",
    "approx": false
   },
   "rural": {
-   "ipa": "ˈɹʊəɹəl",
+   "ipa": "ˈɹʊɹəl",
    "approx": false
   },
   "squirrel": {
-   "ipa": "ˈskwɪ.ɹl",
+   "ipa": "ˈskwɝl",
    "approx": false
   },
   "colonel": {
-   "ipa": "ˈkɜːnəl",
+   "ipa": "ˈkɝnəl",
    "approx": false
   },
   "specifically": {
@@ -582,11 +546,11 @@
    "approx": false
   },
   "particularly": {
-   "ipa": "pəˈtɪkjələli",
+   "ipa": "pɚˈtɪkjəlɚli",
    "approx": false
   },
   "entrepreneur": {
-   "ipa": "ˌɒn.tɹə.pɹəˈnɜː",
+   "ipa": "ˌɑn.tɹə.pɹəˈnɝ",
    "approx": false
   },
   "thoroughly": {
@@ -598,7 +562,7 @@
    "approx": false
   },
   "phenomenon": {
-   "ipa": "fɪˈnɒm.ɪ.nən",
+   "ipa": "fəˈnɑ.məˌnɑn",
    "approx": false
   },
   "hierarchy": {
@@ -610,7 +574,7 @@
    "approx": false
   },
   "February": {
-   "ipa": "ˈfɛb.ɹʊ.ə.ɹi",
+   "ipa": "ˈfɛb.ɹuˌɛɹi",
    "approx": false
   },
   "pronunciation": {
@@ -618,7 +582,7 @@
    "approx": false
   },
   "queue": {
-   "ipa": "kjuː",
+   "ipa": "kju",
    "approx": false
   },
   "jewelry": {
@@ -626,7 +590,7 @@
    "approx": false
   },
   "epitome": {
-   "ipa": "əˈpɪt.ə.mi",
+   "ipa": "ɪˈpɪt.ə.mi",
    "approx": false
   }
  }

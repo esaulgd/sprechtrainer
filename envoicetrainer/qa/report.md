@@ -1,6 +1,6 @@
 # EnVoice Trainer card data
 
-157 cards. IPA for 157. 0 have a native US recording, 25 have none (Azure only), 132 still pending.
+157 cards. IPA for 148. 0 have a native US recording, 33 have none (Azure only), 124 still pending.
 
 | Card | IPA | Native |
 |---|---|---|
@@ -10,15 +10,15 @@
 | leave | ˈliːv | none: en-us-leave.ogg (error: could not convert string to float: 'N/A') |
 | sit | sɪt | none: en-us-sit.ogg (error: could not convert string to float: 'N/A') |
 | seat | siːt | none: en-us-seat.ogg (error: could not convert string to float: 'N/A') |
-| fill | fɪl | pending |
-| feel | fiːl | pending |
-| beach | biːt͡ʃ | pending |
-| sheet | ʃiːt | pending |
-| busy | ˈbɪz.i | pending |
+| fill | fɪl | none: en-us-fill.ogg (error: could not convert string to float: 'N/A') |
+| feel | fiːl | none: en-us-feel.ogg (error: could not convert string to float: 'N/A') |
+| beach | biːt͡ʃ | none: en-us-beach.ogg (error: could not convert string to float: 'N/A') |
+| sheet | ʃit | none: En-us-sheet.ogg (error: could not convert string to float: 'N/A') |
+| busy | ˈbɪz.i | none: en-us-busy.ogg (error: could not convert string to float: 'N/A') |
 | women | ˈwɪmɪn | none on Wiktionary |
-| cat | ˈkæt | pending |
-| cut | kʌt | pending |
-| hot | hɒt | pending |
+| cat | ˈkæt | none: En-us-cat.ogg (error: could not convert string to float: 'N/A'); LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-cat.wav (error: could not convert string to float: 'N/A') |
+| cut | kʌt | none: En-us-cut.ogg (error: could not convert string to float: 'N/A') |
+| hot | hɒt | none: en-us-hot.ogg (error: could not convert string to float: 'N/A') |
 | bad | bæd | pending |
 | bed | bɛd | pending |
 | man | ˈmæn | pending |
@@ -27,137 +27,137 @@
 | country | ˈkʌntɹi | pending |
 | does | dəz | none on Wiktionary |
 | full | fʊl | pending |
-| fool | fuːl | none on Wiktionary |
+| fool | ful | none on Wiktionary |
 | pull | pʊl | pending |
-| pool | puːl | none on Wiktionary |
+| pool | pul | none on Wiktionary |
 | good | ɡʊd | pending |
-| food | fuːd | none on Wiktionary |
-| could | kəd | pending |
+| food | fu̟d | none on Wiktionary |
+| could | kʊd | pending |
 | woman | ˈwʊmən | pending |
 | comfortable | ˈkʌmf.tə.bəl | pending |
 | vegetable | ˈvɛd͡ʒ.tə.bəl | pending |
-| chocolate | ˈtʃɒklət | pending |
-| interesting | ˈɪntɹəstɪŋ | pending |
-| different | ˈdɪf.ə.ɹənt | pending |
+| chocolate | — | pending |
+| interesting | ˈɪntəɹəstɪŋ | pending |
+| different | ˈdɪf.ɚ.ənt | pending |
 | every | ˈɛv.ɹi | pending |
 | family | ˈfæmli | pending |
 | temperature | ˈtɛm.pəɹ.ə.t͡ʃə | pending |
-| restaurant | ˈɹɛs.tɹɒnt | none on Wiktionary |
+| restaurant | ˈɹɛs.tɹɑnt | none on Wiktionary |
 | business | ˈbɪz.nɪs | pending |
 | favorite | ˈfeɪv.ɹɪt | pending |
 | camera | ˈkæməɹə | pending |
 | Spanish | ˈspænɪʃ | pending |
-| school | skuːl | pending |
-| street | stɹiːt | pending |
-| strength | stɹɛŋθ | pending |
+| school | skul | pending |
+| street | stɹit | pending |
+| strength | st̠͡ɹ̠ɛŋkθ | pending |
 | study | ˈstʌd.i | pending |
 | special | ˈspɛʃ.əl | pending |
 | sky | skaɪ | pending |
-| small | smɔl | pending |
+| small | — | pending |
 | snow | snəʊ̯ | pending |
-| strategy | ˈstɹæt.ɪ.d͡ʒɪ | none on Wiktionary |
+| strategy | ˈstɹæt.ɪ.d͡ʒi | none on Wiktionary |
 | months | mʌnθs | pending |
 | sixth | sɪksθ | pending |
-| sixths | sɪksθs | pending |
-| clothes | kləʊz | pending |
+| sixths | — | pending |
+| clothes | kloʊz | pending |
 | texts | tɛksts | none on Wiktionary |
-| asked | ˈɑːskt | pending |
+| asked | ˈæskt | pending |
 | fifth | fɪfθ | pending |
 | twelfth | twəlfθ | pending |
-| world | wɜːld | pending |
-| three | θɹɪj | pending |
+| world | wɝld | pending |
+| three | θɹiː | pending |
 | think | ˈθɪŋk | pending |
-| thought | θɔt | pending |
-| through | θɹuː | pending |
+| thought | — | pending |
+| through | θɹu | pending |
 | though | ðəʊ | pending |
-| thorough | ˈθʌɹə | pending |
-| breathe | bɹiːð | pending |
+| thorough | ˈθʌɹoʊ | pending |
+| breathe | bɹið | pending |
 | breath | bɹɛθ | pending |
-| birthday | ˈbɜːθ.deɪ | pending |
-| Thursday | ˈθɜːz.deɪ | pending |
+| birthday | ˈbɝθˌdeɪ | pending |
+| Thursday | ˈθɝz.deɪ | pending |
 | mouth | maʊθ | pending |
 | very | ˈvɛɹi | pending |
-| vote | vəʊt | pending |
+| vote | voʊt | pending |
 | voice | vɔɪs | pending |
-| never | ˈnɛv.ə | pending |
-| believe | bɪˈliːv | pending |
-| nervous | ˈnɜːvəs | pending |
+| never | ˈnɛv.ɚ | pending |
+| believe | bɪˈliv | pending |
+| nervous | ˈnɝvəs | pending |
 | visit | ˈvɪzɪt | pending |
 | obvious | ˈɑb.vi.əs | pending |
-| zero | ˈzɪəɹəʊ | pending |
-| easy | ˈiːzi | pending |
-| music | ˈmjuːzɪk | pending |
+| zero | ˈzɪɹoʊ | pending |
+| easy | — | pending |
+| music | ˈmju.zɪk | pending |
 | president | ˈpɹɛz.ɪ.dənt | pending |
-| lose | luːz | pending |
-| loose | luːs | pending |
-| cousin | ˈkʌzn̩ | pending |
+| lose | luz | pending |
+| loose | lus | pending |
+| cousin | ˈkʌzn | pending |
 | is | ɪz | pending |
 | hold | həʊld | pending |
-| behind | bɪˈhaɪnd | pending |
-| who | huː | pending |
-| whole | həʊl | pending |
+| behind | ˈbiˌhaɪnd | pending |
+| who | hu | pending |
+| whole | hoʊl | pending |
 | hungry | ˈhʌŋ.ɡɹi | pending |
-| hotel | həʊˈtɛl | none on Wiktionary |
+| hotel | — | none on Wiktionary |
 | hour | aʊə | pending |
-| honest | ˈɒn.ɪst | pending |
-| walked | wɔːkt | pending |
-| wanted | ˈwɒn.tɪd | pending |
-| called | kɔːld | pending |
+| honest | ˈɑ.nɪst | pending |
+| walked | wɔkt | pending |
+| wanted | ˈwɑn.tɪd | pending |
+| called | kɔld | pending |
 | laughed | læft | pending |
-| needed | ˈniː.dɪd | pending |
-| washed | wɒʃt | pending |
-| stopped | stɒpt | pending |
+| needed | ˈni.dɪd | pending |
+| washed | wɑʃt | pending |
+| stopped | stɑpt | pending |
 | played | pleɪd | pending |
 | finished | ˈfɪnɪʃt | pending |
-| decided | dɪˈsaɪ̯.dɪd | pending |
+| decided | — | pending |
 | debt | ˈdɛt | pending |
 | doubt | daʊt | pending |
 | salmon | ˈsæmən | pending |
 | island | ˈaɪ.lənd | pending |
-| receipt | ɹɪˈsiːt | pending |
+| receipt | ɹɪˈsit | pending |
 | knife | ˈnaɪ̯f | pending |
-| know | nəʊ | pending |
+| know | noʊ | pending |
 | listen | ˈlɪsən | pending |
 | castle | ˈkɑːsəl | pending |
-| walk | wɔːk | pending |
-| subtle | ˈsʌtl̩ | pending |
-| foreign | ˈfɒɹɪn | pending |
+| walk | wɔk | pending |
+| subtle | ˈsʌtəl | pending |
+| foreign | ˈfɔɹɪn | pending |
 | Wednesday | ˈwɛnz.deɪ | pending |
-| photograph | ˈfəʊ.təˌɡɹɑːf | pending |
-| photography | fəˈtɒɡ.ɹə.fi | pending |
-| photographer | fəˈtɒɡ.ɹə.fə | none on Wiktionary |
+| photograph | ˈfoʊ.təˌɡɹæf | pending |
+| photography | fəˈtɑ.ɡɹə.fi | pending |
+| photographer | fəˈtɑ.ɡɹə.fɚ | none on Wiktionary |
 | a record | ə ˈɹɛkɚd | none on Wiktionary |
 | to record | tə ɹɪˈkɔɹd | none on Wiktionary |
 | a present | ə ˈpɹɛzənt | none on Wiktionary |
 | to present | tə pɹɪˈzɛnt | none on Wiktionary |
-| economy | ɪˈkɒ.nə.mi | pending |
-| economic | ˌiːkəˈnɒmɪk | pending |
-| determine | dɪˈtɜː.mɪn | pending |
+| economy | iˈkɑ.nə.mi | pending |
+| economic | ˌɛkəˈnɑmɪk | pending |
+| determine | — | pending |
 | analysis | əˈnælɪsɪs | pending |
 | Canada | ˈkænədə | pending |
 | Canadian | kəˈneɪ.di.ən | none on Wiktionary |
-| water | ˈwɔː.tə | pending |
-| better | ˈbɛt.ə | pending |
+| water | — | pending |
+| better | ˈbɛɾ.ɚ | pending |
 | little | ˈlɪ.tl̩ | pending |
-| city | ˈsɪti | pending |
-| party | ˈpɑːti | pending |
+| city | ˈsɪt.i/ [ˈsɪɾ.i | pending |
+| party | ˈpɑɹti | pending |
 | button | ˈbʌt.ən | pending |
 | red | ɹɛd | pending |
-| girl | ˈɡɜːl | pending |
-| mirror | ˈmɪɹə | pending |
-| rural | ˈɹʊəɹəl | none on Wiktionary |
-| squirrel | ˈskwɪ.ɹl | none on Wiktionary |
-| colonel | ˈkɜːnəl | pending |
+| girl | ˈɡɜɹl | pending |
+| mirror | ˈmiɹɚ | pending |
+| rural | ˈɹʊɹəl | none on Wiktionary |
+| squirrel | ˈskwɝl | none on Wiktionary |
+| colonel | ˈkɝnəl | pending |
 | specifically | spɪˈsɪf.ɪ.kli | pending |
-| particularly | pəˈtɪkjələli | pending |
-| entrepreneur | ˌɒn.tɹə.pɹəˈnɜː | pending |
+| particularly | pɚˈtɪkjəlɚli | pending |
+| entrepreneur | ˌɑn.tɹə.pɹəˈnɝ | pending |
 | thoroughly | ˈθʌɹ.ə.li | pending |
 | anonymous | əˈnɑ.nə.məs | pending |
-| phenomenon | fɪˈnɒm.ɪ.nən | none on Wiktionary |
+| phenomenon | fəˈnɑ.məˌnɑn | none on Wiktionary |
 | hierarchy | ˈhaɪ.ə.ɹɑː.ki | pending |
 | recipe | ˈɹɛs.ɪ.pi | pending |
-| February | ˈfɛb.ɹʊ.ə.ɹi | pending |
+| February | ˈfɛb.ɹuˌɛɹi | pending |
 | pronunciation | pɹəˌnʌn.siˈeɪ.ʃən | pending |
-| queue | kjuː | pending |
+| queue | kju | pending |
 | jewelry | ˈd͡ʒuːlɹi | none on Wiktionary |
-| epitome | əˈpɪt.ə.mi | pending |
+| epitome | ɪˈpɪt.ə.mi | pending |

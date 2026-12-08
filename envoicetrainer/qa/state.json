@@ -8,7 +8,13 @@
   "tried": {
    "en-us-ship.ogg": "error: could not convert string to float: 'N/A'"
   },
-  "native_done": true
+  "native_done": true,
+  "pron": [
+   "* {{IPA|en|/ʃɪp/|a=UK,US,CA,AU}}",
+   "** {{audio|en|en-uk-a ship.ogg|a=UK|text=a ship}}",
+   "** {{audio|en|en-us-ship.ogg|a=US}}",
+   "* {{IPA|en|/ʃəp/|a=NZ}}"
+  ]
  },
  "sheep": {
   "ipa": "ˈʃiːp",
@@ -21,14 +27,27 @@
    "En-us-sheep.ogg": "error: could not convert string to float: 'N/A'",
    "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-sheep.wav": "error: could not convert string to float: 'N/A'"
   },
-  "native_done": true
+  "native_done": true,
+  "pron": [
+   "* {{IPA|en|/ˈʃiːp/|[ˈʃɪi̯p]}}",
+   "** {{audio|en|En-uk-a sheep.ogg|a=RP}}",
+   "** {{audio|en|En-us-sheep.ogg|a=GA}}",
+   "** {{audio|en|LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-sheep.wav|a=GA}}"
+  ]
  },
  "live": {
   "ipa": "ˈlɪv",
   "cands": [],
   "azure": "0571a3d762fd.mp3",
   "tried": {},
-  "native_done": true
+  "native_done": true,
+  "pron": [
+   "* {{IPA|en|/ˈlɪv/|[ˈlɪv]}}",
+   "** {{audio|en|en-us-live-verb.ogg|a=US}}",
+   "* {{IPA|en|/ˈlaɪ̯v/|[ˈlaɪ̯v]}}",
+   "** {{audio|en|en-us-live-adj.ogg|a=US}}",
+   "** {{IPA|en|/ˈlaːv/|[ˈlaːv]|a=Southern US,ZA}}"
+  ]
  },
  "leave": {
   "ipa": "ˈliːv",
@@ -39,7 +58,14 @@
   "tried": {
    "en-us-leave.ogg": "error: could not convert string to float: 'N/A'"
   },
-  "native_done": true
+  "native_done": true,
+  "pron": [
+   "* {{IPA|en|/ˈliːv/|[ˈlɪi̯v]}}",
+   "** {{audio|en|en-uk-to leave.ogg|a=UK|text=to leave}}",
+   "** {{audio|en|en-us-leave.ogg|a=US}}",
+   "** {{audio|en|en-au-leave.ogg|a=AU}}",
+   "* {{IPA|en|/li/|a=AAVE}}"
+  ]
  },
  "sit": {
   "ipa": "sɪt",
@@ -50,7 +76,12 @@
   "tried": {
    "en-us-sit.ogg": "error: could not convert string to float: 'N/A'"
   },
-  "native_done": true
+  "native_done": true,
+  "pron": [
+   "* {{enPR|sĭt}}, {{IPA|en|/sɪt/|a=RP,GA,AU}}",
+   "** {{audio|en|en-us-sit.ogg|a=US}}",
+   "** {{audio|en|en-au-sit.ogg|a=AU}}"
+  ]
  },
  "seat": {
   "ipa": "siːt",
@@ -61,7 +92,11 @@
   "tried": {
    "en-us-seat.ogg": "error: could not convert string to float: 'N/A'"
   },
-  "native_done": true
+  "native_done": true,
+  "pron": [
+   "* {{IPA|en|/siːt/}}",
+   "* {{audio|en|en-us-seat.ogg|a=US}}"
+  ]
  },
  "fill": {
   "ipa": "fɪl",
@@ -69,41 +104,94 @@
    "en-us-fill.ogg"
   ],
   "azure": "21644763ba37.mp3",
-  "tried": {}
+  "tried": {
+   "en-us-fill.ogg": "error: could not convert string to float: 'N/A'"
+  },
+  "pron": [
+   "* {{IPA|en|/fɪl/|[ˈfɪɫ]}}",
+   "** {{audio|en|en-us-fill.ogg|a=US}}",
+   "*** {{IPA|en|/fɪʊ̯/|[ˈfɪʊ̯]|a=l-vocalization}}"
+  ],
+  "native_done": true
  },
  "feel": {
   "ipa": "fiːl",
   "cands": [
    "en-us-feel.ogg"
   ],
-  "azure": "fa5c33c06959.mp3"
+  "azure": "fa5c33c06959.mp3",
+  "pron": [
+   "* {{IPA|en|/fiːl/|[fɪi̯ɫ]}}",
+   "** {{audio|en|LL-Q1860 (eng)-Vealhurl-feel.wav|a=Southern England}}",
+   "** {{audio|en|en-us-feel.ogg|a=US}}"
+  ],
+  "tried": {
+   "en-us-feel.ogg": "error: could not convert string to float: 'N/A'"
+  },
+  "native_done": true
  },
  "beach": {
   "ipa": "biːt͡ʃ",
   "cands": [
    "en-us-beach.ogg"
   ],
-  "azure": "834dcf39a870.mp3"
+  "azure": "834dcf39a870.mp3",
+  "pron": [
+   "* {{IPA|en|/biːt͡ʃ/|[bɪi̯t͡ʃ]}}",
+   "** {{audio|en|En-uk-beach.ogg|a=UK}}",
+   "** {{audio|en|en-us-beach.ogg|a=US}}"
+  ],
+  "tried": {
+   "en-us-beach.ogg": "error: could not convert string to float: 'N/A'"
+  },
+  "native_done": true
  },
  "sheet": {
-  "ipa": "ʃiːt",
+  "ipa": "ʃit",
   "cands": [
    "En-us-sheet.ogg"
   ],
-  "azure": "661ae6a88290.mp3"
+  "azure": "661ae6a88290.mp3",
+  "pron": [
+   "* {{IPA|en|/ʃiːt/|a=UK}}",
+   "** {{audio|en|En-uk-sheet.ogg|a=UK}}",
+   "* {{IPA|en|/ʃit/|a=US}}",
+   "** {{audio|en|En-us-sheet.ogg|a=US}}"
+  ],
+  "tried": {
+   "En-us-sheet.ogg": "error: could not convert string to float: 'N/A'"
+  },
+  "native_done": true
  },
  "busy": {
   "ipa": "ˈbɪz.i",
   "cands": [
    "en-us-busy.ogg"
   ],
-  "azure": "1fb031ad9645.mp3"
+  "azure": "1fb031ad9645.mp3",
+  "pron": [
+   "* {{enPR|bĭz'i}}, {{IPA|en|/ˈbɪz.i/}}",
+   "* {{audio|en|en-us-busy.ogg|a=US}}",
+   "* {{audio|en|En-uk-busy.ogg|a=UK}}",
+   "* {{audio|en|LL-Q1860 (eng)-Vealhurl-busy.wav|a=Southern England}}"
+  ],
+  "tried": {
+   "en-us-busy.ogg": "error: could not convert string to float: 'N/A'"
+  },
+  "native_done": true
  },
  "women": {
   "ipa": "ˈwɪmɪn",
   "cands": [],
   "azure": "68db6b474306.mp3",
-  "native_done": true
+  "native_done": true,
+  "pron": [
+   "* {{IPA|en|/ˈwɪmɪn/|/ˈwɪmən/|a=RP,GA,CA}}",
+   "** {{audio|en|en-uk-women.ogg|a=SSB|IPA=/ˈwɪmɪn/}}",
+   "** {{audio|en|en-ca-women.opus|a=CA}}",
+   "* {{IPA|en|/ˈwʊmən/|/ˈwəmən/|a=NZ}}",
+   "* {{IPA|en|/ʋɪmen/|/ʋɪmɛːn/|a=India}}"
+  ]
  },
  "cat": {
   "ipa": "ˈkæt",
@@ -111,199 +199,425 @@
    "En-us-cat.ogg",
    "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-cat.wav"
   ],
-  "azure": "a069dda6b6c9.mp3"
+  "azure": "a069dda6b6c9.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈkæt/|[ˈkʰæt]|a=RP}}",
+   "** {{IPA|en|/ˈkæt/|[ˈkʰæt]|a=GA}}",
+   "** {{IPA|en|[ˈkʰeə̯t]|[ˈkʰɛə̯t]|a=æ-raising}}",
+   "* {{IPA|en|/ˈkɛt/|[ˈkʰɛt]|a=NZ,HK,SG}}",
+   "* {{audio|en|En-uk-a cat.ogg|a=RP|text=a cat}}",
+   "* {{audio|en|En-us-cat.ogg|a=GA}}"
+  ],
+  "tried": {
+   "En-us-cat.ogg": "error: could not convert string to float: 'N/A'",
+   "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-cat.wav": "error: could not convert string to float: 'N/A'"
+  },
+  "native_done": true
  },
  "cut": {
   "ipa": "kʌt",
   "cands": [
    "En-us-cut.ogg"
   ],
-  "azure": "fc0e5cbc9a0b.mp3"
+  "azure": "fc0e5cbc9a0b.mp3",
+  "pron": [
+   "* {{IPA|en|/kʌt/|a=RP,GA}}",
+   "* {{IPA|en|/kɐt/|a=AU,NZ}}",
+   "* {{IPA|en|/kʊt/|a=Northern England}}",
+   "* {{audio|en|LL-Q1860 (eng)-Vealhurl-cut.wav|a=Southern England}}",
+   "* {{audio|en|En-us-cut.ogg|a=US}}",
+   "* {{audio|en|En-au-cut.ogg|a=AU}}"
+  ],
+  "tried": {
+   "En-us-cut.ogg": "error: could not convert string to float: 'N/A'"
+  },
+  "native_done": true
  },
  "hot": {
   "ipa": "hɒt",
   "cands": [
    "en-us-hot.ogg"
   ],
-  "azure": "7aaffc76ba24.mp3"
+  "azure": "7aaffc76ba24.mp3",
+  "pron": [
+   "* {{enPR|hŏt|a=RP}}, {{IPA|en|/hɒt/}}",
+   "** {{audio|en|en-uk-hot.ogg|a=RP}}",
+   "* {{IPA|en|/hɔt/|a=SSBE}}",
+   "* {{enPR|hät|a=GenAm}}, {{IPA|en|/hɑt/}}",
+   "** {{audio|en|en-us-hot.ogg|a=US}}",
+   "* {{IPA|en|/hɒt/|a=CA}}"
+  ],
+  "tried": {
+   "en-us-hot.ogg": "error: could not convert string to float: 'N/A'"
+  },
+  "native_done": true
  },
  "bad": {
   "ipa": "bæd",
   "cands": [
    "en-us-bad.ogg"
   ],
-  "azure": "6f4ceb4225f7.mp3"
+  "azure": "6f4ceb4225f7.mp3",
+  "pron": [
+   "* {{IPA|en|/bæd/|a=RP,GA}}",
+   "* {{IPA|en|/bæːd/|a=Australia}}",
+   "* {{IPA|en|/bɛd/|a=New Zealand}}",
+   "* {{IPA|en| /baːd/|a=Wales,Northumbria}}",
+   "* {{IPA|en|/bɛəd/|a=æ-tensing,NYC,New Orleans,Philadelphia,Baltimore}}",
+   "* {{audio|en|en-uk-bad.ogg|a=UK}}"
+  ],
+  "tried": {}
  },
  "bed": {
   "ipa": "bɛd",
   "cands": [
    "En-us-bed.ogg"
   ],
-  "azure": "1e7a94527607.mp3"
+  "azure": "1e7a94527607.mp3",
+  "pron": [
+   "* {{IPA|en|/bɛd/|a=RP,GA,CA}}",
+   "** {{audio|en|En-uk-bed.ogg|a=UK}}",
+   "** {{audio|en|En-us-bed.ogg|a=US}}",
+   "* {{IPA|en|[beː]|a=AAVE,some speakers}}",
+   "* {{IPA|en|/bed/|[be̝d]|a=AU,NZ,SG,South African}}"
+  ]
  },
  "man": {
   "ipa": "ˈmæn",
   "cands": [
    "en-us-man.ogg"
   ],
-  "azure": "96c41ba2f674.mp3"
+  "azure": "96c41ba2f674.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈmæn/|a=RP,GA}}",
+   "* {{IPA|en|[ˈmɛə̯n]|[ˈmeə̯n]|a=US,Canada,æ-tensing}}",
+   "** {{audio|en|en-us-man.ogg|a=US,æ-tensing}}",
+   "* {{IPA|en|/ˈman/|/ˈmaːn/|a=SSB|a2=bad-lad split}}",
+   "** {{audio|en|en-uk-man.ogg|a=SSB,bad-lad split}}",
+   "* {{IPA|en|[ˈman]|a=Jamaica}}"
+  ]
  },
  "money": {
   "ipa": "ˈmʌn.i",
   "cands": [
    "en-us-money.ogg"
   ],
-  "azure": "c49e2ebba1f0.mp3"
+  "azure": "c49e2ebba1f0.mp3",
+  "pron": [
+   "* {{IPA|en|a=RP|/ˈmʌn.i/}}",
+   "** {{audio|en|En-uk-money.ogg|a=UK}}",
+   "* {{IPA|en|a=GA|/ˈmʌn.i/|[ˈmɐni]}}",
+   "** {{audio|en|en-us-money.ogg|a=US}}",
+   "* {{IPA|en|/ˈmʊn.i/|a=Northern England}}",
+   "* {{IPA|en|a=Scotland|/ˈmʌn.e/}}"
+  ]
  },
  "love": {
   "ipa": "lʌv",
   "cands": [
    "En-us-love.ogg"
   ],
-  "azure": "763029124271.mp3"
+  "azure": "763029124271.mp3",
+  "pron": [
+   "* {{IPA|en|/lʌv/|[lʌv]|a=RP,GA,CA}}",
+   "** {{audio|en|En-uk-love.ogg|a=RP}}",
+   "** {{audio|en|LL-Q1860 (eng)-Vealhurl-love.wav|a=Southern England}}",
+   "** {{audio|en|En-us-love.ogg|a=GA}}",
+   "* {{IPA|en|/lɐv/|[lä̝v]|~|[lɐ̞v]|a=AU,NZ}}",
+   "* {{IPA|en|/lʌ/|a=AAVE}}"
+  ]
  },
  "country": {
   "ipa": "ˈkʌntɹi",
   "cands": [
-   "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-country.wav",
-   "en-us-country.ogg"
+   "en-us-country.ogg",
+   "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-country.wav"
   ],
-  "azure": "08cb637f3b4f.mp3"
+  "azure": "08cb637f3b4f.mp3",
+  "pron": [
+   "** {{IPA|en|/ˈkʌntɹi/|[ˈkʰʌnt̠ɹ̠̊˔ʷi]|a=RP,US,CA}}",
+   "*** {{audio|en|en-uk-country.ogg|a=UK}}",
+   "*** {{audio|en|LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-country.wav|a=GA}}",
+   "*** {{audio|en|en-us-country.ogg|a=US}}",
+   "** {{IPA|en|/ˈkʌntɹɪj/|a=SSB}}",
+   "** {{IPA|en|/ˈkʊntɹi/|a=Northern England,Midlands}}"
+  ]
  },
  "does": {
   "ipa": "dəz",
   "cands": [],
   "azure": "14b921d6f5d3.mp3",
-  "native_done": true
+  "native_done": true,
+  "pron": [
+   "* {{IPA|en|/dəz/|/dz/|q=weak form}}",
+   "* {{IPA|en|/dʌz/|q=strong form}}, {{enPR|dŭz}}",
+   "** {{audio|en|en-us-does-todo.ogg|a=US}}",
+   "* {{IPA|en|/dʊz/|a=Northern England,Dublin}}",
+   "* {{enPR|dōz|a=RP}}, {{IPA|en|/dəʊz/}}",
+   "* {{enPR|dōz|a=GA}}, {{IPA|en|/doʊz/}}"
+  ]
  },
  "full": {
   "ipa": "fʊl",
   "cands": [
    "en-us-full.ogg"
   ],
-  "azure": "82ac93ddcf62.mp3"
+  "azure": "82ac93ddcf62.mp3",
+  "pron": [
+   "* {{enPR|fo͝ol}}, {{IPA|en|/fʊl/|[fʊɫ]}}",
+   "** {{audio|en|en-us-full.ogg|a=US}}",
+   "** {{audio|en|EN-AU ck1 full.ogg|a=AU}}",
+   "* {{IPA|en|/fʉl/|a=Scotland,Northern Ireland}}"
+  ]
  },
  "fool": {
-  "ipa": "fuːl",
+  "ipa": "ful",
   "cands": [],
   "azure": "8b0e73f960e7.mp3",
-  "native_done": true
+  "native_done": true,
+  "pron": [
+   "* {{IPA|en|/fuːl/|a=RP}}",
+   "** {{audio|en|LL-Q1860 (eng)-Vealhurl-fool.wav|a=Southern England}}",
+   "* {{IPA|en|/fʉwl/|[fʊwl]|a=SSB}}",
+   "** {{IPA|en|/foːl/|a=fool-fall}}",
+   "** {{audio|en|LL-Q1860 (eng)-Nattes à chat-fool.wav}}",
+   "* {{IPA|en|/ful/|a=GA}}"
+  ]
  },
  "pull": {
   "ipa": "pʊl",
   "cands": [
    "En-us-pull.ogg"
   ],
-  "azure": "ee32634913a7.mp3"
+  "azure": "ee32634913a7.mp3",
+  "pron": [
+   "* {{enPR|po͝ol|a=RP,GA}}; {{IPA|en|/pʊl/}}",
+   "* {{audio|en|En-us-pull.ogg|a=GA}}",
+   "* {{IPA|en|/pəl/|a=Central England,Southern England,RP}}",
+   "* {{IPA|en|/pʉl/|a=Scotland,Northern Ireland}}",
+   "* {{IPA|en|/puːl/|a=full-fool<!--''[[full]]–[[fool]]'' merger-->}}",
+   "* {{audio|en|En-au-pull.ogg|a=AU}}"
+  ]
  },
  "pool": {
-  "ipa": "puːl",
+  "ipa": "pul",
   "cands": [],
   "azure": "133a0091bf3c.mp3",
-  "native_done": true
+  "native_done": true,
+  "pron": [
+   "* {{IPA|en|/puːl/|a=RP}}",
+   "** {{audio|en|LL-Q1860 (eng)-Vealhurl-pool.wav|a=Southern England}}",
+   "* {{IPA|en|/pʉwl/|[pʊwl]|a=SSB}}",
+   "** {{IPA|en|/poːl/|a=fool-fall}}",
+   "* {{IPA|en|/pul/|a=US,Canada}}",
+   "** {{audio|en|LL-Q7976 (mis)-Le Rêveur0316-pool.wav|a=Western Pennsylvania}}"
+  ]
  },
  "good": {
   "ipa": "ɡʊd",
   "cands": [
    "En-us-good.ogg"
   ],
-  "azure": "9f2c6ea3221f.mp3"
+  "azure": "9f2c6ea3221f.mp3",
+  "pron": [
+   "* {{IPA|en|/ɡʊd/|a=RP,GA,AU,NZ}}",
+   "** {{audio|en|En-uk-good.ogg|a=RP}}",
+   "** {{audio|en|En-us-good.ogg|a=GA}}",
+   "* {{IPA|en|/ɡɵd/|a=SSB}}",
+   "** {{IPA|en|/ɡʉd/|a=Scotland,NI}}"
+  ]
  },
  "food": {
-  "ipa": "fuːd",
+  "ipa": "fu̟d",
   "cands": [],
   "azure": "087e3c32f7b9.mp3",
-  "native_done": true
+  "native_done": true,
+  "pron": [
+   "* {{enPR|fōōd}}, {{IPA|en|/fuːd/}}, {{rhymes|en|uːd|s=1}}",
+   "** {{IPA|en|[fuːd]|[fʊwd]|a=RP}}",
+   "** {{IPA|en|[fu̟(ː)d]|[fʊwd]|a=GA}}",
+   "** {{IPA|en|[fʉwd]|a=SSBE}}",
+   "** {{IPA|en|[fʉːd]|[fyːd]|a=South Africa}}",
+   "** {{audio|en|En-uk-food.ogg|a=London|IPA=[fɵ̝ʉ̯d]}}"
+  ]
  },
  "could": {
-  "ipa": "kəd",
+  "ipa": "kʊd",
   "cands": [
    "en-us-could.ogg"
   ],
-  "azure": "7ee20130637c.mp3"
+  "azure": "7ee20130637c.mp3",
+  "pron": [
+   "* {{IPA|en|/kəd/|[kʰəd]|a=weak form}}",
+   "** {{audio|en|LL-Q1860 (eng)-Pvanp7-could (unstressed).wav|a=UK,weak form}}",
+   "* {{IPA| en|/kʊd/|[kʰʊd]|a=RP,GA,AU,strong form}}",
+   "** {{audio|en|LL-Q1860 (eng)-Pvanp7-could.wav|a=AU,strong form}}",
+   "** {{audio|en|en-us-could.ogg|a=US,strong form}}",
+   "* {{IPA| en|/kɵd/|[kʰɵd]|a=SSB,strong form}}"
+  ]
  },
  "woman": {
   "ipa": "ˈwʊmən",
   "cands": [
    "en-us-woman.ogg"
   ],
-  "azure": "7a1a17c65510.mp3"
+  "azure": "7a1a17c65510.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈwʊmən/|a=RP,GA,AU,NZ}}",
+   "** {{audio|en|WomanWav.wav|a=US}}",
+   "** {{audio|en|en-us-woman.ogg|a=US}}",
+   "* {{IPA|en|/ˈwɵmən/|a=SSB}}",
+   "** {{audio|en|En-uk-woman.ogg|a=SSB}}",
+   "* {{IPA|en|/ˈwʉmən/|a=Scotland,NI}}"
+  ]
  },
  "comfortable": {
   "ipa": "ˈkʌmf.tə.bəl",
   "cands": [
    "En-us-comfortable.ogg"
   ],
-  "azure": "1e4f5c4289f1.mp3"
+  "azure": "1e4f5c4289f1.mp3",
+  "pron": [
+   "** {{IPA|en|/ˈkʌm(p)f.tə.bəl/|/ˈkʌm.fə.tə.bəl/}}",
+   "** {{IPA|en|/ˈkʌmf.tə.bəl/|/ˈkʌm.fɚ.tə.bəl/}}",
+   "** {{audio|en|En-us-comfortable.ogg|a=California}}",
+   "* {{IPA|en|/ˈkʌmf.tə.bəl/|/ˈkʌm.fɚ.tə.bəl/|a=CA}}",
+   "* {{IPA|en|[ˈkɵ̠mfəɹ̠θ̠əb(ə)l]|[-ft̪ɾəb(ə)l]|a=Ottawa-Valley}}",
+   "** {{IPA|en|/ˈkɐmf.tə.bəl/|[ˈkʰɐɱf.tə.bɫ̩]}}"
+  ]
  },
  "vegetable": {
   "ipa": "ˈvɛd͡ʒ.tə.bəl",
   "cands": [
    "en-us-vegetable.ogg"
   ],
-  "azure": "e9fbfed4dc46.mp3"
+  "azure": "e9fbfed4dc46.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈvɛd͡ʒ.tə.bəl/|[ˈvɛd͡ʒ.tə.bɫ̩]|a=RP,GA,CA}}",
+   "** {{audio|en|En-uk-vegetable.ogg|a=London}}",
+   "** {{audio|en|en-us-vegetable.ogg|a=California}}",
+   "* {{IPA|en|/ˈvɛd͡ʒ.ə.tə.bəl/|[ˈvɛd͡ʒ.ə.tə.bɫ̩]|a=UK,dialectal}}",
+   "* {{IPA|en|/ˈvɛt͡ʃ.tə.bəl/|a=US,CA,dialectal}}",
+   "* {{IPA|en|/ˈved͡ʒ.tə.bəl/|[ˈved͡ʒ.tə.bɫ̩]|a=AU,NZ}}"
+  ]
  },
  "chocolate": {
-  "ipa": "ˈtʃɒklət",
+  "ipa": null,
   "cands": [
    "En-us-chocolate.ogg"
   ],
-  "azure": "62c97cb20d22.mp3"
+  "azure": "62c97cb20d22.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈtʃɒk(ə)lət/|/-lɪt/|a=RP,Northern England,Wales}}",
+   "** {{audio|en|En-uk-chocolate.ogg|a=UK}}",
+   "* {{IPA|en|/ˈtʃɔk(ə)lət/|a=SSB,AU,Scotland}}",
+   "** {{audio|en|LL-Q1860 (eng)-Vealhurl-chocolate.wav|a=Southern England}}",
+   "** {{audio|en|en-au-chocolate.ogg|a=AU}}",
+   "** {{IPA|en|/ˈtʃɔk(ə)lət/|/ˈtʃɑk(ə)lət/|a=non-cot-caught}}"
+  ]
  },
  "interesting": {
-  "ipa": "ˈɪntɹəstɪŋ",
+  "ipa": "ˈɪntəɹəstɪŋ",
   "cands": [
    "en-us-interesting.ogg"
   ],
-  "azure": "5fcf255ecca7.mp3"
+  "azure": "5fcf255ecca7.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈɪntɹəstɪŋ/|/ˈɪntɹɛstɪŋ/|a=RP}}",
+   "* {{IPA|en|/ˈɪntəɹəstɪŋ/|/ˈɪntɹɛstɪŋ/|/ˈɪntɹɪstɪŋ/|/ˈɪn(t)əɹɛstɪŋ/|/ˈɪnt͡ʃɹɛstɪŋ/|a=US}}",
+   "* {{audio|en|en-us-interesting-2.ogg|a=US}}",
+   "* {{audio|en|en-us-interesting.ogg|a=US}}"
+  ]
  },
  "different": {
-  "ipa": "ˈdɪf.ə.ɹənt",
+  "ipa": "ˈdɪf.ɚ.ənt",
   "cands": [
    "en-us-different.ogg"
   ],
-  "azure": "02556dd4c367.mp3"
+  "azure": "02556dd4c367.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈdɪf.ə.ɹənt/|/ˈdɪf.ɹənt/|a=RP,AU,ZA}}",
+   "* {{IPA|en|/ˈdɪf.ɚ.ənt/|/ˈdɪf.ɹənt/|a=GA,CA}}",
+   "** {{audio|en|en-us-different.ogg|a=GA}}"
+  ]
  },
  "every": {
   "ipa": "ˈɛv.ɹi",
   "cands": [
    "En-us-every.ogg"
   ],
-  "azure": "b09dc6db621a.mp3"
+  "azure": "b09dc6db621a.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈɛv.(ə.)ɹi/|a=RP,GA,CA}}",
+   "* {{audio|en|En-us-every.ogg|a=US}}",
+   "* {{IPA|en|/ˈev.(ə.)ɹi/|a=AU,NZ}}"
+  ]
  },
  "family": {
   "ipa": "ˈfæmli",
   "cands": [
    "en-us-family.ogg"
   ],
-  "azure": "245624efee7a.mp3"
+  "azure": "245624efee7a.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈfæm(ɪ)li/|a=RP}}",
+   "** {{IPA|en|/ˈfaməlɪj/|/ˈfamɪlɪj/|/ˈfamlɪj/|a=without the <<bad-lad split>>}}",
+   "*** {{audio|en|en-uk-family.ogg|IPA=/ˈfaməlɪj/}}",
+   "** {{IPA|en|/ˈfaːməlɪj/|/ˈfaːmɪlɪj/|/ˈfaːmlɪj/|a=bad-lad split}}",
+   "* {{IPA|en|/ˈfæm(ə)li/|a2=æ-tensing|[ˈfeə̯m(ə)li]|~|[ˈfɛə̯m(ə)li]|a=GA,CA}}",
+   "** {{audio|en|en-us-family.ogg|a=US}}"
+  ]
  },
  "temperature": {
   "ipa": "ˈtɛm.pəɹ.ə.t͡ʃə",
   "cands": [
    "en-us-temperature.ogg"
   ],
-  "azure": "b534a9df39e7.mp3"
+  "azure": "b534a9df39e7.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈtɛm.pəɹ.ə.t͡ʃə(ɹ)/|/-pə.ɹə-/|/-pɹə-/|/-pə(ɹ)-/}}",
+   "** {{audio|en|en-us-temperature.ogg|a=US}}"
+  ]
  },
  "restaurant": {
-  "ipa": "ˈɹɛs.tɹɒnt",
+  "ipa": "ˈɹɛs.tɹɑnt",
   "cands": [],
   "azure": "f0023160d9fa.mp3",
-  "native_done": true
+  "native_done": true,
+  "pron": [
+   "* {{IPA|en|/ˈɹɛs.t(ə.)ɹɒnt/|/ˈɹɛs.t(ə.)ɹɒ̃/|/ˈɹɛst.(ə.)ɹənt/|a=UK}}",
+   "* {{audio|en|En-uk-a restaurant.ogg|a=RP|text=a restaurant}}",
+   "* {{IPA|en|/ˈɹɛs.t(əˌ)ɹɑnt/|/ˈɹɛs.t(ə.)ɹənt/|a=US}}"
+  ]
  },
  "business": {
   "ipa": "ˈbɪz.nɪs",
   "cands": [
    "en-us-business.ogg"
   ],
-  "azure": "3d9dd06c83b9.mp3"
+  "azure": "3d9dd06c83b9.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈbɪz.nɪs/|/ˈbɪz.nɪz/}}<ref>{{R:Jespersen:1909-1949|I|6.63|202|passage=''business'' may sometimes still be heard /bizniz/}}</ref>",
+   "* {{IPA|en|/ˈbɪz.nəs/|/ˈbɪz.nəz/|a=weak vowel}}",
+   "* {{audio|en|en-us-business.ogg|a=US}}",
+   "* {{audio|en|LL-Q1860 (eng)-Vealhurl-business.wav|a=Southern England}}",
+   "* {{IPA|en|/ˈbɪz.nɪs/|/ˈbɪd.nɪs/|a=Southern American English}}<!-- also /-nəs/ ? -->"
+  ]
  },
  "favorite": {
   "ipa": "ˈfeɪv.ɹɪt",
   "cands": [
    "En-us-favorite.ogg"
   ],
-  "azure": "e317690645c9.mp3"
+  "azure": "e317690645c9.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈfeɪv.ɹɪt/|a=RP,GA,CA}}",
+   "** {{audio|en|LL-Q1860 (eng)-Vealhurl-favorite.wav|a=Southern England}}",
+   "** {{audio|en|En-us-favorite.ogg|a=California}}",
+   "** {{audio|en|LL-Q1860 (eng)-Wodencafe-favorite.wav|a=Texas}}",
+   "** {{audio|en|LL-Q1860 (eng)-Grendelkhan-favorite.wav|a=Connecticut}}",
+   "* {{IPA|en|/ˈfæɪv.ɹɪt/|a=AU}}"
+  ]
  },
  "camera": {
   "ipa": "ˈkæməɹə",
@@ -311,461 +625,905 @@
    "en-us-camera.ogg",
    "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-camera.wav"
   ],
-  "azure": "624c0b69c786.mp3"
+  "azure": "624c0b69c786.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈkæməɹə/|/ˈkæmɹə/|a=RP,AU}}",
+   "* {{IPA|en|/ˈkaməɹə/|/ˈkamɹə/|a=SSB,Northern England}}",
+   "* {{IPA|en|/ˈkaməɾə/|/ˈkamɾə/|a=Scotland,Wales}}",
+   "* {{IPA|en|/ˈkæməɹə/|/ˈkæmɚ.ə/|/ˈkæmɹə/|a=GA,CA}}",
+   "** {{audio|en|en-us-camera.ogg|a=US|IPA=/ˈkæmɹə/}}",
+   "** {{audio|en|LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-camera.wav|a=GA|IPA=/ˈkæmɚ.ə/}}"
+  ]
  },
  "Spanish": {
   "ipa": "ˈspænɪʃ",
   "cands": [
    "En-us-Spanish.ogg"
   ],
-  "azure": "396b14b23a06.mp3"
+  "azure": "396b14b23a06.mp3",
+  "pron": [
+   "* {{enPR|spăn'ĭsh}}, {{IPA|en|/ˈspænɪʃ/|a=RP,GA}}",
+   "* {{audio|en|En-us-Spanish.ogg|a=GA}}"
+  ]
  },
  "school": {
-  "ipa": "skuːl",
+  "ipa": "skul",
   "cands": [
    "LL-Q1860 (eng)-Qwertygiy-school.wav"
   ],
-  "azure": "bd6431f8b2c2.mp3"
+  "azure": "bd6431f8b2c2.mp3",
+  "pron": [
+   "* {{IPA|en|/skuːl/|[skuːɫ]|a=RP}}",
+   "** {{audio|en|En-uk-school.ogg|a=RP}}",
+   "* {{IPA|en|/skul/|[skuɫ]|a=GA}}",
+   "** {{audio|en|LL-Q1860 (eng)-Qwertygiy-school.wav|a=US}}",
+   "* {{IPA|en|/skʉːl/|[skʉːɫ]|a=AU,NZ}}",
+   "* {{IPA|en|/skʉl/|a=Scotland,Northern Ireland,pull-pool}}"
+  ]
  },
  "street": {
-  "ipa": "stɹiːt",
+  "ipa": "stɹit",
   "cands": [
    "En-us-street.ogg"
   ],
-  "azure": "1b39cd8b919c.mp3"
+  "azure": "1b39cd8b919c.mp3",
+  "pron": [
+   "** {{IPA|en|/stɹiːt/|[ʃt͡ʃɹiːt]<a:/str/-retraction>|a=RP}}",
+   "*** {{IPA|en|/stɹit/|a=GA}}",
+   "*** {{IPA|en|[ʃtɹ̠̊iʔ]|a=Philadelphia}}",
+   "*** {{IPA|en|[skɹitˀ]|[ʃkɹitˀ]|a=AAE}}",
+   "* {{audio|en|En-uk-a street.ogg|a=RP}}",
+   "* {{audio|en|LL-Q1860 (eng)-Xavier hillier-street.wav|a=UK}}"
+  ]
  },
  "strength": {
-  "ipa": "stɹɛŋθ",
+  "ipa": "st̠͡ɹ̠ɛŋkθ",
   "cands": [
    "en-us-strength.ogg",
    "strength.wav"
   ],
-  "azure": "6d7bf8681cd7.mp3"
+  "azure": "6d7bf8681cd7.mp3",
+  "pron": [
+   "* {{IPA|en|/stɹɛŋ(k)θ/|a=RP}}",
+   "* {{IPA|en|[st̠͡ɹ̠ɛŋkθ]|[st̠͡ɹ̠ɛn̪θ]|[s̠t͡ʃɹ̥ɛn̪θ]|a=GA}}",
+   "** {{IPA|en|[st̠͡ɹ̠ɪŋkθ]|a=pin-pen}}",
+   "** {{IPA|en|[st̠͡ɹ̠ɛɪŋkθ]|[st̠͡ɹ̠eɪŋkθ]|a=pre-/ŋ/ tensing}}",
+   "*** {{audio|en|en-us-strength.ogg|a=US}}",
+   "* {{audio|en|strength.wav|a=US}}"
+  ]
  },
  "study": {
   "ipa": "ˈstʌd.i",
   "cands": [
    "en-us-study.ogg"
   ],
-  "azure": "f724477ddff3.mp3"
+  "azure": "f724477ddff3.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈstʌd.i/|a=RP}}",
+   "** {{audio|en|En-uk-to study.ogg|a=UK}}",
+   "* {{IPA|en|/ˈstʌd.i/|[ˈstʌɾ.i]|a=GenAm}}",
+   "** {{audio|en|en-us-study.ogg|a=US}}",
+   "* {{IPA|en|/ˈstʊd.i/|a=Northern England,Dublin}}",
+   "* {{IPA|en|/(ɪ)ˈsʈəɖ.i/|a=Indic}}"
+  ]
  },
  "special": {
   "ipa": "ˈspɛʃ.əl",
   "cands": [
    "En-us-special.ogg"
   ],
-  "azure": "77d90aa55de4.mp3"
+  "azure": "77d90aa55de4.mp3",
+  "pron": [
+   "* {{enPR|spĕʹshəl|a=RP,GA}}, {{IPA|en|/ˈspɛʃ.əl/|[ˈspɛʃ.ɫ̩]}}",
+   "* {{audio|en|En-us-special.ogg|a=GA}}",
+   "* {{IPA|en|/ˈspeʃ.əl/|[ˈspeʃ.ɫ̩]|a=AU,NZ}}"
+  ]
  },
  "sky": {
   "ipa": "skaɪ",
   "cands": [
    "En-us-sky.ogg"
   ],
-  "azure": "5f82d6c80442.mp3"
+  "azure": "5f82d6c80442.mp3",
+  "pron": [
+   "* {{enPR|skī|a=RP,GA}}, {{IPA|en|/skaɪ/}}",
+   "* {{audio|en|En-uk-sky.ogg|a=RP}}",
+   "* {{audio|en|En-us-sky.ogg|a=GA}}"
+  ]
  },
  "small": {
-  "ipa": "smɔl",
+  "ipa": null,
   "cands": [
    "en-us-small.ogg"
   ],
-  "azure": "59aa2cdcd72e.mp3"
+  "azure": "59aa2cdcd72e.mp3",
+  "pron": [
+   "** {{IPA|en|/smɔl/|a=non-cot-caught}}",
+   "** {{IPA|en|/smɑl/|a=cot-caught}}",
+   "** {{IPA|en|/smɔːl/|[smoːɫ]|a=RP}}",
+   "** {{IPA|en|/smɔl/|a=Scotland}}",
+   "** {{IPA|en|/smaːl/|a=Northumbria}}",
+   "* {{IPA|en|/smoːl/|a=AU,NZ}}"
+  ]
  },
  "snow": {
   "ipa": "snəʊ̯",
   "cands": [
    "En-us-snow.ogg"
   ],
-  "azure": "ee63a7e4d900.mp3"
+  "azure": "ee63a7e4d900.mp3",
+  "pron": [
+   "* {{enPR|snō|a=RP}}, {{IPA|en|/snəʊ̯/}}",
+   "** {{audio|en|En-uk-snow.ogg|a=RP}}",
+   "* {{enPR|snō|a=GA}}, {{IPA|en|/snoʊ̯/}}",
+   "** {{audio|en|En-us-snow.ogg|a=GA}}",
+   "* {{IPA|en|/sno/|a=Scotland}}",
+   "* {{IPA|en|/snou̯/|a=Wales,non-toe-tow}}"
+  ]
  },
  "strategy": {
-  "ipa": "ˈstɹæt.ɪ.d͡ʒɪ",
+  "ipa": "ˈstɹæt.ɪ.d͡ʒi",
   "cands": [],
   "azure": "d47bc229cf7d.mp3",
-  "native_done": true
+  "native_done": true,
+  "pron": [
+   "* {{IPA|en|/ˈstɹæt.ɪ.d͡ʒɪ/|a=RP}}",
+   "** {{audio|en|LL-Q1860 (eng)-Vealhurl-strategy.wav|a=Southern England}}",
+   "* {{IPA|en|/ˈstɹæt.ɪ.d͡ʒi/|[ˈstɹæɾ.ɪ.d͡ʒi]|/ˈstɹæt.ə.d͡ʒi/|[ˈstɹæɾ.ə.d͡ʒi]|a=GA,CA}}",
+   "* {{IPA|en|/ˈstɹæt.ɪ.d͡ʒi/|[ˈstɹæɾ.ɪ.d͡ʒi]|a=AU}}",
+   "* {{IPA|en|/ˈstɹɛt.ɪ.d͡ʒi/|[ˈstɹɛɾ.ɪ.d͡ʒi]|a=NZ}}"
+  ]
  },
  "months": {
   "ipa": "mʌnθs",
   "cands": [
    "en-us-months.ogg"
   ],
-  "azure": "8e85604a95d5.mp3"
+  "azure": "8e85604a95d5.mp3",
+  "pron": [
+   "* {{IPA|en|/mʌnθs/|a=GA,RP}}",
+   "* {{audio|en|en-us-months.ogg|a=US}}",
+   "* {{IPA|en|/mʌnts/|/mʌns/|[mʌ̃ⁿˀfs̄]|[mʌn̪ˀt̪s]|a=informal}}"
+  ]
  },
  "sixth": {
   "ipa": "sɪksθ",
   "cands": [
    "en-us-sixth.ogg"
   ],
-  "azure": "a36dfde760b5.mp3"
+  "azure": "a36dfde760b5.mp3",
+  "pron": [
+   "* {{IPA|en|/sɪksθ/|[sɪkθ]|[sɪk(s)t̪]|[sɪks]<q:common reduced form before a consonant>}}",
+   "* {{audio|en|en-us-6th.ogg|a=US}}",
+   "* {{audio|en|en-us-sixth.ogg|a=US}}",
+   "* {{audio|en|LL-Q1860 (eng)-Back ache-Sixth.wav|a=UK}}"
+  ]
  },
  "sixths": {
-  "ipa": "sɪksθs",
+  "ipa": null,
   "cands": [
    "en-us-sixths.ogg"
   ],
-  "azure": "408816c4fbab.mp3"
+  "azure": "408816c4fbab.mp3",
+  "pron": [
+   "* {{IPA|en|/sɪksθs/|a=standard}}",
+   "** {{audio|en|en-us-sixths.ogg|a=US}}",
+   "* {{IPA|en|/sɪks(ː)/|/sɪkθs/|a=reduced}}"
+  ]
  },
  "clothes": {
-  "ipa": "kləʊz",
+  "ipa": "kloʊz",
   "cands": [
    "en-us-clothes.ogg"
   ],
-  "azure": "cb0a6aacda53.mp3"
+  "azure": "cb0a6aacda53.mp3",
+  "pron": [
+   "* {{IPA|en|/kləʊ(ð)z/|a=RP}}",
+   "** {{audio|en|En-uk-clothes.ogg|a=UK}}",
+   "* {{IPA|en|/kloʊ(ð)z/|a=US}}",
+   "** {{audio|en|en-us-clothes.ogg|a=US}}",
+   "** {{audio|en|en-us-clothes-2.ogg|a=US}}",
+   "* {{IPA|en|/klo(ð)z/|a=Scotland}}"
+  ]
  },
  "texts": {
   "ipa": "tɛksts",
   "cands": [],
   "azure": "cdc062c61419.mp3",
-  "native_done": true
+  "native_done": true,
+  "pron": [
+   "* {{IPA|en|/tɛksts/|/tɛks/}}"
+  ]
  },
  "asked": {
-  "ipa": "ˈɑːskt",
+  "ipa": "ˈæskt",
   "cands": [
    "en-us-asked.ogg"
   ],
-  "azure": "cf65572ca3ae.mp3"
+  "azure": "cf65572ca3ae.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈɑːskt/|[ˈɑːsk̚t]|/ˈɑːst/|a=RP}}",
+   "* {{IPA|en|/ˈæskt/|[ˈæsk̚t]|/ˈæst/|a=GenAm}}",
+   "* {{audio|en|en-us-asked.ogg|a=US}}"
+  ]
  },
  "fifth": {
   "ipa": "fɪfθ",
   "cands": [
    "en-us-fifth.ogg"
   ],
-  "azure": "d980dc591e74.mp3"
+  "azure": "d980dc591e74.mp3",
+  "pron": [
+   "* {{enPR|fĭfth|a=UK,US,standard}}, {{IPA|en|/fɪfθ/}}",
+   "** {{audio|en|en-us-fifth.ogg|a=US}}",
+   "* {{enPR|fĭth|a=UK,US,informal}}, {{IPA|en|/fɪθ/}}",
+   "** {{audio|en|en-US fifth (informal).ogg|a=US,informal}}",
+   "* {{enPR|fĭft|a=UK,US,dialectal}}, {{IPA|en|/fɪft/}}"
+  ]
  },
  "twelfth": {
   "ipa": "twəlfθ",
   "cands": [
    "en-us-twelfth.ogg"
   ],
-  "azure": "5e152bb6f27b.mp3"
+  "azure": "5e152bb6f27b.mp3",
+  "pron": [
+   "* {{IPA|en|a=UK,US|/twɛlfθ/ [tʰw̥ɛɫfθ]|;|/twɛlθ/ [tʰw̥ɛɤθ]<ref:{{R:New English Dictionary}} (modern OED website has /twɛl(f)θ/ for both British and US English)>|;|/twɛlf/ [tʰw̥ɛɫʷf]<a:th-fronting>|;|/twɛlftθ/<a:some spea",
+   "<!-- what dialects/contexts? {{IPA|en|/twəlfθ/|[tʰw̥əlfθ]|[tʰw̥əl̪θ]|[tʰw̥əlʷf]}}, {{IPA|en|/twɛlvfθ/}}, {{IPA|en|/twɛlvð/}} --> <!-- /twɛlvθ/ maybe suggested by spelling 'twelvth' -->",
+   "* {{audio|en|en-us-twelfth.ogg|a=US}}"
+  ]
  },
  "world": {
-  "ipa": "wɜːld",
+  "ipa": "wɝld",
   "cands": [
    "En-us-world.oga"
   ],
-  "azure": "53047e5b66f7.mp3"
+  "azure": "53047e5b66f7.mp3",
+  "pron": [
+   "** {{IPA|en|/wɜːld/|a=RP,AU}}",
+   "** {{IPA|en|/wɝld/|[wɝɫd]|a=GA,CA}}",
+   "*** {{audio|en|En-us-world.oga|a=GA}}",
+   "*** {{audio|en|En-ca-world.ogg|a=CA}}",
+   "** {{IPA|en|/wɵːld/|[wɵːɯ̯d̥]|a=NZ}}"
+  ]
  },
  "three": {
-  "ipa": "θɹɪj",
+  "ipa": "θɹiː",
   "cands": [
    "en-us-three.ogg"
   ],
-  "azure": "7daa6077755a.mp3"
+  "azure": "7daa6077755a.mp3",
+  "pron": [
+   "* {{IPA|en|/θɹɪj/|a=SSBE}}",
+   "* {{enPR|thrē|a=RP}} {{IPA|en|/θɹiː/|[θɾ̪̊iː]|[θɾ̪̊ɪi]|[θɹ̥ɪi]}}",
+   "* {{enPR|frē|a=UK,th-fronting}} {{IPA|en|/fɹiː/}}",
+   "* {{IPA|en|/θɹiː/|[θɾ̪̊iː]|[t̪ɾ̪̊iː]|a=Ireland}}",
+   "* {{enPR|thrē|a=GA}} {{IPA|en|/θɹiː/|[θɾ̪̊i]|[θɹ̥i]|[θɹi]}}",
+   "* {{audio|en|en-us-three.ogg|a=US}}"
+  ]
  },
  "think": {
   "ipa": "ˈθɪŋk",
   "cands": [
    "en-us-think.ogg"
   ],
-  "azure": "e5901a79d01d.mp3"
+  "azure": "e5901a79d01d.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈθɪŋk/|[ˈθɪŋk]|a=RP,GA,CA}}",
+   "**{{audio|en|LL-Q1860 (eng)-Back ache-think.wav|a=RP}}",
+   "** {{IPA|en|/ˈθæŋk/|[ˈθæŋk]|a=without-æ-raising|ref2=Wolfram, Walt and Donna Christian. 1976. ''Appalachian speech.'' Washington, DC: Center for Applied Linguistics.}}",
+   "** {{IPA|en|[ˈθeɪ̯ŋk]|[ˈθɛ̃ŋk]|a=æ-raising}}",
+   "** {{IPA|en|[ˈθiŋk]|[ˈθɪ̝ŋk]|a=Upper Midwestern US,Western US,CA}}",
+   "*** {{audio|en|en-us-think.ogg|a=US}}"
+  ]
  },
  "thought": {
-  "ipa": "θɔt",
+  "ipa": null,
   "cands": [
    "en-us-thought.ogg"
   ],
-  "azure": "138e12084390.mp3"
+  "azure": "138e12084390.mp3",
+  "pron": [
+   "** {{IPA|en|/θɔt/|a=non-cot-caught}}",
+   "** {{IPA|en|/θɑt/|a=cot-caught}}",
+   "*** {{audio|en|en-us-thought.ogg|a=US}}",
+   "** {{IPA|en|[θɒ(ː)t]|a=Inland North}}",
+   "* {{IPA|en|/θɔːt/|a=RP}}",
+   "* {{IPA|en|/θoːt/|a=SSB,Australia,New Zealand}}"
+  ]
  },
  "through": {
-  "ipa": "θɹuː",
+  "ipa": "θɹu",
   "cands": [
    "en-us-through.ogg"
   ],
-  "azure": "c15444da56ea.mp3"
+  "azure": "c15444da56ea.mp3",
+  "pron": [
+   "* {{IPA|en|/θɹuː/|a=RP}}",
+   "* {{IPA|en|/θɹʉw/|a=SSB}}",
+   "** {{audio|en|LL-Q1860 (eng)-Vealhurl-through.wav|a=Southern England}}",
+   "* {{IPA|en|/θɹu/|a=GA,CA}}",
+   "** {{audio|en|en-us-through.ogg|a=US}}",
+   "* {{IPA|en|/θɹʉː/|a=AU,NZ}}"
+  ]
  },
  "though": {
   "ipa": "ðəʊ",
   "cands": [
    "En-us-though.ogg"
   ],
-  "azure": "d8c0075e4420.mp3"
+  "azure": "d8c0075e4420.mp3",
+  "pron": [
+   "* {{enPR|''th''ō|a=RP}}, {{IPA|en|/ðəʊ/}}",
+   "* {{enPR|''th''ō|a=GA}}, {{IPA|en|/ðoʊ/}}",
+   "* {{audio|en|En-us-though.ogg|a=GA}}"
+  ]
  },
  "thorough": {
-  "ipa": "ˈθʌɹə",
+  "ipa": "ˈθʌɹoʊ",
   "cands": [
    "en-us-thorough.ogg"
   ],
-  "azure": "145f412c6507.mp3"
+  "azure": "145f412c6507.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈθʌɹə/|a=RP,SSB}}",
+   "** {{audio|en|en-uk-thorough.ogg|a=Southern England}}",
+   "* {{IPA|en|/ˈθʊɹə/|a=Northern England}}",
+   "* {{IPA|en|/ˈθʌɾə/|a=Scotland,Wales}}",
+   "* {{IPA|en|/ˈθʌɹoʊ/|a=GA}}",
+   "** {{audio|en|En-us-ne-thorough.ogg|a=US,non-hurry-furry}}"
+  ]
  },
  "breathe": {
-  "ipa": "bɹiːð",
+  "ipa": "bɹið",
   "cands": [
    "En-us-breathe.ogg"
   ],
-  "azure": "49136544c276.mp3"
+  "azure": "49136544c276.mp3",
+  "pron": [
+   "* {{IPA|en|/bɹiːð/|a=RP,AU,NZ}}",
+   "* {{IPA|en|/bɹið/|a=GA,CA}}",
+   "** {{audio|en|En-us-breathe.ogg|a=California}}",
+   "* {{IPA|en|/bɾið/|[bɾiːð]|a=Scotland}}",
+   "* {{IPA|en|/bɾiːð/|a=Wales}}",
+   "* {{IPA|en|/bɹiːv/|a=England,th-fronting}}"
+  ]
  },
  "breath": {
   "ipa": "bɹɛθ",
   "cands": [
    "en-us-breath.ogg"
   ],
-  "azure": "6bdbda91c339.mp3"
+  "azure": "6bdbda91c339.mp3",
+  "pron": [
+   "* {{enPR|brĕth}}, {{IPA|en|/bɹɛθ/|[bɹ̠ʷɛθ]|a=RP,GA}}",
+   "** {{audio|en|en-us-breath.ogg|a=US}}",
+   "* {{IPA|en|/bɹeθ/|a=AU,NZ}}",
+   "* {{IPA|en|/bɾɛθ/|a=Scotland,Wales}}",
+   "* {{IPA|en|/brɛːθ/|/brɛθ/|a=Early Modern}}<ref>{{R:en:Dobson:1957|II|30|502}}</ref>"
+  ]
  },
  "birthday": {
-  "ipa": "ˈbɜːθ.deɪ",
+  "ipa": "ˈbɝθˌdeɪ",
   "cands": [
    "En-us-birthday.ogg"
   ],
-  "azure": "c5b3996241b2.mp3"
+  "azure": "c5b3996241b2.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈbɜːθ.deɪ/|a=UK}}",
+   "* {{IPA|en|/ˈbɜːθ.dei/|a=RP}}",
+   "* {{audio|en|En-uk-birthday.ogg|a=UK}}",
+   "* {{enPR|bûrthʹdā'|a=US,Canada}}, {{IPA|en|/ˈbɝθˌdeɪ/}}",
+   "* {{audio|en|En-us-birthday.ogg|a=US}}"
+  ]
  },
  "Thursday": {
-  "ipa": "ˈθɜːz.deɪ",
+  "ipa": "ˈθɝz.deɪ",
   "cands": [
    "En-us-Thursday.ogg"
   ],
-  "azure": "253e7db3498a.mp3"
+  "azure": "253e7db3498a.mp3",
+  "pron": [
+   "** {{IPA|en|/ˈθɜːz.deɪ/|/-.di/|a=RP}}",
+   "*** {{audio|en|En-uk-Thursday.ogg|a=RP}}",
+   "** {{IPA|en|/ˈθɔːz.də/|a=Northumbrian}}",
+   "* {{IPA|en|/ˈθɝz.deɪ/|/-.di/|a=GA}} ({{enPR|thûrzˈ -dā|-dē}})",
+   "** {{audio|en|En-us-Thursday.ogg|a=GA}}",
+   "* {{IPA|en|/ˈθɘːz.dæɪ̯/|a=AU}}"
+  ]
  },
  "mouth": {
   "ipa": "maʊθ",
   "cands": [
    "en-us-mouth.ogg"
   ],
-  "azure": "fde8a4da48ae.mp3"
+  "azure": "fde8a4da48ae.mp3",
+  "pron": [
+   "* {{enPR|mouth}}, {{IPA|en|/maʊθ/}}",
+   "* {{IPA|en|/mʌʊθ/|a=Canada}}",
+   "** {{IPA|en|[məʊθ]|a=Ontario}}",
+   "* {{IPA|en|/muːθ/|a=Northumbria,conservatively}}",
+   "* {{audio|en|En-uk-mouth.ogg|a=UK}}",
+   "* {{audio|en|en-us-mouth.ogg|a=US}}"
+  ]
  },
  "very": {
   "ipa": "ˈvɛɹi",
   "cands": [
    "en-us-very.ogg"
   ],
-  "azure": "8fc4f2e15850.mp3"
+  "azure": "8fc4f2e15850.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈvɛɹi/|a=RP,GA}}",
+   "** {{audio|en|En-uk-very.ogg|a=UK}}",
+   "** {{audio|en|En-us-ne-very.ogg|a=US}}",
+   "* {{IPA|en|/ˈvɛəɹi/|a=US,Mary-merry}}",
+   "** {{audio|en|en-us-very.ogg|a=US,Mary-merry}}",
+   "* {{IPA|en|/ˈveɹi/|a=AU,NZ}}"
+  ]
  },
  "vote": {
-  "ipa": "vəʊt",
+  "ipa": "voʊt",
   "cands": [
    "en-us-vote.ogg"
   ],
-  "azure": "1ac5353ed905.mp3"
+  "azure": "1ac5353ed905.mp3",
+  "pron": [
+   "* {{IPA|en|/vəʊt/|a=RP}}",
+   "* {{IPA|en|/voʊt/|a=GA}}",
+   "** {{audio|en|en-us-vote.ogg|a=GA}}",
+   "* {{IPA|en|/vəʉt/|a=AU}}",
+   "* {{IPA|en|/(ʋ)oːʈ/|a=India}}"
+  ]
  },
  "voice": {
   "ipa": "vɔɪs",
   "cands": [
    "en-us-voice.ogg"
   ],
-  "azure": "429b4691b04e.mp3"
+  "azure": "429b4691b04e.mp3",
+  "pron": [
+   "* {{IPA|en|a=RP,GA|/vɔɪs/}}",
+   "** {{audio|en|en-us-voice.ogg|a=US}}",
+   "* {{IPA|en|a=Indic|/vɔjs/|/vɑjs/<a:father-bother>}}"
+  ]
  },
  "never": {
-  "ipa": "ˈnɛv.ə",
+  "ipa": "ˈnɛv.ɚ",
   "cands": [
    "en-us-never.ogg"
   ],
-  "azure": "f53396f97cc2.mp3"
+  "azure": "f53396f97cc2.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈnɛv.ə/|a=RP}}",
+   "** {{audio|en|En-uk-never.ogg|a=UK}}",
+   "* {{IPA|en|/ˈnɛv.ɚ/|a=GA,CA}}",
+   "** {{audio|en|en-us-never.ogg|a=US}}"
+  ]
  },
  "believe": {
-  "ipa": "bɪˈliːv",
+  "ipa": "bɪˈliv",
   "cands": [
    "En-us-believe.ogg"
   ],
-  "azure": "736458593fd8.mp3"
+  "azure": "736458593fd8.mp3",
+  "pron": [
+   "* {{IPA|en|/bɪˈliːv/|a=RP}}",
+   "* {{IPA|en|/bɪˈliv/|/bi-/|/bə-/|a=GA}}",
+   "** {{audio|en|En-us-believe.ogg|a=GA}}",
+   "** {{audio|en|en-us-believe in.ogg|a=Mid-Atlantic US|text=believe in}}"
+  ]
  },
  "nervous": {
-  "ipa": "ˈnɜːvəs",
+  "ipa": "ˈnɝvəs",
   "cands": [
    "en-us-nervous.ogg"
   ],
-  "azure": "1b7bf38c6e84.mp3"
+  "azure": "1b7bf38c6e84.mp3",
+  "pron": [
+   "** {{IPA|en|/ˈnɜːvəs/|a=RP}}",
+   "** {{IPA|en|/ˈnəːvəs/|a=SSB}}",
+   "** {{IPA|en|/ˈnɛɾvəs/|a=Scotland}}",
+   "** {{IPA|en|/ˈnøːvəs/|a=Wales}}",
+   "** {{IPA|en|/ˈneːvəs/|a=Scouse,fair-fur}}",
+   "** {{IPA|en|/ˈnɛːvəs/|a=Humberside,Teesside,fair-fur}}"
+  ]
  },
  "visit": {
   "ipa": "ˈvɪzɪt",
   "cands": [
    "en-us-visit.ogg"
   ],
-  "azure": "0a2e1868fb7e.mp3"
+  "azure": "0a2e1868fb7e.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈvɪzɪt/}}",
+   "* {{audio|en|en-us-visit.ogg|a=US}}"
+  ]
  },
  "obvious": {
   "ipa": "ˈɑb.vi.əs",
   "cands": [
    "en-us-obvious.ogg"
   ],
-  "azure": "6a6e1e6bd827.mp3"
+  "azure": "6a6e1e6bd827.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈɑb.vi.əs/|/ˈɑ.vi.əs/|q2=fast speech|a=GenAm}}",
+   "* {{IPA|en|/ˈɒ.vɪəs/|/ˈɒb.vɪəs/|/ˈɒv.jəs/|q3=fast speech|a=RP}}",
+   "* {{audio|en|en-us-obvious.ogg|a=US}}"
+  ]
  },
  "zero": {
-  "ipa": "ˈzɪəɹəʊ",
+  "ipa": "ˈzɪɹoʊ",
   "cands": [
    "En-us-zero.ogg"
   ],
-  "azure": "8d3d56d8533c.mp3"
+  "azure": "8d3d56d8533c.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈzɪəɹəʊ/|/ˈzɪɹəʊ/|a=RP}}",
+   "* {{IPA|en|/ˈzɪːɹəw/|a=SSB}}",
+   "* {{enPR|zĭʹrō|zēʹrō|a=GA}}, {{IPA|en|/ˈzɪɹoʊ/|/ˈziɹoʊ/}}",
+   "** {{audio|en|En-us-zero.ogg|a=GA}}",
+   "* {{IPA|en|/ˈzɪə.ɹəʉ/|a=AU}}",
+   "** {{audio|en|En-au-zero.ogg|a=AU}}"
+  ]
  },
  "easy": {
-  "ipa": "ˈiːzi",
+  "ipa": null,
   "cands": [
    "En-us-easy.ogg"
   ],
-  "azure": "0921536d568a.mp3"
+  "azure": "0921536d568a.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈiːzi/|[ˈɪi̯zɪi̯]|a=happy-tensing}}",
+   "** {{audio|en|En-uk-easy.ogg|a=RP}}",
+   "** {{audio|en|LL-Q1860 (eng)-Vealhurl-easy.wav|a=Southern England}}",
+   "** {{audio|en|En-us-easy.ogg|a=GA}}",
+   "** {{IPA|en|/ˈi.ze/|/ˈiː.ze/|a=Scotland,NI}}"
+  ]
  },
  "music": {
-  "ipa": "ˈmjuːzɪk",
+  "ipa": "ˈmju.zɪk",
   "cands": [
    "En-us-music.ogg"
   ],
-  "azure": "edab45554daa.mp3"
+  "azure": "edab45554daa.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈmjuːzɪk/|a=RP}}",
+   "* {{IPA|en|/ˈmjʉwzɪk/|a=SSB}}",
+   "** {{audio|en|En-uk-music.ogg|a=SSB}}",
+   "* {{IPA|en|/ˈmju.zɪk/|a=GA}}",
+   "** {{audio|en|En-us-music.ogg|a=GA}}",
+   "* {{IPA|en|/ˈmjʉːzɪk/|a=AU}}"
+  ]
  },
  "president": {
   "ipa": "ˈpɹɛz.ɪ.dənt",
   "cands": [
    "en-us-president.ogg"
   ],
-  "azure": "5d36d402c691.mp3"
+  "azure": "5d36d402c691.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈpɹɛz.ɪ.dənt/|a=RP,GA,CA}}",
+   "** {{audio|en|En-uk-the president.ogg|a=UK|text=the president}}",
+   "** {{audio|en|en-us-president.ogg|a=US}}",
+   "* {{IPA|en|/ˈpɹez.ɪ.dənt/|a=AU}}",
+   "* {{IPA|en|/ˈpɹe̝z.ɘ.dɘnt/|a=NZ}}"
+  ]
  },
  "lose": {
-  "ipa": "luːz",
+  "ipa": "luz",
   "cands": [
    "en-us-lose.ogg"
   ],
-  "azure": "51008c0790b1.mp3"
+  "azure": "51008c0790b1.mp3",
+  "pron": [
+   "** {{IPA|en|/luːz/|a=RP}}",
+   "*** {{audio|en|En-uk-to lose.ogg|a=London|text=to lose}}",
+   "** {{IPA|en|/luz/|a=GA,CA}}",
+   "*** {{audio|en|en-us-lose.ogg|a=California}}",
+   "** {{IPA|en|/lʉːz/|a=AU,NZ}}",
+   "* {{IPA|en|/lɒs/|a=Northumbria}}"
+  ]
  },
  "loose": {
-  "ipa": "luːs",
+  "ipa": "lus",
   "cands": [
    "en-us-loose.ogg"
   ],
-  "azure": "ba1ddf4e7bd1.mp3"
+  "azure": "ba1ddf4e7bd1.mp3",
+  "pron": [
+   "* {{IPA|en|/luːs/|a=RP,Wales}}",
+   "* {{IPA|en|/lʉws/|a=SSB}}",
+   "* {{IPA|en|/lus/|a=GA}}",
+   "** {{audio|en|en-us-loose.ogg|a=US}}",
+   "* {{IPA|en|/lʉːs/|a=AU,NZ}}",
+   "* {{IPA|en|/lʉs/|a=Scotland,Northern Ireland}}"
+  ]
  },
  "cousin": {
-  "ipa": "ˈkʌzn̩",
+  "ipa": "ˈkʌzn",
   "cands": [
    "En-us-cousin.ogg"
   ],
-  "azure": "5b2488394dd7.mp3"
+  "azure": "5b2488394dd7.mp3",
+  "pron": [
+   "** {{IPA|en|/ˈkʌzn̩/|a=RP}}",
+   "** {{IPA|en|/ˈkʌz(ə)n/|/ˈkʌzɪn/|a=GA}}",
+   "*** {{audio|en|En-us-cousin.ogg|a=California}}",
+   "** {{IPA|en|/ˈkɐzən/|a=AU,NZ}}",
+   "** {{IPA|en|/ˈkʊzn̩/|a=Northern England}}"
+  ]
  },
  "is": {
   "ipa": "ɪz",
   "cands": [
    "en-us-is.ogg"
   ],
-  "azure": "6eb70a8d90dd.mp3"
+  "azure": "6eb70a8d90dd.mp3",
+  "pron": [
+   "* {{IPA|en|/ɪz/|a=UK,US,CA,AusE}}",
+   "** {{audio|en|en-us-is.ogg|a=US}}",
+   "* {{IPA|en|/əz/|a=NZ}}",
+   "* {{IPA|en|/ɪz/|/ɪdʒ/<q:affricated>|a=North India}}",
+   "* {{IPA|en|/ɪs/|a=South India}}"
+  ]
  },
  "hold": {
   "ipa": "həʊld",
   "cands": [
    "en-us-hold.ogg"
   ],
-  "azure": "43474ca74ef0.mp3"
+  "azure": "43474ca74ef0.mp3",
+  "pron": [
+   "** {{enPR|hōld|a=RP}}, {{IPA|en|/həʊld/|[hɒʊɫd]}}",
+   "** {{IPA|en|/hɔwld/|[hɔw(ɫ)d]|/hɔld/|a=SSB|a3=doll-dole}}",
+   "** {{IPA|en|/hold/|[hoɫd]|a=Scotland}}",
+   "** {{IPA|en|/hould/|[houɫd]|a=Wales,non-toe-tow}}",
+   "** {{IPA|en|/haːd/|/haʊld/|a=Northumbrian}}",
+   "* {{enPR|hōld|a=GA,CA}}, {{IPA|en|/hoʊld/|[hoɫd]}}"
+  ]
  },
  "behind": {
-  "ipa": "bɪˈhaɪnd",
+  "ipa": "ˈbiˌhaɪnd",
   "cands": [
    "en-us-behind.ogg"
   ],
-  "azure": "a2dae4258df5.mp3"
+  "azure": "a2dae4258df5.mp3",
+  "pron": [
+   "** {{IPA|en|/bɪˈhaɪnd/|/bəˈhaɪnd/|a=RP}}",
+   "** {{IPA|en|/beˈhəɪn/|/beˈhoɪn/|/beˈhaɪn/|a=Local Dublin}}",
+   "** {{audio|en|En-uk-behind.ogg|a=UK}}",
+   "** {{IPA|en|/ˈbiˌhaɪnd/|/biˈhaɪnd/|/bɪˈhaɪnd/|/bəˈhaɪnd/|a=GA}}",
+   "** {{audio|en|en-us-behind.ogg|a=US}}"
+  ]
  },
  "who": {
-  "ipa": "huː",
+  "ipa": "hu",
   "cands": [
    "En-us-who.ogg"
   ],
-  "azure": "740f1bffa7c8.mp3"
+  "azure": "740f1bffa7c8.mp3",
+  "pron": [
+   "* {{IPA|en|/huː/|a=RP,Wales}}",
+   "* {{IPA|en|/hʉw/|a=SSB}}",
+   "** {{audio|en|LL-Q1860 (eng)-Back ache-who.wav|a=London}}",
+   "** {{audio|en|En-uk-who.ogg|a=London}}",
+   "* {{IPA|en|/hu/|a=GA,CA}}",
+   "** {{audio|en|En-us-who.ogg|a=California}}"
+  ]
  },
  "whole": {
-  "ipa": "həʊl",
+  "ipa": "hoʊl",
   "cands": [
    "En-us-whole.ogg"
   ],
-  "azure": "12d08d01c2cf.mp3"
+  "azure": "12d08d01c2cf.mp3",
+  "pron": [
+   "* {{IPA|en|/həʊl/|[hɜʊ̯ɫ]|[hɒʊ̯ɫ]|[-ɫ̩]|a=RP}}",
+   "* {{IPA|en|/hɔl/|a=SSB}}",
+   "* {{IPA|en|/hoʊl/|[hoʊ̯ɫ]|[hoːɫ]|[-ɫ̩]|a=GA,CA}}",
+   "* {{audio|en|En-us-whole.ogg|a=GA}}",
+   "* {{IPA|en|/hɔːl/|/hwɔːl/|a=Early Modern|q2=rare}}<ref name=\"Dobson\"/>"
+  ]
  },
  "hungry": {
   "ipa": "ˈhʌŋ.ɡɹi",
   "cands": [
    "en-us-hungry.ogg"
   ],
-  "azure": "8bd9eceef23e.mp3"
+  "azure": "8bd9eceef23e.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈhʌŋ.ɡɹi/|a=RP,US}}",
+   "** {{audio|en|en-us-hungry.ogg|a=US}}",
+   "* {{IPA|en|/ˈhʊŋɡɹi/|a=Northern England}}",
+   "* {{IPA|en|/ˈhʌŋɡɾe/|a=Scotland}}",
+   "* {{IPA|en|/ˈhʌŋɡɾi/|a=Wales}}"
+  ]
  },
  "hotel": {
-  "ipa": "həʊˈtɛl",
+  "ipa": null,
   "cands": [],
   "azure": "79a66157b224.mp3",
-  "native_done": true
+  "native_done": true,
+  "pron": [
+   "** {{IPA|en|a=RP|/həʊˈtɛl/|/əʊˈtɛl/}}",
+   "** {{IPA|en|/hɒˈtɛl/|a=Northumbria}}",
+   "* {{audio|en|en-us-hotel.ogg|IPA=/hoʊˈtɛl/|3={{a|en|GA}}}}",
+   "* {{IPA|en|a=Southern US|/ˈhoʊ.tɛl/}}",
+   "* {{IPA|en|a=Canada|/hoːˈtɛl/}}",
+   "* {{IPA|en|a=North India|/ˈhoː.ʈəl/|/hoːˈʈɛːl/|/hoːˈʈeːl/}}"
+  ]
  },
  "hour": {
   "ipa": "aʊə",
   "cands": [
-   "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-hour.wav",
-   "En-us-hour.ogg"
+   "En-us-hour.ogg",
+   "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-hour.wav"
   ],
-  "azure": "c2a4c4ea4493.mp3"
+  "azure": "c2a4c4ea4493.mp3",
+  "pron": [
+   "** {{enPR|owʹər|a=RP}}, {{IPA|en|/aʊə/}}",
+   "*** {{audio|en|En-uk-an hour.ogg|a=RP|text=an hour}}",
+   "*** {{IPA|en|/aː(ɹ)/|a=triphthong smoothing}}",
+   "** {{IPA|en|/uːɐ/|a=Northumbrian}}",
+   "* {{enPR|owr|a=Canada,US}}, {{IPA|en|/aʊɚ/}}",
+   "** {{audio|en|LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-hour.wav|a=GA}}"
+  ]
  },
  "honest": {
-  "ipa": "ˈɒn.ɪst",
+  "ipa": "ˈɑ.nɪst",
   "cands": [
    "En-us-honest.ogg"
   ],
-  "azure": "4ff05f7cc1bf.mp3"
+  "azure": "4ff05f7cc1bf.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈɒn.ɪst/|a=RP}}",
+   "** {{IPA|en|/ˈɔː.nɪst/|a=RP dated}}",
+   "* {{IPA|en|/ˈɑ.nɪst/|/ˈɑ.nəst/|a=GA,Atlantic Canada}}",
+   "** {{audio|en|En-us-honest.ogg|a=US}}",
+   "* {{IPA|en|/ˈɒn.ɪst/|a=CA,dialects of the US}}",
+   "* {{IPA|en|/ˈɔn.ɪst/|/ˈɔn.əst/|a=AU}}"
+  ]
  },
  "walked": {
-  "ipa": "wɔːkt",
+  "ipa": "wɔkt",
   "cands": [
    "en-us-walked.ogg"
   ],
-  "azure": "a1ce070a7ae5.mp3"
+  "azure": "a1ce070a7ae5.mp3",
+  "pron": [
+   "** {{enPR|wôkt|a=RP}}, {{IPA|en|/wɔːkt/}}",
+   "** {{IPA|en|/waːkt/|a=Northumbria}}",
+   "* {{IPA|en|/wɔkt/|a=GA}}",
+   "* {{IPA|en|/wɑkt/|a=cot-caught}}",
+   "* {{audio|en|en-us-walked.ogg|a=US}}"
+  ]
  },
  "wanted": {
-  "ipa": "ˈwɒn.tɪd",
+  "ipa": "ˈwɑn.tɪd",
   "cands": [
    "en-us-wanted.ogg"
   ],
-  "azure": "ed9993fe3132.mp3"
+  "azure": "ed9993fe3132.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈwɒn.tɪd/|a=UK}}",
+   "* {{audio|en|en-gb-wanted.ogg|a=UK}}",
+   "* {{IPA|en|/ˈwɑn.tɪd/|/ˈwɑ.nɪd/<a:in fast speech>|a=US}}",
+   "* {{audio|en|en-us-wanted.ogg|a=US}}"
+  ]
  },
  "called": {
-  "ipa": "kɔːld",
+  "ipa": "kɔld",
   "cands": [
    "en-us-called.ogg"
   ],
-  "azure": "210ba04be988.mp3"
+  "azure": "210ba04be988.mp3",
+  "pron": [
+   "** {{IPA|en|/kɔːld/|[kʰoɫd]|a=RP}}",
+   "** {{IPA|en|/qʰud/|a=MLE}}",
+   "** {{IPA|en|/qʰɔwd/|a=SSBE}}",
+   "** {{IPA|en|/kaːld/|a=Northumbrian}}",
+   "** {{IPA|en|/kɔld/|[kʰɔɫd]|a=Scotland}}",
+   "** {{IPA|en|/kɔld/|[kʰɔɫd]|a=GA}}"
+  ]
  },
  "laughed": {
   "ipa": "læft",
   "cands": [
    "en-us-laughed.ogg"
   ],
-  "azure": "7673530792e8.mp3"
+  "azure": "7673530792e8.mp3",
+  "pron": [
+   "* {{IPA|en|/læft/|a=GenAm}}",
+   "* {{IPA|en|/lɑːft/|a=RP}}",
+   "* {{audio|en|en-us-laughed.ogg|a=US}}"
+  ]
  },
  "needed": {
-  "ipa": "ˈniː.dɪd",
+  "ipa": "ˈni.dɪd",
   "cands": [
    "En-us-needed.ogg"
   ],
-  "azure": "2effdddcb16d.mp3"
+  "azure": "2effdddcb16d.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈniː.dɪd/|a=RP}}",
+   "* {{IPA|en|/ˈni.dɪd/|a=GA}}",
+   "* {{audio|en|En-us-needed.ogg|a=GA}}"
+  ]
  },
  "washed": {
-  "ipa": "wɒʃt",
+  "ipa": "wɑʃt",
   "cands": [
    "en-us-washed.ogg"
   ],
-  "azure": "368fd6c0f46a.mp3"
+  "azure": "368fd6c0f46a.mp3",
+  "pron": [
+   "* {{IPA|en|/wɒʃt/|a=RP}}",
+   "** {{IPA|en|/wɑʃt/|a=GA}}",
+   "** {{IPA|en|/wɔʃt/|/wɔɹʃt/<q:r-insertion>|a=regional}}",
+   "* {{audio|en|en-gb-washed.ogg|a=UK}}",
+   "* {{audio|en|en-us-washed.ogg|a=US}}"
+  ]
  },
  "stopped": {
-  "ipa": "stɒpt",
+  "ipa": "stɑpt",
   "cands": [
    "en-us-stopped.ogg"
   ],
-  "azure": "7028cd4b8882.mp3"
+  "azure": "7028cd4b8882.mp3",
+  "pron": [
+   "* {{IPA|en|/stɒpt/|a=RP}}",
+   "* {{IPA|en|/stɔpt/|a=SSB,AU,Scotland}}",
+   "* {{IPA|en|/stɑpt/|a=GA}}",
+   "** {{audio|en|en-us-stopped.ogg|a=US}}",
+   "* {{IPA|en|/stɒpt/|a=CA}}",
+   "* {{IPA|en|/stɒpt/|[stɔ̟pt]|a=NZ}}"
+  ]
  },
  "played": {
   "ipa": "pleɪd",
   "cands": [
    "en-us-played.ogg"
   ],
-  "azure": "ad1b7af86657.mp3"
+  "azure": "ad1b7af86657.mp3",
+  "pron": [
+   "* {{IPA|en|/pleɪd/}}",
+   "* {{audio|en|en-us-played.ogg|a=US}}"
+  ]
  },
  "finished": {
   "ipa": "ˈfɪnɪʃt",
   "cands": [
    "en-us-finished.ogg"
   ],
-  "azure": "300a2c4fe573.mp3"
+  "azure": "300a2c4fe573.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈfɪnɪʃt/}}",
+   "* {{audio|en|en-us-finished.ogg|a=US}}"
+  ]
  },
  "decided": {
-  "ipa": "dɪˈsaɪ̯.dɪd",
+  "ipa": null,
   "cands": [
    "en-us-decided.ogg"
   ],
-  "azure": "0e3f97e4c934.mp3"
+  "azure": "0e3f97e4c934.mp3",
+  "pron": [
+   "* {{IPA|en|/dɪˈsaɪ̯.dɪd/|/diˈsaɪ̯.dɪd/|a=non-weak vowel}}",
+   "** {{audio|en|en-us-decided.ogg|a=US}}",
+   "*** {{IPA|en|/dəˈsaɪ.dəd/|a=weak vowel}}"
+  ]
  },
  "debt": {
   "ipa": "ˈdɛt",
   "cands": [
    "en-us-debt.ogg"
   ],
-  "azure": "b21a44f56e2b.mp3"
+  "azure": "b21a44f56e2b.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈdɛt/|[ˈdɛt]|a=RP,GA}}",
+   "** {{audio|en|en-us-debt.ogg|a=US}}"
+  ]
  },
  "doubt": {
   "ipa": "daʊt",
@@ -773,78 +1531,154 @@
    "En-us-doubt.ogg",
    "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-doubt.wav"
   ],
-  "azure": "d14464222ac5.mp3"
+  "azure": "d14464222ac5.mp3",
+  "pron": [
+   "* {{enPR|dout|a=RP,GA}}, {{IPA|en|/daʊt/}}",
+   "* {{audio|en|En-us-doubt.ogg|a=GA}}",
+   "* {{audio|en|LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-doubt.wav|a=GA}}",
+   "* {{IPA|en|/dʌʊt/|a=Canada}}"
+  ]
  },
  "salmon": {
   "ipa": "ˈsæmən",
   "cands": [
    "En-us-salmon.ogg"
   ],
-  "azure": "aab3a02c752a.mp3"
+  "azure": "aab3a02c752a.mp3",
+  "pron": [
+   "** {{IPA|en|/ˈsæmən/|a=RP}}",
+   "** {{IPA|en|/ˈsæmən/|[ˈsɛəmən]|a=GA|q2=æ-tensing}}",
+   "*** {{audio|en|En-us-salmon.ogg|a=California}}",
+   "** {{IPA|en|/ˈsæmən/|a=AU}}",
+   "* {{IPA|en|/ˈsælmən/|a=Southern US,sometimes}}",
+   "* {{IPA|en|/ˈsɑmən/|a=Canada}}"
+  ]
  },
  "island": {
   "ipa": "ˈaɪ.lənd",
   "cands": [
    "En-us-island.ogg"
   ],
-  "azure": "f849ce497400.mp3"
+  "azure": "f849ce497400.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈaɪ.lənd/}}",
+   "* {{audio|en|En-uk-island.ogg|a=RP}}",
+   "* {{audio|en|En-us-island.ogg|a=GA}}{{audio|en|LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-island.wav|-}}"
+  ]
  },
  "receipt": {
-  "ipa": "ɹɪˈsiːt",
+  "ipa": "ɹɪˈsit",
   "cands": [
-   "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-receipt.wav",
-   "en-us-receipt.ogg"
+   "en-us-receipt.ogg",
+   "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-receipt.wav"
   ],
-  "azure": "cb5bdcddfed5.mp3"
+  "azure": "cb5bdcddfed5.mp3",
+  "pron": [
+   "* {{IPA|en|/ɹɪˈsiːt/|a=RP}}",
+   "* {{IPA|en|/ɹɪˈsit/|a=GA,CA}}",
+   "* {{audio|en|LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-receipt.wav|a=GA}}",
+   "* {{audio|en|en-us-receipt.ogg|a=US}}",
+   "* {{IPA|en|/ɹɪˈsiːt/|[ɹɪˈsɪit]|[ɹɪˈsɪ̈it]|a=AU}}",
+   "* {{IPA|en|/ɹəˈsiːt/|a=NZ}}"
+  ]
  },
  "knife": {
   "ipa": "ˈnaɪ̯f",
   "cands": [
    "En-us-knife.ogg"
   ],
-  "azure": "021e68524151.mp3"
+  "azure": "021e68524151.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈnaɪ̯f/|a=RP,GA}}",
+   "** {{audio|en|En-uk-a knife.ogg|a=UK}}",
+   "** {{audio|en|En-us-knife.ogg|a=US}}",
+   "* {{IPA|en|/ˈnɐɪ̯f/|/ˈnɜɪ̯f/|/ˈnʌɪ̯f/|/ˈnəɪ̯f/|a=CA,Canadian raising}}",
+   "* {{IPA|en|/ˈnɑɪ̯f/|/ˈnɒ̈ɪ̯f/|a=AU,NZ}}",
+   "* {{IPA|en|/ˈnaːf/|a=[[w:Southern accent (United States)|Inland Southern US]],ZA,[[w:Monophthongization|/aɪ̯/-ungliding]]}}"
+  ]
  },
  "know": {
-  "ipa": "nəʊ",
+  "ipa": "noʊ",
   "cands": [
    "en-us-know.ogg"
   ],
-  "azure": "c0453224aa3b.mp3"
+  "azure": "c0453224aa3b.mp3",
+  "pron": [
+   "** {{IPA|en|/nəʊ/|a=RP}}",
+   "** {{audio|en|En-uk-to know.ogg|a=UK|text=to know}}",
+   "** {{IPA|en|/no/|a=Scotland}}",
+   "** {{IPA|en|/nou/|a=Wales,non-toe-tow}}",
+   "** {{IPA|en|/naː/|a=Northumbria}}",
+   "* {{enPR|nō|a=GA}}, {{IPA|en|/noʊ/}}"
+  ]
  },
  "listen": {
   "ipa": "ˈlɪsən",
   "cands": [
    "en-us-listen.ogg"
   ],
-  "azure": "274d6a1874a8.mp3"
+  "azure": "274d6a1874a8.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈlɪsən/|[ˈlɪsən]|~|[ˈlɪsn̩]}}",
+   "** {{audio|en|en-uk-to listen.ogg|a=UK}}",
+   "** {{audio|en|en-us-listen.ogg|a=US}}",
+   "** {{audio|en|en-au-listen.ogg|a=AU}}"
+  ]
  },
  "castle": {
   "ipa": "ˈkɑːsəl",
   "cands": [
    "En-us-castle.ogg"
   ],
-  "azure": "88241da828f4.mp3"
+  "azure": "88241da828f4.mp3",
+  "pron": [
+   "* {{enPR|käs'(ə)l|a=RP}}, {{IPA|en|/ˈkɑːsəl/|/kɑːsl̩/}}",
+   "* {{enPR|kăs'(ə)l|a=US,Canada,Northern England,Victoria}}, {{IPA|en|/ˈkæsəl/|/kæsl̩/}}",
+   "** {{audio|en|En-us-castle.ogg|a=US}}",
+   "* {{audio|en|En-au-castle.ogg|a=AU}}"
+  ]
  },
  "walk": {
-  "ipa": "wɔːk",
+  "ipa": "wɔk",
   "cands": [
    "en-us-walk.ogg"
   ],
-  "azure": "431212339ecf.mp3"
+  "azure": "431212339ecf.mp3",
+  "pron": [
+   "**  {{IPA|en|/wɔːk/|a=RP}}",
+   "** {{IPA|en|/woːk/|a=SSBE}}",
+   "*** {{audio|en|en-uk-walk.ogg|a=SSB}}",
+   "** {{IPA|en|/waːk/|a=Northumbria}}",
+   "**  {{IPA|en|/wɔk/|a=Scotland}}",
+   "** {{enPR|wôk|a=non-cot-caught}}, {{IPA|en|/wɔk/}}"
+  ]
  },
  "subtle": {
-  "ipa": "ˈsʌtl̩",
+  "ipa": "ˈsʌtəl",
   "cands": [
    "En-us-subtle.ogg"
   ],
-  "azure": "672d27d1068e.mp3"
+  "azure": "672d27d1068e.mp3",
+  "pron": [
+   "* {{enPR|sŭt'l|a=RP}}, {{IPA|en|/ˈsʌtl̩/}}",
+   "* {{IPA|en|/ˈsʌtəl/|[ˈsʌɾɫ̩]|a=GA}}",
+   "* {{audio|en|En-us-subtle.ogg|a=GA|IPA=[ˈsʌɾɫ̩]}}{{audio|en|LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-subtle.wav|-}}"
+  ]
  },
  "foreign": {
-  "ipa": "ˈfɒɹɪn",
+  "ipa": "ˈfɔɹɪn",
   "cands": [
    "En-us-foreign.ogg"
   ],
-  "azure": "132954ce4336.mp3"
+  "azure": "132954ce4336.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈfɒɹɪn/|/ˈfɒɹən/|a=RP}}",
+   "** {{audio|en|En-uk-foreign.ogg|a=UK}}",
+   "* {{IPA|en|/ˈfɔɹɪn/|/ˈfɔɹən/|/ˈfɑɹɪn/|a=GenAm}}",
+   "** {{audio|en|En-us-foreign.ogg|a=US}}",
+   "* {{IPA|en|/ˈfɑɹɪn/|a=NYC,Baltimore,Philadelphia}}",
+   "** {{audio|en|LL-Q1860 (eng)-Byrhtnoð-foreign.wav|a=Baltimore}}"
+  ]
  },
  "Wednesday": {
   "ipa": "ˈwɛnz.deɪ",
@@ -852,27 +1686,53 @@
    "en-us-Wednesday.ogg",
    "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-Wednesday.wav"
   ],
-  "azure": "4ac2a053ca27.mp3"
+  "azure": "4ac2a053ca27.mp3",
+  "pron": [
+   "** {{IPA|en|/ˈwɛnz.deɪ/|/-di/|/ˈwɛdn̩z.deɪ/|a=RP|q3=dated}}",
+   "*** {{audio|en|En-uk-Wednesday.ogg|a=UK}}",
+   "** {{IPA|en|/ˈwɛdⁿnz.deɪ/|/-də/|a=Northumbria,Geordie}}",
+   "** {{IPA|en|/ˈwɛ(ʔə)nzde/|a=Scotland}}",
+   "* {{IPA|en|/ˈwɛnz.deɪ/|/-di/|a=GA}}",
+   "** {{audio|en|en-us-Wednesday.ogg|a=US}}"
+  ]
  },
  "photograph": {
-  "ipa": "ˈfəʊ.təˌɡɹɑːf",
+  "ipa": "ˈfoʊ.təˌɡɹæf",
   "cands": [
    "en-us-photograph.ogg"
   ],
-  "azure": "c92784df1ebe.mp3"
+  "azure": "c92784df1ebe.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈfəʊ.təˌɡɹɑːf/|[ˈfəʊ̯.tʰə̥ˌɡɹ̠ɑːf]|a=RP}}",
+   "* {{IPA|en|/ˈfoʊ.təˌɡɹæf/|[ˈfoʊ̯.ɾəˌɡɹ̠æf]|a=GA}}",
+   "* {{audio|en|en-us-photograph.ogg|a=US}}"
+  ]
  },
  "photography": {
-  "ipa": "fəˈtɒɡ.ɹə.fi",
+  "ipa": "fəˈtɑ.ɡɹə.fi",
   "cands": [
    "En-us-photography.ogg"
   ],
-  "azure": "b9856400b50e.mp3"
+  "azure": "b9856400b50e.mp3",
+  "pron": [
+   "* {{IPA|en|/fəˈtɒɡ.ɹə.fi/|aa=RP}}",
+   "* {{IPA|en|/fəˈtɑ.ɡɹə.fi/|aa=GA,Atlantic Canada}}",
+   "** {{audio|en|En-us-photography.ogg|a=California}}",
+   "* {{IPA|en|/fəˈtɒɡ.ɹə.fi/|aa=CA,Boston,Maine}}",
+   "* {{IPA|en|/fəˈtɔɡ.ɹə.fi/|aa=AU}}",
+   "* {{IPA|en|[fəˈtɔ̟ɡ.ɹə.fi]|aa=NZ}}"
+  ]
  },
  "photographer": {
-  "ipa": "fəˈtɒɡ.ɹə.fə",
+  "ipa": "fəˈtɑ.ɡɹə.fɚ",
   "cands": [],
   "azure": "793e504cbaf3.mp3",
-  "native_done": true
+  "native_done": true,
+  "pron": [
+   "* {{IPA|en|/fəˈtɒɡ.ɹə.fə/|a=RP}}",
+   "** {{audio|en|LL-Q1860 (eng)-Vealhurl-photographer.wav|a=Southern England}}",
+   "* {{IPA|en|/fəˈtɑ.ɡɹə.fɚ/|a=GA}}"
+  ]
  },
  "a record": {
   "ipa": "ə ˈɹɛkɚd",
@@ -899,218 +1759,445 @@
   "native_done": true
  },
  "economy": {
-  "ipa": "ɪˈkɒ.nə.mi",
+  "ipa": "iˈkɑ.nə.mi",
   "cands": [
    "en-us-economy.ogg"
   ],
-  "azure": "56caa6ce3d13.mp3"
+  "azure": "56caa6ce3d13.mp3",
+  "pron": [
+   "* {{IPA|en|/ɪˈkɒ.nə.mi/|/iːˈkɒ.nə.mi/|a=RP}}",
+   "* {{enPR|ĭkŏʹnəmē|əkŏʹnəmē|a=GA,dialects of Canada}} {{IPA|en|/iˈkɑ.nə.mi/|/ɪˈkɑ.nə.mi/|/əˈkɑ.nə.mi/}}",
+   "** {{audio|en|en-us-economy.ogg|a=US}}",
+   "* {{IPA|en|/ɪˈkɒn.ə.mi/|/iˈkɒn.ə.mi/|a=CA,dialects of the US}}",
+   "* {{IPA|en|/ɪˈkɔn.ə.mi/|a=AU}}",
+   "* {{IPA|en|/əˈkɒn.ə.mi/|[əˈkɔ̟n.ə.mi]|a=NZ}}"
+  ]
  },
  "economic": {
-  "ipa": "ˌiːkəˈnɒmɪk",
+  "ipa": "ˌɛkəˈnɑmɪk",
   "cands": [
    "En-us-economic.ogg"
   ],
-  "azure": "cf401caadcf4.mp3"
+  "azure": "cf401caadcf4.mp3",
+  "pron": [
+   "* {{IPA|en|/ˌiːkəˈnɒmɪk/|/ˌɛ-/|a=RP}}",
+   "* {{audio|en|LL-Q1860 (eng)-Vealhurl-economic.wav|a=Southern England}}",
+   "* {{IPA|en|/ˌɛkəˈnɑmɪk/|/ˌi-/|a=GA,Canadian dialects}}",
+   "* {{audio|en|En-us-economic.ogg|a=GA}}",
+   "* {{IPA|en|/ˌikəˈnɑmɪk/|a=CA}}",
+   "* {{audio|en|LL-Q1860 (eng)-PerfectSoundWhatever-economic.wav|a=Ontario}}"
+  ]
  },
  "determine": {
-  "ipa": "dɪˈtɜː.mɪn",
+  "ipa": null,
   "cands": [
    "en-us-determine.ogg"
   ],
-  "azure": "ca13570bc38d.mp3"
+  "azure": "ca13570bc38d.mp3",
+  "pron": [
+   "* {{IPA|en|/dɪˈtɜː(ɹ).mɪn/|a=UK}}",
+   "** {{audio|en|en-uk-determine.ogg|a=UK}}",
+   "* {{IPA|en|/dɪˈtɝmɪn/|a=North America}}",
+   "** {{audio|en|en-us-determine.ogg|a=US}}",
+   "** {{audio|en|en-ca-determine.ogg|a=CA}}",
+   "* {{IPA|en|/ˌdɛ.təɹˈmɪn/|/dɛˈtəɹ.mɪn/|a=Philippine}}"
+  ]
  },
  "analysis": {
   "ipa": "əˈnælɪsɪs",
   "cands": [
    "en-us-analysis.ogg"
   ],
-  "azure": "77f6a02d3663.mp3"
+  "azure": "77f6a02d3663.mp3",
+  "pron": [
+   "* {{IPA|en|/əˈnælɪsɪs/|a=RP}}",
+   "* {{IPA|en|/əˈnaləsɪs/|/əˈnalɪsɪs/|a=SSB}}",
+   "* {{IPA|en|/əˈnælɪsɪs/|/əˈnæləsɪs/|a=GA,CA}}",
+   "** {{audio|en|en-us-analysis.ogg|a=US}}",
+   "* {{IPA|en|/əˈnæləsɪs/|a=AU}}",
+   "* {{IPA|en|/əˈnɛləsəs/|a=NZ}}"
+  ]
  },
  "Canada": {
   "ipa": "ˈkænədə",
   "cands": [
    "En-us-Canada.ogg"
   ],
-  "azure": "f242f3e7b596.mp3"
+  "azure": "f242f3e7b596.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈkænədə/|a=Canada,RP,US,AU}}",
+   "** {{audio|en|En-ca-Canada.ogg|a=CA}}",
+   "** {{audio|en|En-us-Canada.ogg|a=GA}}",
+   "* {{IPA|en|/ˈkanədə/|a=SSB,Northern England,Scotland,Wales}}",
+   "** {{audio|en|LL-Q1860 (eng)-Soundguys-Canada.wav|a=SSB}}",
+   "* {{IPA|en|/ˈkɛnədə/|a=NZ}}"
+  ]
  },
  "Canadian": {
   "ipa": "kəˈneɪ.di.ən",
   "cands": [],
   "azure": "46ed921598d6.mp3",
-  "native_done": true
+  "native_done": true,
+  "pron": [
+   "* {{IPA|en|/kəˈneɪ.di.ən/|[kʰəˈneɪ.ɾi.ən]|a=GA,Canada}}",
+   "** {{audio|en|en-ca-Canadian.oga|a=CA}}",
+   "* {{IPA|en|/kəˈneɪ.di.ən/|a=RP}}",
+   "* {{IPA|en|/kəˈnɛjdɪjən/|a=SSB}}",
+   "* {{IPA|en|/kəˈnæɪ.di.ən/|a=AU,NZ}}",
+   "* {{IPA|en|/kəˈne.de.ən/|/-dɪ-/|/-di-/|a=Scotland}}"
+  ]
  },
  "water": {
-  "ipa": "ˈwɔː.tə",
+  "ipa": null,
   "cands": [
-   "LL-Q1860 (eng)-Nail123Real-water.wav",
-   "En-us-water.ogg"
+   "En-us-water.ogg",
+   "LL-Q1860 (eng)-Nail123Real-water.wav"
   ],
-  "azure": "6a56ca95dafa.mp3"
+  "azure": "6a56ca95dafa.mp3",
+  "pron": [
+   "** {{IPA|en|/ˈwɔː.tə/|[ˈwo̞ː.tʰə]|a=RP}}",
+   "*** {{audio|en|En-uk-water.ogg|a=RP}}",
+   "*** {{audio|en|LL-Q1860 (eng)-Back ache-water.wav|a=UK}}",
+   "*** {{IPA|en|/ˈwa.tɐ/|a=Northumbria}}",
+   "*** {{IPA|en|/ˈwa.tə/|a=Yorkshire}}",
+   "** {{IPA|en|/ˈwɔ.tɚ/|[ˈwɔ.ɾɚ]|a=non-cot-caught}}"
+  ]
  },
  "better": {
-  "ipa": "ˈbɛt.ə",
+  "ipa": "ˈbɛɾ.ɚ",
   "cands": [
    "en-us-better.ogg"
   ],
-  "azure": "2c20d61f0bdc.mp3"
+  "azure": "2c20d61f0bdc.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈbɛt.ə/|a=non-rhotic}}",
+   "** {{IPA|en|[ˈbɛtʰ.ə]|a=RP}}",
+   "** {{IPA|en|[ˈbeɾ.ə]|a=AU}}",
+   "** {{IPA|en|[ˈbeɾ.ɐ]|a=NZ}}",
+   "** {{IPA|en|[ˈbɛʔ.ə]|a=UK,t-glottalisation}}",
+   "** {{IPA|en|[ˈbɛʔ.ɐ]|a=Dublin}}"
+  ]
  },
  "little": {
   "ipa": "ˈlɪ.tl̩",
   "cands": [
-   "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-little.wav",
-   "en-us-little.ogg"
+   "en-us-little.ogg",
+   "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-little.wav"
   ],
-  "azure": "dd03c04352bd.mp3"
+  "azure": "dd03c04352bd.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈlɪ.tl̩/}}",
+   "** {{audio|en|En-uk-little.ogg|a=UK|IPA=[ˈlɪ.tʰɫ̩]}}",
+   "** {{audio|en|LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-little.wav|a=GA}}",
+   "** {{audio|en|en-us-little.ogg|a=US|IPA=[ˈɫɪ.ɾɫ̩]}}",
+   "* {{IPA|en|[ˈlɪ.ɾɫ̩]|a=AU}}",
+   "* {{IPA|en|/ˈlɘ.tl̩/|a=NZ}}"
+  ]
  },
  "city": {
-  "ipa": "ˈsɪti",
+  "ipa": "ˈsɪt.i/ [ˈsɪɾ.i",
   "cands": [
    "en-us-city.ogg"
   ],
-  "azure": "6880ea3c2454.mp3"
+  "azure": "6880ea3c2454.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈsɪti/}}",
+   "** {{IPA|en|[ˈsɪtʰiː]|a=RP}}",
+   "** {{IPA|en|[ˈsɪtʰɪj]|[ˈsɪʔɪj]|a=SSB}}",
+   "*** {{audio|en|En-uk-city.ogg|a=UK}}",
+   "** {{IPA|en|/sɪtɪ/|a=Northern England,Conservative RP}}",
+   "** {{IPA|en|/ˈsɪt.i/ [ˈsɪɾ.i]|a=US}}"
+  ]
  },
  "party": {
-  "ipa": "ˈpɑːti",
+  "ipa": "ˈpɑɹti",
   "cands": [
    "en-us-party.ogg"
   ],
-  "azure": "b88d5661cac5.mp3"
+  "azure": "b88d5661cac5.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈpɑːti/|a=RP}}",
+   "** {{audio|en|en-gb-party.ogg|a={{w|Received Pronunciation|Hampshire}}}}",
+   "* {{IPA|en|/ˈpɑɹti/|[ˈpʰɑɚ̯ɾi]|a=GA,Canada}}",
+   "** {{audio|en|en-us-party.ogg|a=California}}",
+   "** {{audio|en|en-ca-party.ogg|a=Quebec}}",
+   "* {{IPA|en|/ˈpɐːti/|[ˈpʰɐːɾi]|a=AU,NZ}}"
+  ]
  },
  "button": {
   "ipa": "ˈbʌt.ən",
   "cands": [
    "En-us-button.ogg"
   ],
-  "azure": "b0c274f34b26.mp3"
+  "azure": "b0c274f34b26.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈbʌt.ən/|[ˈbʌtʰ.ən]|~|[ˈbʌtʰ.n̩]|[ˈbʌt̚.n̩]|a=RP,Southern England,GA}}",
+   "** {{audio|en|En-us-button.ogg|a=US}}",
+   "*** {{IPA|en|/ˈbʌʔ.ən/|~|[ˈbʌʔ.n̩]|a=t-glottalization}}",
+   "* {{IPA|en|/ˈbɐt.ən/|[ˈbɐtʰ.ən]|a=AU,NZ,ZA}}",
+   "* {{IPA|en|/ˈbʊt.ən/|a=Northern England}}",
+   "* {{IPA|en|/ˈbɐt.on/|a=Philippines}}"
+  ]
  },
  "red": {
   "ipa": "ɹɛd",
   "cands": [
    "en-us-red.ogg"
   ],
-  "azure": "e1bf261e3516.mp3"
+  "azure": "e1bf261e3516.mp3",
+  "pron": [
+   "* {{enPR|rĕd|a=RP,GA,CA}}, {{IPA|en|/ɹɛd/|[ɻʷɛˑd̥]}}",
+   "** {{audio|en|En-uk-red.ogg|a=RP}}",
+   "** {{audio|en|en-us-red.ogg|a=US}}",
+   "* {{IPA|en|/ɹed/|a=AU,NZ}}",
+   "* {{IPA|en|/ɾɛd/|a=Scotland,Wales}}"
+  ]
  },
  "girl": {
-  "ipa": "ˈɡɜːl",
+  "ipa": "ˈɡɜɹl",
   "cands": [
    "en-us-girl.ogg"
   ],
-  "azure": "a0c41db29c9f.mp3"
+  "azure": "a0c41db29c9f.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈɡɜːl/|/ˈɡɛəl/<q:obsolete>|/ˈɡɪəl/|a=RP}}<ref>{{R:Jespersen:1909-1949|I|12.63|351}}</ref>",
+   "** {{audio|en|LL-Q1860 (eng)-Vealhurl-girl.wav|a=Southern England}}",
+   "* {{IPA|en|/ˈɡɜɹl/|[ˈɡɝəɫ]|a=GA}}",
+   "** {{audio|en|en-us-girl.ogg|a=US}}",
+   "* {{IPA|en|/ˈɡøːl/|[ˈɡʏw]|a=NZ}}",
+   "* {{IPA|en|/ˈɡɪɾəl/|[ˈɡɪɾəɫ]|a=Scotland}}"
+  ]
  },
  "mirror": {
-  "ipa": "ˈmɪɹə",
+  "ipa": "ˈmiɹɚ",
   "cands": [
    "En-us-mirror.ogg"
   ],
-  "azure": "2af32abb7394.mp3"
+  "azure": "2af32abb7394.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈmɪɹə/|a=RP,AU}}",
+   "** {{audio|en|En-uk-mirror.ogg|a=RP}}",
+   "* {{IPA|en|/ˈmiɹɚ/|/ˈmɪɹ.ɚ/|/ˈmi.ɚ/|/ˈmɪɹ/|a=GA}}",
+   "* {{audio|en|En-us-mirror.ogg|a=California}}",
+   "* {{IPA|en|/ˈmɪɹəɹ/|/ˈmɜɹ/|a=IE}}",
+   "* {{IPA|en|/ˈməɹə/|a=NZ}}"
+  ]
  },
  "rural": {
-  "ipa": "ˈɹʊəɹəl",
+  "ipa": "ˈɹʊɹəl",
   "cands": [],
   "azure": "8b4fa26973a3.mp3",
-  "native_done": true
+  "native_done": true,
+  "pron": [
+   "* {{IPA|en|/ˈɹʊəɹəl/|/ˈɹɔːɹəl/|a=RP}}",
+   "* {{IPA|en|/ˈɹɵːɹəl/|/ˈɹoːɹəl/|a=SSB}}",
+   "** {{audio|en|LL-Q1860 (eng)-Back ache-Rural.wav|a=UK|IPA=/ˈɹɵːɹəl/}}",
+   "* {{IPA|en|/ˈɹʊɹəl/|/ˈɹɝəl/|a=GA}}",
+   "* {{IPA|en|/ˈɾʉɾəl/|[ˈɾʉːɾəl]|a=Scotland}}",
+   "* {{IPA|en|/ˈɹuːɹəl/|a=Ireland}}"
+  ]
  },
  "squirrel": {
-  "ipa": "ˈskwɪ.ɹl",
+  "ipa": "ˈskwɝl",
   "cands": [],
   "azure": "b397ebcd7185.mp3",
-  "native_done": true
+  "native_done": true,
+  "pron": [
+   "** {{IPA|en|/ˈskwɪ.ɹ(ə)l/|a=RP,Aus}}",
+   "*** {{audio|en|LL-Q1860 (eng)-Pvanp7-squirrel.wav|a=UK}}",
+   "** {{IPA|en|/ˈskwɪ.ɾ(ə)l/|a=Scotland,Wales}}",
+   "** {{IPA|en|/ˈskwɪ.ɹəl/|a=New England,very dated}}",
+   "** {{IPA|en|/ˈskwɪrᵻl/|a=Indic}}",
+   "** {{IPA|en|/ˈskwɝ(ə)l/|a=Canada,US}}"
+  ]
  },
  "colonel": {
-  "ipa": "ˈkɜːnəl",
+  "ipa": "ˈkɝnəl",
   "cands": [
    "en-us-colonel.ogg",
    "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-colonel.wav"
   ],
-  "azure": "9d11e2e361de.mp3"
+  "azure": "9d11e2e361de.mp3",
+  "pron": [
+   "** {{IPA|en|/ˈkɜːnəl/|[ˈkɜːnl̩]|~|[ˈkəː.nl̩]|a=RP}}",
+   "** {{IPA|en|/ˈkəːnəl/|[ˈkəːnl̩]|a=SSB}}",
+   "** {{IPA|en|/ˈkøːnəl/|[ˈkøːnl̩]|~|[ˈkœːnl̩]|a=Wales}}",
+   "** {{IPA|en|/ˈkʌɾnəl/|[ˈkʌɾnl̩]|a=Scotland}}",
+   "** {{IPA|en|/ˈkeːnəl/|[ˈkeːnl̩]|~|[ˈkɛːnl̩]|~|[ˈkɜːnl̩]|a=Scouse,fair-fur}}",
+   "** {{IPA|en|/ˈkɛːnəl/|[ˈkɛːnl̩]|~|[ˈkɛ̠ːnl̩]||a=Humberside,Teesside,fair-fur}}"
+  ]
  },
  "specifically": {
   "ipa": "spɪˈsɪf.ɪ.kli",
   "cands": [
    "en-us-specifically.ogg"
   ],
-  "azure": "4487d6a7ee96.mp3"
+  "azure": "4487d6a7ee96.mp3",
+  "pron": [
+   "* {{IPA|en|/spɪˈsɪf.ɪ.kli/|/spəˈsɪf.ɪ.kli/|a=RP,GA,CA,AU}}",
+   "* {{audio|en|en-us-specifically.ogg|a=US}}",
+   "* {{IPA|en|/spəˈsəf.ə.kli/|a=NZ}}"
+  ]
  },
  "particularly": {
-  "ipa": "pəˈtɪkjələli",
+  "ipa": "pɚˈtɪkjəlɚli",
   "cands": [
    "en-us-particularly.ogg"
   ],
-  "azure": "3159e7197c07.mp3"
+  "azure": "3159e7197c07.mp3",
+  "pron": [
+   "* {{IPA|en|/pəˈtɪkjələli/|a=RP}}",
+   "** {{q|[[haplology]]}} {{IPA|en|/pəˈtɪkjəli/}}",
+   "* {{IPA|en|/pɚˈtɪkjəlɚli/|a=GA}}",
+   "** {{audio|en|en-us-particularly.ogg|a=US}}",
+   "** {{IPA|en|/pəˈtɪkjəlɚli/|a=r-dissimilation}}",
+   "** {{IPA|en|/pɚˈtɪkjɚli/|a=[[haplology]]}}"
+  ]
  },
  "entrepreneur": {
-  "ipa": "ˌɒn.tɹə.pɹəˈnɜː",
+  "ipa": "ˌɑn.tɹə.pɹəˈnɝ",
   "cands": [
    "en-us-entrepreneur.ogg"
   ],
-  "azure": "080f6920df13.mp3"
+  "azure": "080f6920df13.mp3",
+  "pron": [
+   "* {{IPA|en|/ˌɒn.tɹə.pɹəˈnɜː/|a=RP}}",
+   "* {{IPA|en|/ˌɑ̃.tɹə.pɹəˈnɜː/|ref={{cite-book|en|entry=entrepreneur|page=500|edition=9th|year=2003|editors=Ian Brookes; et al.|title=The Chambers Dictionary|isbn=0-550-10105-5}}}}",
+   "* {{IPA|en|/ˌɑn.tɹə.pɹəˈnɝ/|/ˌɑn.tɹə.pɹəˈnʊɚ/|a=US}}",
+   "* {{audio|en|en-us-entrepreneur.ogg|a=US}}",
+   "* {{IPA|en|/ˌɑn.tɹə.pɹəˈnɝ/|a=CA}}"
+  ]
  },
  "thoroughly": {
   "ipa": "ˈθʌɹ.ə.li",
   "cands": [
    "en-us-thoroughly.ogg"
   ],
-  "azure": "14a75e022ed5.mp3"
+  "azure": "14a75e022ed5.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈθʌɹ.ə.li/|a=RP,GA}}",
+   "* {{IPA|en|/ˈθɜɹ.ə.li/|a=US,hurry-furry}}",
+   "** {{audio|en|en-us-thoroughly.ogg|a=California,hurry-furry}}"
+  ]
  },
  "anonymous": {
   "ipa": "əˈnɑ.nə.məs",
   "cands": [
    "en-us-anonymous.ogg"
   ],
-  "azure": "e5ca6ab59a59.mp3"
+  "azure": "e5ca6ab59a59.mp3",
+  "pron": [
+   "* {{IPA|en|/əˈnɒn.ɪ.məs/<ref:{{R:Collins}}>|a=UK}}",
+   "* {{IPA|en|/əˈnɑ.nə.məs/|a=US,CA}}",
+   "** {{audio|en|en-us-anonymous.ogg|a=US}}",
+   "* {{IPA|en|/əˈnɔn.ə.məs/|a=AU}}"
+  ]
  },
  "phenomenon": {
-  "ipa": "fɪˈnɒm.ɪ.nən",
+  "ipa": "fəˈnɑ.məˌnɑn",
   "cands": [],
   "azure": "93ef828ff2f2.mp3",
-  "native_done": true
+  "native_done": true,
+  "pron": [
+   "* {{IPA|en|/fɪˈnɒm.ɪ.nən/|a=RP}}",
+   "* {{IPA|en|/fəˈnɒm.ɪ.nən/|/fɪ-/|a=SSB}}",
+   "** {{audio|en|en-uk-phenomenon.ogg|a=Gloucestershire}}",
+   "** {{audio|en|LL-Q1860_(eng)-Back_ache-Phenomenon.wav|a=London}}",
+   "* {{IPA|en|/fəˈnɑ.məˌnɑn/|/-nən/|a=GA,Atlantic Canada}}",
+   "* {{IPA|en|/fəˈnɒm.ə.nən/|a=CA,Boston,Maine}}"
+  ]
  },
  "hierarchy": {
   "ipa": "ˈhaɪ.ə.ɹɑː.ki",
   "cands": [
    "en-us-hierarchy.ogg"
   ],
-  "azure": "108f5c0e76b4.mp3"
+  "azure": "108f5c0e76b4.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈhaɪ.ə.ɹɑː(ɹ).ki/|/ˈhaɪ.ɹɑː(ɹ).ki/|/ˈhaɪ.ɑː(ɹ).ki/|a3=nonstandard}}",
+   "* {{audio|en|en-us-hierarchy.ogg|a=US}}"
+  ]
  },
  "recipe": {
   "ipa": "ˈɹɛs.ɪ.pi",
   "cands": [
    "En-us-recipe.ogg"
   ],
-  "azure": "4584687a6508.mp3"
+  "azure": "4584687a6508.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈɹɛs.ɪ.pi/|a=RP}}",
+   "* {{IPA|en|/ˈɹɛs.ɪ.pi/|/ˈɹɛs.ə.pi/|a=SSB,GA,CA}}",
+   "** {{audio|en|En-us-recipe.ogg|a=California}}",
+   "* {{IPA|en|/ˈɹes.ə.pi/|a=AU,NZ}}",
+   "* {{IPA|en|/ˈɾɛsɪpe/|/-pɪ/|/-pi/|a=Scotland}}",
+   "* {{IPA|en|/ˈɾɛsɪpi/|a=Wales}}"
+  ]
  },
  "February": {
-  "ipa": "ˈfɛb.ɹʊ.ə.ɹi",
+  "ipa": "ˈfɛb.ɹuˌɛɹi",
   "cands": [
    "en-us-February.ogg"
   ],
-  "azure": "b86a09443876.mp3"
+  "azure": "b86a09443876.mp3",
+  "pron": [
+   "* {{IPA|en|/ˈfɛb.ɹʊ.ə.ɹi/|/ˈfɛb.j(ʊ.)ə.ɹi/|/ˈfɛb.ɹə.ɹi/|/ˈfɛb.ɹi/|a=UK}}",
+   "* {{audio|en|en-uk-february.ogg|a=UK}}",
+   "* {{IPA|en|/ˈfɛb.ɹuˌɛɹi/|/ˈfɛb.juˌɛ(ə)ɹi/|a=US}}; {{enPR|fĕbʹro͞o-ĕr'-ē|fĕbʹyo͞o-ĕr'-ē}}",
+   "** {{audio|en|LL-Q1860_(eng)-Commonsense1776-February.wav|a=GA}}",
+   "** {{audio|en|en-us-February.ogg|a=GA}}",
+   "* {{IPA|en|/feb.juː.eː.ɹiː/|/feb.jə.ɹiː/|a=AU}}"
+  ]
  },
  "pronunciation": {
   "ipa": "pɹəˌnʌn.siˈeɪ.ʃən",
   "cands": [
    "En-us-pronunciation.ogg"
   ],
-  "azure": "01a0ef46aa59.mp3"
+  "azure": "01a0ef46aa59.mp3",
+  "pron": [
+   "* {{enPR|prə-nŭn'-sē-ā′-shən}}, {{IPA|en|/pɹəˌnʌn.siˈeɪ.ʃən/|[pʰɹəˌnʌn.siˈeɪ.ʃn̩]}}",
+   "* {{audio|en|En-us-pronunciation.ogg|a=US}}",
+   "* {{enPR|prə-noun'-sē-ā′-shən}} {{IPA|en|/pɹəˌnaʊn.siˈeɪ.ʃən/}} {{q|common but proscribed, corresponding to the misspelling {{m|en|pronounciation}}}}",
+   "* {{i|obsolete}} {{enPR|prə-nŭn'-shē-ā′-shən}}, {{IPA|en|/pɹəˌnʌn.ʃiˈeɪ.ʃən/|/pɹəˌnʌn.ʃiˈeɪ.ʃʌn/}}<ref>{{R:Jespersen:1909-1949|I|12.24|343}}</ref>"
+  ]
  },
  "queue": {
-  "ipa": "kjuː",
+  "ipa": "kju",
   "cands": [
    "en-us-queue.ogg"
   ],
-  "azure": "8d23bfb53b72.mp3"
+  "azure": "8d23bfb53b72.mp3",
+  "pron": [
+   "* {{IPA|en|/kjuː/|a=RP}}",
+   "* {{IPA|en|/kjʉw/|a=SSB}}",
+   "* {{enPR|kyo͞o|a=GA}}, {{IPA|en|/kju/}}",
+   "** {{audio|en|en-us-queue.ogg|a=California}}",
+   "* {{IPA|en|/kjʉw/|a=AU!Australia,NZ}}",
+   "** {{audio|en|en-au-queue.ogg|a=AU}}"
+  ]
  },
  "jewelry": {
   "ipa": "ˈd͡ʒuːlɹi",
   "cands": [],
   "azure": "ef7f2013989b.mp3",
-  "native_done": true
+  "native_done": true,
+  "pron": [
+   "* {{IPA|en|/ˈd͡ʒuː(ə)lɹi/|a=GA,CA}}"
+  ]
  },
  "epitome": {
-  "ipa": "əˈpɪt.ə.mi",
+  "ipa": "ɪˈpɪt.ə.mi",
   "cands": [
    "En-us-epitome.ogg"
   ],
-  "azure": "22011738187f.mp3"
+  "azure": "22011738187f.mp3",
+  "pron": [
+   "* {{IPA|en|/əˈpɪt.ə.mi/|/ɪˈpɪt.ə.mi/|/ˈɛpɪtəʊm/<a:proscribed,spelling pronunciation>|a=UK}}",
+   "* {{IPA|en|/ɪˈpɪt.ə.mi/|[ɪˈpɪɾ.ə.mi]|/iˈpɪt.ə.mi/|[iˈpɪɾ.ə.mi]|/əˈpɪt.ə.mi/|[əˈpɪɾ.ə.mi]|a=US,CA}}",
+   "** {{audio|en|En-us-epitome.ogg|a=California}}",
+   "** {{audio|en|en-us-epitome-2.ogg|a=US}}",
+   "* {{IPA|en|/ɪˈpɪt.ə.mi/|[ɪˈpɪɾ.ə.mi]|/əˈpɪt.ə.mi/|[əˈpɪɾ.ə.mi]|a=AU}}",
+   "** {{audio|en|en-au-epitome.ogg|a=Queensland}}"
+  ]
  }
 }
