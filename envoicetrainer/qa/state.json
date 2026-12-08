@@ -503,7 +503,18 @@
    "** {{IPA|en|/ˈkʌntɹɪj/|a=SSB}}",
    "** {{IPA|en|/ˈkʊntɹi/|a=Northern England,Midlands}}"
   ],
-  "tried": {}
+  "tried": {
+   "en-us-country.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/95ab4dffc84c.mp3",
+   "source": "en-us-country.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-country.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "does": {
   "ipa": "doʊz",
@@ -531,7 +542,18 @@
    "** {{audio|en|EN-AU ck1 full.ogg|a=AU}}",
    "* {{IPA|en|/fʉl/|a=Scotland,Northern Ireland}}"
   ],
-  "tried": {}
+  "tried": {
+   "en-us-full.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/603c98fabcd3.mp3",
+   "source": "en-us-full.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-full.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "fool": {
   "ipa": "ful",
@@ -561,7 +583,18 @@
    "* {{IPA|en|/puːl/|a=full-fool<!--''[[full]]–[[fool]]'' merger-->}}",
    "* {{audio|en|En-au-pull.ogg|a=AU}}"
   ],
-  "tried": {}
+  "tried": {
+   "En-us-pull.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/b0f06c3a6a09.mp3",
+   "source": "En-us-pull.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-pull.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "pool": {
   "ipa": "pul",
@@ -590,7 +623,18 @@
    "* {{IPA|en|/ɡɵd/|a=SSB}}",
    "** {{IPA|en|/ɡʉd/|a=Scotland,NI}}"
   ],
-  "tried": {}
+  "tried": {
+   "En-us-good.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/8389c95171ae.mp3",
+   "source": "En-us-good.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-good.ogg",
+   "artist": "unknown",
+   "license": "Public domain",
+   "score": 100
+  },
+  "native_done": true
  },
  "food": {
   "ipa": "fu̟d",
@@ -620,7 +664,18 @@
    "** {{audio|en|en-us-could.ogg|a=US,strong form}}",
    "* {{IPA| en|/kɵd/|[kʰɵd]|a=SSB,strong form}}"
   ],
-  "tried": {}
+  "tried": {
+   "en-us-could.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/1f476b9eb2df.mp3",
+   "source": "en-us-could.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-could.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "woman": {
   "ipa": "ˈwʊmən",
@@ -636,7 +691,18 @@
    "** {{audio|en|En-uk-woman.ogg|a=SSB}}",
    "* {{IPA|en|/ˈwʉmən/|a=Scotland,NI}}"
   ],
-  "tried": {}
+  "tried": {
+   "en-us-woman.ogg": "ok: 98"
+  },
+  "native": {
+   "file": "native/d4601938cd8a.mp3",
+   "source": "en-us-woman.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-woman.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 98
+  },
+  "native_done": true
  },
  "comfortable": {
   "ipa": "ˈkʌmf.tə.bəl",

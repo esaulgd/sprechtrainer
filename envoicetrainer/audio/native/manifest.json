@@ -198,6 +198,72 @@
     "license": "CC BY-SA 3.0",
     "score": 100
    }
+  },
+  "country": {
+   "word": "country",
+   "us": {
+    "file": "native/95ab4dffc84c.mp3",
+    "source": "en-us-country.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-country.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "full": {
+   "word": "full",
+   "us": {
+    "file": "native/603c98fabcd3.mp3",
+    "source": "en-us-full.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-full.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "pull": {
+   "word": "pull",
+   "us": {
+    "file": "native/b0f06c3a6a09.mp3",
+    "source": "En-us-pull.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-pull.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "good": {
+   "word": "good",
+   "us": {
+    "file": "native/8389c95171ae.mp3",
+    "source": "En-us-good.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-good.ogg",
+    "artist": "unknown",
+    "license": "Public domain",
+    "score": 100
+   }
+  },
+  "could": {
+   "word": "could",
+   "us": {
+    "file": "native/1f476b9eb2df.mp3",
+    "source": "en-us-could.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-could.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "woman": {
+   "word": "woman",
+   "us": {
+    "file": "native/d4601938cd8a.mp3",
+    "source": "en-us-woman.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-woman.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 98
+   }
   }
  }
 }
