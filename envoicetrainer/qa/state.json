@@ -1367,7 +1367,18 @@
    "* {{IPA|en|/ˈæskt/|[ˈæsk̚t]|/ˈæst/|a=GenAm}}",
    "* {{audio|en|en-us-asked.ogg|a=US}}"
   ],
-  "tried": {}
+  "tried": {
+   "en-us-asked.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/c6685f726826.mp3",
+   "source": "en-us-asked.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-asked.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "fifth": {
   "ipa": "fɪfθ",
@@ -1381,7 +1392,19 @@
    "* {{enPR|fĭth|a=UK,US,informal}}, {{IPA|en|/fɪθ/}}",
    "** {{audio|en|en-US fifth (informal).ogg|a=US,informal}}",
    "* {{enPR|fĭft|a=UK,US,dialectal}}, {{IPA|en|/fɪft/}}"
-  ]
+  ],
+  "tried": {
+   "en-us-fifth.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/162fcf310ed8.mp3",
+   "source": "en-us-fifth.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-fifth.ogg",
+   "artist": "Dvortygirl",
+   "license": "Public domain",
+   "score": 100
+  },
+  "native_done": true
  },
  "twelfth": {
   "ipa": "twəlfθ",
@@ -1393,7 +1416,19 @@
    "* {{IPA|en|a=UK,US|/twɛlfθ/ [tʰw̥ɛɫfθ]|;|/twɛlθ/ [tʰw̥ɛɤθ]<ref:{{R:New English Dictionary}} (modern OED website has /twɛl(f)θ/ for both British and US English)>|;|/twɛlf/ [tʰw̥ɛɫʷf]<a:th-fronting>|;|/twɛlftθ/<a:some spea",
    "<!-- what dialects/contexts? {{IPA|en|/twəlfθ/|[tʰw̥əlfθ]|[tʰw̥əl̪θ]|[tʰw̥əlʷf]}}, {{IPA|en|/twɛlvfθ/}}, {{IPA|en|/twɛlvð/}} --> <!-- /twɛlvθ/ maybe suggested by spelling 'twelvth' -->",
    "* {{audio|en|en-us-twelfth.ogg|a=US}}"
-  ]
+  ],
+  "tried": {
+   "en-us-twelfth.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/5625222b6a12.mp3",
+   "source": "en-us-twelfth.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-twelfth.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "world": {
   "ipa": "wɝld",
@@ -1407,7 +1442,19 @@
    "*** {{audio|en|En-us-world.oga|a=GA}}",
    "*** {{audio|en|En-ca-world.ogg|a=CA}}",
    "** {{IPA|en|/wɵːld/|[wɵːɯ̯d̥]|a=NZ}}"
-  ]
+  ],
+  "tried": {
+   "En-us-world.oga": "ok: 100"
+  },
+  "native": {
+   "file": "native/db4daeb183cd.mp3",
+   "source": "En-us-world.oga",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-world.oga",
+   "artist": "Dsm.wiki",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "three": {
   "ipa": "θɹiː",
@@ -1422,7 +1469,19 @@
    "* {{IPA|en|/θɹiː/|[θɾ̪̊iː]|[t̪ɾ̪̊iː]|a=Ireland}}",
    "* {{enPR|thrē|a=GA}} {{IPA|en|/θɹiː/|[θɾ̪̊i]|[θɹ̥i]|[θɹi]}}",
    "* {{audio|en|en-us-three.ogg|a=US}}"
-  ]
+  ],
+  "tried": {
+   "en-us-three.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/9d6462433355.mp3",
+   "source": "en-us-three.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-three.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "think": {
   "ipa": "ˈθɪŋk",
@@ -1437,7 +1496,19 @@
    "** {{IPA|en|[ˈθeɪ̯ŋk]|[ˈθɛ̃ŋk]|a=æ-raising}}",
    "** {{IPA|en|[ˈθiŋk]|[ˈθɪ̝ŋk]|a=Upper Midwestern US,Western US,CA}}",
    "*** {{audio|en|en-us-think.ogg|a=US}}"
-  ]
+  ],
+  "tried": {
+   "en-us-think.ogg": "ok: 99"
+  },
+  "native": {
+   "file": "native/075f67d0941d.mp3",
+   "source": "en-us-think.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-think.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "thought": {
   "ipa": "θɔt",
@@ -1452,7 +1523,19 @@
    "** {{IPA|en|[θɒ(ː)t]|a=Inland North}}",
    "* {{IPA|en|/θɔːt/|a=RP}}",
    "* {{IPA|en|/θoːt/|a=SSB,Australia,New Zealand}}"
-  ]
+  ],
+  "tried": {
+   "en-us-thought.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/b993210ccb26.mp3",
+   "source": "en-us-thought.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-thought.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "through": {
   "ipa": "θɹu",
@@ -1467,7 +1550,8 @@
    "* {{IPA|en|/θɹu/|a=GA,CA}}",
    "** {{audio|en|en-us-through.ogg|a=US}}",
    "* {{IPA|en|/θɹʉː/|a=AU,NZ}}"
-  ]
+  ],
+  "tried": {}
  },
  "though": {
   "ipa": "ðoʊ",

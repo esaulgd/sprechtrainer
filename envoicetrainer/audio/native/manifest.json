@@ -528,6 +528,83 @@
     "license": "CC BY-SA 3.0",
     "score": 100
    }
+  },
+  "asked": {
+   "word": "asked",
+   "us": {
+    "file": "native/c6685f726826.mp3",
+    "source": "en-us-asked.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-asked.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "fifth": {
+   "word": "fifth",
+   "us": {
+    "file": "native/162fcf310ed8.mp3",
+    "source": "en-us-fifth.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-fifth.ogg",
+    "artist": "Dvortygirl",
+    "license": "Public domain",
+    "score": 100
+   }
+  },
+  "twelfth": {
+   "word": "twelfth",
+   "us": {
+    "file": "native/5625222b6a12.mp3",
+    "source": "en-us-twelfth.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-twelfth.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "world": {
+   "word": "world",
+   "us": {
+    "file": "native/db4daeb183cd.mp3",
+    "source": "En-us-world.oga",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-world.oga",
+    "artist": "Dsm.wiki",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
+  },
+  "three": {
+   "word": "three",
+   "us": {
+    "file": "native/9d6462433355.mp3",
+    "source": "en-us-three.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-three.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "think": {
+   "word": "think",
+   "us": {
+    "file": "native/075f67d0941d.mp3",
+    "source": "en-us-think.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-think.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 99
+   }
+  },
+  "thought": {
+   "word": "thought",
+   "us": {
+    "file": "native/b993210ccb26.mp3",
+    "source": "en-us-thought.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-thought.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   }
  }
 }
