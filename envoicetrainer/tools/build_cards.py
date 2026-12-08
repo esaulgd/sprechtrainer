@@ -31,11 +31,16 @@ COMMONS = "https://commons.wikimedia.org/w/api.php"
 UA = {"User-Agent": "EnVoiceTrainer/0.1 (personal language-learning app; github.com/esaulgd/envoicetrainer)"}
 PASS = 70
 PACE = float(os.environ.get("PACE", "3"))
-US_LABELS = {"ga", "genam", "us", "usa", "general american", "american", "nam", "north american"}
+US_LABELS = {"ga", "genam", "us", "usa", "general american", "american", "nam", "north american", "north america",
+             "non-cot-caught", "cot-caught"}   # the last two: the two General American variants of ɔ/ɑ
+# labels that aren't about region: an IPA marked only with these still counts as standard
+GENERIC = {"standard", "happy-tensing", "non-happy-tensing", "non-weak vowel", "weak vowel", "careful", "rapid", "colloquial"}
 NON_US = {"uk", "rp", "gb", "british", "au", "aus", "australia", "ca", "canada", "nz", "ie", "ireland", "scotland", "india", "sa"}
 # cards Wiktionary can't give one IPA for: two-word cards whose stress depends on noun vs verb
 MANUAL_IPA = {"a record": "ə ˈɹɛkɚd", "to record": "tə ɹɪˈkɔɹd",
               "a present": "ə ˈpɹɛzənt", "to present": "tə pɹɪˈzɛnt"}
+# single words whose American IPA is only inside Wiktionary's audio template
+MANUAL_IPA_ONLY = {"hotel": "hoʊˈtɛl"}
 
 def cards():
     html = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
@@ -100,6 +105,9 @@ def ipa_items(line):
     """(IPA, accent labels) for every pronunciation on a line. Wiktionary marks accents with
     {{a|GA}} before the template, a=GA / a2=GA inside it, or <a:GA> after an item."""
     line_labs = set(accents(line))
+    for args in template_args(line, "enPR"):      # {{enPR|hät|a=GenAm}}, {{IPA|en|/hɑt/}}
+        for a in args:
+            if a.startswith("a="): line_labs |= labels_of(a[2:])
     for args in template_args(line, "IPA"):
         named = {k: v for k, v in (a.split("=", 1) for a in args if "=" in a and "<" not in a.split("=", 1)[0])}
         tmpl_labs = labels_of(named.get("a", "")) | labels_of(named.get("aa", ""))
@@ -121,7 +129,7 @@ def us_ipa(section):
             for ipa, labs in items:
                 if ipa.startswith("/") != phonemic: continue
                 if labs & US_LABELS: return clean_ipa(ipa)
-                if not labs and unlabelled is None and phonemic: unlabelled = clean_ipa(ipa)
+                if labs <= GENERIC and unlabelled is None and phonemic: unlabelled = clean_ipa(ipa)
     return unlabelled
 
 def pron_lines(section):
@@ -280,7 +288,7 @@ def main():
             if w in MANUAL_IPA:
                 state[w].update(ipa=MANUAL_IPA[w], cands=[]); continue
             sec = english_section(pages.get(w))
-            state[w]["ipa"] = us_ipa(sec)
+            state[w]["ipa"] = MANUAL_IPA_ONLY.get(w) or us_ipa(sec)
             state[w]["cands"] = us_audio(sec, w)
             state[w]["pron"] = pron_lines(sec)       # raw Wiktionary lines, to check the choice
     print(f"IPA for {sum(1 for w in words if state[w]['ipa'])} of {len(words)} cards", flush=True)
