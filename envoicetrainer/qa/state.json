@@ -362,8 +362,10 @@
    "** {{IPA|en|/ˈkʊntɹi/|a=Northern England,Midlands}}"
   ],
   "tried": {
-   "en-us-country.ogg": "error: could not convert string to float: 'N/A'"
-  }
+   "en-us-country.ogg": "error: could not convert string to float: 'N/A'",
+   "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-country.wav": "error: could not convert string to float: 'N/A'"
+  },
+  "native_done": true
  },
  "does": {
   "ipa": "doʊz",
@@ -390,7 +392,11 @@
    "** {{audio|en|en-us-full.ogg|a=US}}",
    "** {{audio|en|EN-AU ck1 full.ogg|a=AU}}",
    "* {{IPA|en|/fʉl/|a=Scotland,Northern Ireland}}"
-  ]
+  ],
+  "tried": {
+   "en-us-full.ogg": "error: could not convert string to float: 'N/A'"
+  },
+  "native_done": true
  },
  "fool": {
   "ipa": "ful",
@@ -419,7 +425,11 @@
    "* {{IPA|en|/pʉl/|a=Scotland,Northern Ireland}}",
    "* {{IPA|en|/puːl/|a=full-fool<!--''[[full]]–[[fool]]'' merger-->}}",
    "* {{audio|en|En-au-pull.ogg|a=AU}}"
-  ]
+  ],
+  "tried": {
+   "En-us-pull.ogg": "error: could not convert string to float: 'N/A'"
+  },
+  "native_done": true
  },
  "pool": {
   "ipa": "pul",
@@ -447,7 +457,11 @@
    "** {{audio|en|En-us-good.ogg|a=GA}}",
    "* {{IPA|en|/ɡɵd/|a=SSB}}",
    "** {{IPA|en|/ɡʉd/|a=Scotland,NI}}"
-  ]
+  ],
+  "tried": {
+   "En-us-good.ogg": "error: could not convert string to float: 'N/A'"
+  },
+  "native_done": true
  },
  "food": {
   "ipa": "fu̟d",
@@ -476,7 +490,11 @@
    "** {{audio|en|LL-Q1860 (eng)-Pvanp7-could.wav|a=AU,strong form}}",
    "** {{audio|en|en-us-could.ogg|a=US,strong form}}",
    "* {{IPA| en|/kɵd/|[kʰɵd]|a=SSB,strong form}}"
-  ]
+  ],
+  "tried": {
+   "en-us-could.ogg": "error: could not convert string to float: 'N/A'"
+  },
+  "native_done": true
  },
  "woman": {
   "ipa": "ˈwʊmən",
@@ -491,7 +509,11 @@
    "* {{IPA|en|/ˈwɵmən/|a=SSB}}",
    "** {{audio|en|En-uk-woman.ogg|a=SSB}}",
    "* {{IPA|en|/ˈwʉmən/|a=Scotland,NI}}"
-  ]
+  ],
+  "tried": {
+   "en-us-woman.ogg": "error: could not convert string to float: 'N/A'"
+  },
+  "native_done": true
  },
  "comfortable": {
   "ipa": "ˈkʌmf.tə.bəl",
@@ -506,7 +528,11 @@
    "* {{IPA|en|/ˈkʌmf.tə.bəl/|/ˈkʌm.fɚ.tə.bəl/|a=CA}}",
    "* {{IPA|en|[ˈkɵ̠mfəɹ̠θ̠əb(ə)l]|[-ft̪ɾəb(ə)l]|a=Ottawa-Valley}}",
    "** {{IPA|en|/ˈkɐmf.tə.bəl/|[ˈkʰɐɱf.tə.bɫ̩]}}"
-  ]
+  ],
+  "tried": {
+   "En-us-comfortable.ogg": "error: could not convert string to float: 'N/A'"
+  },
+  "native_done": true
  },
  "vegetable": {
   "ipa": "ˈvɛd͡ʒ.tə.bəl",
@@ -521,7 +547,8 @@
    "* {{IPA|en|/ˈvɛd͡ʒ.ə.tə.bəl/|[ˈvɛd͡ʒ.ə.tə.bɫ̩]|a=UK,dialectal}}",
    "* {{IPA|en|/ˈvɛt͡ʃ.tə.bəl/|a=US,CA,dialectal}}",
    "* {{IPA|en|/ˈved͡ʒ.tə.bəl/|[ˈved͡ʒ.tə.bɫ̩]|a=AU,NZ}}"
-  ]
+  ],
+  "tried": {}
  },
  "chocolate": {
   "ipa": "ˈtʃɔklət",

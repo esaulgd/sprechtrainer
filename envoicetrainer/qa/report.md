@@ -1,6 +1,6 @@
 # EnVoice Trainer card data
 
-157 cards. IPA for 157. 0 have a native US recording, 38 have none (Azure only), 119 still pending.
+157 cards. IPA for 157. 0 have a native US recording, 45 have none (Azure only), 112 still pending.
 
 | Card | IPA | Native |
 |---|---|---|
@@ -24,17 +24,17 @@
 | man | ˈmæn | none: en-us-man.ogg (error: could not convert string to float: 'N/A') |
 | money | ˈmʌn.i | none: en-us-money.ogg (error: could not convert string to float: 'N/A') |
 | love | lʌv | none: En-us-love.ogg (error: could not convert string to float: 'N/A') |
-| country | ˈkʌntɹi | pending |
+| country | ˈkʌntɹi | none: en-us-country.ogg (error: could not convert string to float: 'N/A'); LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-country.wav (error: could not convert string to float: 'N/A') |
 | does | doʊz | none on Wiktionary |
-| full | fʊl | pending |
+| full | fʊl | none: en-us-full.ogg (error: could not convert string to float: 'N/A') |
 | fool | ful | none on Wiktionary |
-| pull | pʊl | pending |
+| pull | pʊl | none: En-us-pull.ogg (error: could not convert string to float: 'N/A') |
 | pool | pul | none on Wiktionary |
-| good | ɡʊd | pending |
+| good | ɡʊd | none: En-us-good.ogg (error: could not convert string to float: 'N/A') |
 | food | fu̟d | none on Wiktionary |
-| could | kʊd | pending |
-| woman | ˈwʊmən | pending |
-| comfortable | ˈkʌmf.tə.bəl | pending |
+| could | kʊd | none: en-us-could.ogg (error: could not convert string to float: 'N/A') |
+| woman | ˈwʊmən | none: en-us-woman.ogg (error: could not convert string to float: 'N/A') |
+| comfortable | ˈkʌmf.tə.bəl | none: En-us-comfortable.ogg (error: could not convert string to float: 'N/A') |
 | vegetable | ˈvɛd͡ʒ.tə.bəl | pending |
 | chocolate | ˈtʃɔklət | pending |
 | interesting | ˈɪntəɹəstɪŋ | pending |
