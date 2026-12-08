@@ -1,0 +1,63 @@
+# Builds EnVoice Trainer's card data: American IPA from Wiktionary, Azure audio (American voice)
+# for every card, and native US recordings from Wikimedia Commons, checked with Azure scoring.
+# Wikimedia lets a few downloads through, then asks for a pause (Retry-After, ~10 minutes).
+# One run keeps going: build, save progress, wait the pause Wikimedia asked for, repeat, until
+# every word is settled. Near GitHub's job time limit it starts a fresh run to carry on.
+name: EnVoice Trainer card data
+
+on:
+  push:
+    branches: [main]
+    paths: ["envoicetrainer/index.html", "envoicetrainer/tools/build_cards.py", ".github/workflows/envoice-cards.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: envoice-cards
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - name: Build, then keep collecting recordings at Wikimedia's pace
+        env:
+          AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+          AZURE_SPEECH_REGION: japaneast
+          TIME_BUDGET: "900"
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          save() {
+            git add envoicetrainer/audio envoicetrainer/data envoicetrainer/qa
+            git diff --cached --quiet && return 0
+            git commit -q -m "EnVoice: update card data"
+            for i in 1 2 3; do git pull -q --rebase origin main && git push -q && return 0; sleep 5; done
+          }
+          start=$(date +%s); round=0
+          while :; do
+            round=$((round + 1)); echo "::group::Round $round"
+            if [ $round -gt 1 ]; then export REUSE_WIKT=1; fi
+            python3 -u envoicetrainer/tools/build_cards.py || true
+            echo "::endgroup::"
+            save
+            read pending wait < /tmp/cards_status
+            echo "Round $round: $pending words pending; Wikimedia asked to wait $wait s"
+            [ "$pending" = "0" ] && { echo "All words settled."; break; }
+            [ "$wait" -lt 60 ] && wait=60
+            if [ $(( $(date +%s) - start + wait + 1200 )) -gt 18600 ]; then
+              echo "Near the time limit: starting a new run to carry on."
+              gh workflow run envoice-cards.yml --ref main; break
+            fi
+            sleep $((wait + 30))
+          done

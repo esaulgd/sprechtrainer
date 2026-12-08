@@ -1,0 +1,1805 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>EnVoice Trainer</title>
+<meta name="theme-color" content="#f2f3f5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121417" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="EnVoice">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Layout: one phone-width column; sticky header with counters and tabs; study card with record → compare → rate → next */
+  --bg:#f2f3f5;
+  --surface:#ffffff;
+  --ink:#16191e;
+  --muted:#5a626d;
+  --line:#dcdfe4;
+  --accent:#1f5fbf;
+  --accent-soft:#fae8eb;
+  --good:#1c7547; --good-soft:#e3f3ea;
+  --warn:#b45309; --warn-soft:#fdf0e1;
+  --r1:#c42640; --r2:#d9622b; --r3:#b8920f; --r4:#4f9a3c; --r5:#1c7547;
+  --display:"Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
+  --body:"Source Sans 3", "Helvetica Neue", Arial, sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#121417; --surface:#1b1e23; --ink:#eceef1; --muted:#9aa2ad; --line:#2d3239;
+    --accent:#6ea8ff; --accent-soft:#1b2a42; --good:#4cc488; --good-soft:#163024;
+    --warn:#f2a54a; --warn-soft:#3a2914;
+    --r1:#ff6b80; --r2:#ff9a5c; --r3:#e8c547; --r4:#8fd473; --r5:#4cc488;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#121417; --surface:#1b1e23; --ink:#eceef1; --muted:#9aa2ad; --line:#2d3239;
+  --accent:#6ea8ff; --accent-soft:#1b2a42; --good:#4cc488; --good-soft:#163024;
+  --warn:#f2a54a; --warn-soft:#3a2914;
+  --r1:#ff6b80; --r2:#ff9a5c; --r3:#e8c547; --r4:#8fd473; --r5:#4cc488;
+  color-scheme: dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.5;-webkit-font-smoothing:antialiased;padding-bottom:env(safe-area-inset-bottom)}
+button{font:inherit;color:inherit}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.wrap{max-width:640px;margin:0 auto;padding:0 max(16px, env(safe-area-inset-left))}
+[hidden]{display:none!important}
+
+header.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
+.titlebar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px}
+h1{font-family:var(--display);font-weight:800;font-size:21px;letter-spacing:-.01em;margin:0}
+h1 span{color:var(--accent)}
+h1 .ver{font-family:var(--body);font-weight:600;font-size:12px;color:var(--muted);letter-spacing:0;vertical-align:.35em}
+.counts{display:flex;gap:12px;font-size:14px;font-weight:700;font-variant-numeric:tabular-nums}
+.counts .c-due{color:var(--good)} .counts .c-new{color:var(--ink)} .counts .c-again{color:var(--accent)}
+.counts small{font-weight:600;color:var(--muted);margin-left:2px}
+nav.tabs{display:flex;gap:4px;margin-top:6px}
+nav.tabs button{flex:1;border:0;background:none;padding:8px 4px 10px;font-weight:700;font-size:15px;color:var(--muted);cursor:pointer;border-bottom:3px solid transparent}
+nav.tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent)}
+
+section.view{padding:6px 0 40px}
+.banner{margin:12px 0 0;padding:10px 12px;border-radius:10px;font-size:15px;background:var(--warn-soft);border-left:4px solid var(--warn);display:flex;align-items:center;justify-content:space-between;gap:10px}
+.banner button{border:0;background:var(--ink);color:var(--bg);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:700;cursor:pointer;white-space:nowrap}
+
+/* study card */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px 16px 18px;margin-top:14px}
+.meta{display:flex;justify-content:space-between;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.meta .badge{color:var(--accent)}
+.prompt{font-family:var(--display);font-weight:800;font-size:38px;line-height:1.15;text-align:center;margin:22px 0 6px;text-wrap:balance;word-break:break-word}
+.prompt.long{font-size:28px}
+.artslot{display:inline-block;min-width:1.9em;padding:0 .18em;border-radius:10px;background:var(--line);color:var(--muted);font-size:.8em;vertical-align:.08em;text-align:center}
+.artslot.shown{background:var(--accent-soft);color:var(--accent)}
+.ipa{text-align:center;margin:6px 0 0;font-size:30px;line-height:1.5;word-break:break-word;font-family:"Doulos SIL","Charis SIL","Noto Sans","Segoe UI",var(--body)}
+.ipa .br{color:var(--muted)}
+.ipa .w{white-space:nowrap;display:inline-block}
+.ipa .gap{display:inline-block;width:16px}
+.ipa .approx{color:var(--warn);font-size:20px;margin-right:4px;cursor:help}
+.ph{border:0;background:none;padding:3px 1px;min-width:20px;border-radius:6px;-webkit-tap-highlight-color:transparent;font:inherit;color:var(--ink);cursor:pointer;border-bottom:2px dotted transparent}
+.ph:hover,.ph.on{border-bottom-color:var(--accent);color:var(--accent);background:var(--accent-soft,rgba(178,24,48,.08))}
+.ph.mark{color:var(--muted)}
+.phtip{text-align:center;font-size:15px;margin:4px 0 0;min-height:21px;color:var(--ink)}
+.phtip b{color:var(--accent)}
+.row .ipa-s{font-size:13px;color:var(--muted);font-family:"Doulos SIL","Charis SIL","Noto Sans",var(--body)}
+.snd-group{font-family:var(--display);font-weight:600;font-size:18px;margin:22px 0 8px}
+.snd{display:grid;grid-template-columns:56px 1fr auto;gap:10px;align-items:center;padding:9px 14px;border-top:1px solid var(--line)}
+.snd:first-child{border-top:0}
+.snd .sym{font-size:24px;text-align:center;font-family:"Doulos SIL","Charis SIL","Noto Sans",var(--body)}
+.snd .txt b{display:block;font-size:15px}
+.snd .txt span{font-size:14px;color:var(--muted)}
+.snd .ex{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:5px 11px;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap}
+.meaning{text-align:center;color:var(--muted);margin:0;min-height:26px}
+
+.recrow{display:flex;flex-direction:column;align-items:center;margin-top:18px}
+.rec{width:88px;height:88px;border-radius:50%;border:0;background:var(--accent);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px -6px var(--accent);touch-action:manipulation}
+.rec svg{width:34px;height:34px}
+.rec.on{animation:pulse 1.2s ease-in-out infinite}
+.rec .stop{display:none}
+.rec.on .mic{display:none}
+.rec.on .stop{display:block}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 var(--accent-soft)}50%{box-shadow:0 0 0 14px var(--accent-soft)}}
+.recstatus{font-size:14px;color:var(--muted);margin-top:8px;min-height:21px;text-align:center;font-variant-numeric:tabular-nums}
+.recstatus.err{color:var(--warn);font-weight:600}
+
+.plays{display:grid;grid-template-columns:1fr 2fr;gap:8px;margin-top:14px}
+.sources{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;justify-content:center}
+.src{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 12px;font-size:14px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:5px;color:var(--ink)}
+.src svg{width:12px;height:12px}
+.src small{font-weight:600;color:var(--muted);font-size:11px}
+.src:disabled{opacity:.4;cursor:default}
+.src.last{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.src.playing{outline:3px solid var(--accent);outline-offset:1px}
+.credits{font-size:13px;color:var(--muted);max-height:260px;overflow:auto;margin:0;padding-left:18px}
+.credits a{color:var(--muted)}
+.flag{display:inline-block;margin-left:8px;color:var(--warn)}
+.wchip .unrel{color:var(--warn);font-weight:800}
+.scorewarn{font-size:13px;color:var(--warn);margin:10px 0 0;font-weight:600}
+.pbtn{border:1px solid var(--line);background:var(--bg);border-radius:12px;padding:10px 6px;font-weight:700;font-size:15px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:6px}
+.pbtn svg{width:16px;height:16px;flex-shrink:0}
+.pbtn:disabled{opacity:.4;cursor:default}
+.pbtn.compare{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pbtn.playing{outline:3px solid var(--accent);outline-offset:1px}
+.listenfirst{display:block;margin:10px auto 0;border:0;background:none;color:var(--muted);font-size:13px;text-decoration:underline;cursor:pointer}
+
+.score{margin-top:16px;border:1px solid var(--line);border-radius:14px;padding:12px;background:var(--bg)}
+.scoremsg{margin:0;font-size:14px;color:var(--muted);text-align:center}
+.scoremsg.err{color:var(--warn);font-weight:600}
+.shead{display:flex;align-items:center;gap:14px}
+.sbig{font-family:var(--display);font-weight:800;font-size:30px;line-height:1;min-width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;border:3px solid var(--line);font-variant-numeric:tabular-nums}
+.sbig.hi{border-color:var(--r5);color:var(--r5)} .sbig.mid{border-color:var(--r3);color:var(--r3)} .sbig.lo{border-color:var(--r1);color:var(--r1)}
+.sstats{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.sstats b{color:var(--ink);font-size:16px;margin-right:4px}
+.score .words{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.wchip{display:inline-flex;align-items:center;gap:6px;border-radius:10px;padding:4px 9px;background:var(--surface);border:2px solid var(--line);font-size:16px}
+.wchip.hi{border-color:var(--r5)} .wchip.mid{border-color:var(--r3)} .wchip.lo{border-color:var(--r1)}
+.wchip.omit{border-style:dashed;color:var(--muted)} .wchip.omit b{text-decoration:line-through}
+.wsc{font-size:12px;font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums}
+.wtag{font-size:11px;font-weight:700;text-transform:uppercase;color:var(--warn)}
+.phones{display:inline-flex;align-items:flex-end;gap:2px;height:20px}
+.phones i{display:block;width:4px;border-radius:2px;background:var(--line)}
+.phones i.hi{background:var(--r5)} .phones i.mid{background:var(--r3)} .phones i.lo{background:var(--r1)}
+.snote{font-size:12px;color:var(--muted);margin:10px 0 0}
+.rate.suggested{position:relative}
+.rate.suggested::after{content:"";position:absolute;top:-5px;left:50%;width:8px;height:8px;margin-left:-4px;border-radius:50%;background:var(--accent)}
+.field{display:flex;flex-direction:column;gap:4px;padding:8px 0;border-top:1px solid var(--line)}
+.field label{font-weight:600}
+.field input{font:inherit;font-size:15px;border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:var(--bg);color:var(--ink);width:100%}
+.ratehead{font-size:14px;font-weight:700;color:var(--muted);text-align:center;margin:20px 0 8px}
+.rates{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.rate{border:2px solid var(--line);background:var(--surface);border-radius:12px;padding:8px 2px 6px;cursor:pointer;display:flex;flex-direction:column;align-items:center;line-height:1.15}
+.rate b{font-family:var(--display);font-size:22px}
+.rate span{font-size:11px;color:var(--muted);font-weight:600}
+.rate[data-r="1"] b{color:var(--r1)} .rate[data-r="2"] b{color:var(--r2)} .rate[data-r="3"] b{color:var(--r3)} .rate[data-r="4"] b{color:var(--r4)} .rate[data-r="5"] b{color:var(--r5)}
+.rate[aria-pressed="true"][data-r="1"]{border-color:var(--r1)} .rate[aria-pressed="true"][data-r="2"]{border-color:var(--r2)} .rate[aria-pressed="true"][data-r="3"]{border-color:var(--r3)} .rate[aria-pressed="true"][data-r="4"]{border-color:var(--r4)} .rate[aria-pressed="true"][data-r="5"]{border-color:var(--r5)}
+.rubric{text-align:center;font-size:14px;color:var(--muted);margin:8px 0 0;min-height:21px}
+
+.after{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}
+.hints{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px;font-size:15px}
+.hints li{display:flex;gap:8px;align-items:baseline}
+.hints li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent);flex-shrink:0;transform:translateY(-2px)}
+.sched{font-size:14px;color:var(--muted);margin:10px 0 0}
+.next{display:block;width:100%;margin-top:14px;border:0;background:var(--ink);color:var(--bg);border-radius:14px;padding:14px;font-weight:700;font-size:17px;cursor:pointer}
+.next:disabled{opacity:.35;cursor:default}
+
+.done{text-align:center;padding:30px 8px}
+.done h2{font-family:var(--display);font-size:28px;margin:0 0 6px}
+.done p{color:var(--muted);margin:0 0 18px}
+.btn{border:0;background:var(--ink);color:var(--bg);border-radius:999px;padding:11px 22px;font-weight:700;cursor:pointer}
+.btn.ghost{background:none;color:var(--ink);border:1px solid var(--line)}
+.btnrow{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+
+/* words */
+.wsum{display:flex;gap:16px;margin:14px 0 0;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
+.wsum b{color:var(--ink)}
+.group-h{font-family:var(--display);font-weight:600;font-size:18px;margin:22px 0 8px}
+.rows{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.row{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;width:100%;padding:9px 14px;border:0;border-top:1px solid var(--line);background:none;text-align:left;cursor:pointer}
+.row:first-child{border-top:0}
+.row:hover{background:var(--bg)}
+.row .de{font-weight:700;display:block;line-height:1.25}
+.row .en{font-size:14px;color:var(--muted)}
+.pill{font-size:12px;font-weight:700;border-radius:999px;padding:2px 9px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.pill.new{background:var(--line);color:var(--muted)}
+.pill.due{background:var(--good-soft);color:var(--good)}
+.pill.learn{background:var(--accent-soft);color:var(--accent)}
+.pill.later{background:var(--bg);color:var(--muted);border:1px solid var(--line)}
+
+/* settings */
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;margin-top:14px}
+.panel h2{font-family:var(--display);font-weight:600;font-size:19px;margin:0 0 10px}
+.setrow{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 0;border-top:1px solid var(--line)}
+.setrow:first-of-type{border-top:0}
+.setrow label{font-weight:600}
+.setrow small{display:block;font-weight:400;color:var(--muted);font-size:13px}
+select{font:inherit;border:1px solid var(--line);border-radius:8px;padding:5px 8px;background:var(--bg);color:var(--ink)}
+input[type=checkbox]{width:20px;height:20px;accent-color:var(--accent)}
+.seg{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.seg button{border:0;background:none;padding:5px 12px;font-size:14px;font-weight:600;color:var(--muted);cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.status{font-size:14px;margin:0 0 12px}
+.status .ok{color:var(--good);font-weight:700}
+.status .no{color:var(--warn);font-weight:700}
+.msg{font-size:14px;margin:10px 0 0;min-height:20px}
+.danger{border:0;background:none;color:var(--muted);font-size:13px;text-decoration:underline;cursor:pointer;padding:0}
+.soundtips{margin:10px 0 0;padding:0 0 0 18px;font-size:14px}
+.soundtips li{margin:3px 0}
+.soundtips .ipa-s{font-family:"Doulos SIL","Charis SIL","Noto Sans",var(--body)}
+.foot{color:var(--muted);font-size:13px;margin-top:22px}
+.foot a{color:var(--muted)}
+
+@media (max-width:400px){
+  .prompt{font-size:32px}
+  .prompt.long{font-size:24px}
+  .rate span{font-size:10px}
+}
+@media (prefers-reduced-motion: reduce){
+  *{transition:none!important;animation:none!important}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="titlebar">
+      <h1>EnVoice<span>trainer</span> <small class="ver" id="ver"></small></h1>
+      <div class="counts" aria-label="Cards left today">
+        <span class="c-due" title="Reviews due"><span id="n-due">0</span><small>due</small></span>
+        <span class="c-new" title="New cards"><span id="n-new">0</span><small>new</small></span>
+        <span class="c-again" title="Cards to repeat"><span id="n-again">0</span><small>again</small></span>
+      </div>
+    </div>
+    <nav class="tabs" role="tablist">
+      <button type="button" role="tab" id="tab-study" aria-selected="true" data-view="study">Study</button>
+      <button type="button" role="tab" id="tab-words" aria-selected="false" data-view="words">Words</button>
+      <button type="button" role="tab" id="tab-sounds" aria-selected="false" data-view="sounds">Sounds</button>
+      <button type="button" role="tab" id="tab-settings" aria-selected="false" data-view="settings">Settings</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <!-- STUDY -->
+  <section class="view" id="view-study">
+    <div class="banner" id="update-banner" hidden>
+      <span id="update-text">A new version is available.</span>
+      <button type="button" id="update-btn">Update</button>
+    </div>
+    <div class="banner" id="backup-banner" hidden>
+      <span id="backup-banner-text">You haven't backed up your progress yet.</span>
+      <button type="button" id="banner-backup">Back up</button>
+    </div>
+
+    <div class="card" id="study-card">
+      <div class="meta"><span id="c-group"></span><span class="badge" id="c-badge"></span></div>
+      <p class="prompt" id="prompt" lang="en"></p>
+      <p class="ipa" id="ipa" hidden></p>
+      <p class="phtip" id="phtip" hidden></p>
+      <p class="meaning" id="meaning" style="margin-top:6px"></p>
+            <div class="recrow">
+        <button type="button" class="rec" id="rec" aria-label="Record your pronunciation">
+          <svg class="mic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-3.08A7 7 0 0 0 19 11h-2z"/></svg>
+          <svg class="stop" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>
+        </button>
+        <div class="recstatus" id="recstatus" aria-live="polite">Read it aloud, then tap to record</div>
+      </div>
+
+      <div class="plays">
+        <button type="button" class="pbtn" id="play-me" disabled>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Me</button>
+        <button type="button" class="pbtn compare" id="play-compare" disabled>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 7h10v3l4-4-4-4v3H5v6h2V7zm10 10H7v-3l-4 4 4 4v-3h12v-6h-2v4z"/></svg><span id="cmp-label">Compare</span></button>
+      </div>
+      <div class="sources" id="sources" aria-label="Model recordings"></div>
+      <button type="button" class="listenfirst" id="listen-first">Can't speak right now? Listen to the model first</button>
+
+      <div class="score" id="score" hidden aria-live="polite"></div>
+
+      <p class="ratehead">How close was your pronunciation?</p>
+      <div class="rates" id="rates">
+        <button type="button" class="rate" data-r="1" aria-pressed="false"><b>1</b><span>Couldn't</span></button>
+        <button type="button" class="rate" data-r="2" aria-pressed="false"><b>2</b><span>Poor</span></button>
+        <button type="button" class="rate" data-r="3" aria-pressed="false"><b>3</b><span>OK</span></button>
+        <button type="button" class="rate" data-r="4" aria-pressed="false"><b>4</b><span>Good</span></button>
+        <button type="button" class="rate" data-r="5" aria-pressed="false"><b>5</b><span>Native</span></button>
+      </div>
+      <p class="rubric" id="rubric"></p>
+
+      <div class="after" id="after" hidden>
+        <ul class="hints" id="hints"></ul>
+        <p class="sched" id="sched"></p>
+      </div>
+      <button type="button" class="next" id="next" disabled>Next</button>
+    </div>
+
+    <div class="card done" id="done" hidden>
+      <h2>All done for today!</h2>
+      <p id="done-text">No cards left for today.</p>
+      <div class="btnrow">
+        <button type="button" class="btn" id="more-new">Learn 10 more new cards</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORDS -->
+  <section class="view" id="view-words" hidden>
+    <div class="wsum" id="wsum"></div>
+    <div id="wlist"></div>
+  </section>
+
+  <!-- SOUNDS -->
+  <section class="view" id="view-sounds" hidden>
+    <p class="status" style="margin:14px 0 0">The IPA symbols of American English, compared to Spanish. Tap an example to hear it. IPA is from Wiktionary.</p>
+    <div id="sounds-list"></div>
+  </section>
+
+  <!-- SETTINGS -->
+  <section class="view" id="view-settings" hidden>
+    <div class="panel">
+      <h2>Your progress</h2>
+      <p class="status" id="store-status"></p>
+      <div class="btnrow" style="justify-content:flex-start">
+        <button type="button" class="btn" id="do-backup">Back up now</button>
+        <button type="button" class="btn ghost" id="do-restore">Restore from backup</button>
+        <input type="file" id="restore-file" accept="application/json,.json" hidden>
+      </div>
+      <p class="msg" id="backup-msg" aria-live="polite"></p>
+    </div>
+
+    <div class="panel">
+      <h2>Study</h2>
+      <div class="setrow">
+        <label for="new-per-day">New cards per day</label>
+        <select id="new-per-day">
+          <option value="5">5</option><option value="10">10</option><option value="15">15</option><option value="20">20</option><option value="30">30</option>
+        </select>
+      </div>
+      <div class="setrow">
+        <label for="autoplay">Auto-compare after recording<small>Plays your recording, then the model</small></label>
+        <input type="checkbox" id="autoplay">
+      </div>
+      <div class="setrow">
+        <label for="trim">Trim silence<small>Cuts the quiet part before and after you speak</small></label>
+        <input type="checkbox" id="trim">
+      </div>
+      <div class="setrow">
+        <label>Model speed</label>
+        <div class="seg" role="group" aria-label="Model speed">
+          <button type="button" id="spd-normal" aria-pressed="true">Normal</button>
+          <button type="button" id="spd-slow" aria-pressed="false">Slow</button>
+        </div>
+      </div>
+      <div class="setrow">
+        <label>Phone voice<small id="voice-name">Looking for a voice…</small></label>
+        <button type="button" class="btn ghost" id="voice-test" style="padding:6px 14px;font-size:14px">Test</button>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h2>Pronunciation scoring</h2>
+      <p class="status">Sends each recording to Microsoft Azure for a score. Recordings aren't stored by the app.</p>
+      <div class="setrow">
+        <label for="score-on">Score my recordings</label>
+        <input type="checkbox" id="score-on">
+      </div>
+      <div class="field">
+        <label for="score-url">Server address</label>
+        <input type="url" id="score-url" placeholder="https://….azurewebsites.net/api/assess" autocomplete="off" autocapitalize="off" spellcheck="false">
+      </div>
+      <div class="field">
+        <label for="score-pass">Passphrase</label>
+        <input type="password" id="score-pass" autocomplete="off" autocapitalize="off" spellcheck="false">
+      </div>
+      <div class="btnrow" style="justify-content:flex-start;margin-top:10px">
+        <button type="button" class="btn ghost" id="score-test">Test connection</button>
+      </div>
+      <p class="msg" id="score-msg" aria-live="polite"></p>
+    </div>
+
+    <div class="panel">
+      <h2>Native recordings</h2>
+      <p class="status" id="native-summary">Recordings by American speakers from Wiktionary / Wikimedia Commons, used under their licenses.</p>
+      <ul class="credits" id="credits"></ul>
+    </div>
+
+    <div class="panel">
+      <h2>Keyboard shortcuts</h2>
+      <p class="status" style="margin:0">R record · M play me · O play the native or Azure model · C compare · 1–5 rate · Enter next</p>
+    </div>
+
+    <p class="foot">
+      EnVoice Trainer v<span id="ver-foot"></span> · Recordings are never saved, only your ratings and schedule.<br>
+      <button type="button" class="danger" id="reset">Reset all progress</button>
+    </p>
+  </section>
+</main>
+
+<script>
+/* ==================== DATA ====================
+   group | word | the trap, shown after the first try
+   About 150 American English words that trip up fluent Spanish speakers.
+   The word is the card's id: fixing a typo resets that card.
+   (Inside the app a card is { id, group, de: the word, en: the note }: the field names come from Sprechtrainer.)
+   tools/build_cards.py reads this list to fetch the IPA and the recordings. */
+const APP_VERSION = "0.1";
+
+const VOCAB_RAW = `Vowels: ee vs i|ship|Short, relaxed i, a little toward e. Not "sheep".
+Vowels: ee vs i|sheep|Long, tense ee: smile and hold it.
+Vowels: ee vs i|live|Short i: "liv". A long ee makes it "leave".
+Vowels: ee vs i|leave|Long ee: "leev".
+Vowels: ee vs i|sit|Short, relaxed i. A long ee makes it "seat".
+Vowels: ee vs i|seat|Long ee.
+Vowels: ee vs i|fill|Short i. A long ee makes it "feel".
+Vowels: ee vs i|feel|Long ee, then a dark l with the tongue pulled back.
+Vowels: ee vs i|beach|Long ee! A short i turns it into a rude word.
+Vowels: ee vs i|sheet|Long ee! A short i turns it into a rude word.
+Vowels: ee vs i|busy|"BIZ-ee": the u sounds like a short i, and the s buzzes like z.
+Vowels: ee vs i|women|"WIM-in": the o sounds like a short i.
+Vowels: cat, cut, hot|cat|æ: open your mouth as for a, but say e. Between Spanish a and e.
+Vowels: cat, cut, hot|cut|ʌ: a short, relaxed "uh", mouth half open. Not u.
+Vowels: cat, cut, hot|hot|ɑ: a wide-open a, close to Spanish a. Not o.
+Vowels: cat, cut, hot|bad|æ, held a little longer: vowels stretch before b, d, g.
+Vowels: cat, cut, hot|bed|Like Spanish e. Don't open it into "bad".
+Vowels: cat, cut, hot|man|æ: "maen". Not Spanish "man".
+Vowels: cat, cut, hot|money|"MUH-nee": the o is ʌ, a short "uh".
+Vowels: cat, cut, hot|love|"luhv": the o is ʌ, not o.
+Vowels: cat, cut, hot|country|"KUN-tree": ou is ʌ here.
+Vowels: cat, cut, hot|does|"duz": ʌ, and the s buzzes like z.
+Vowels: full vs fool|full|Short, relaxed ʊ, lips loose. A long oo makes it "fool".
+Vowels: full vs fool|fool|Long, tight oo, lips rounded.
+Vowels: full vs fool|pull|Short ʊ. A long oo makes it "pool".
+Vowels: full vs fool|pool|Long oo.
+Vowels: full vs fool|good|Short ʊ, like in "full". Not "gud" with Spanish u.
+Vowels: full vs fool|food|Long oo.
+Vowels: full vs fool|could|"kʊd": short ʊ, and the l is silent.
+Vowels: full vs fool|woman|"WʊM-un": short ʊ, then a weak "un".
+Swallowed syllables|comfortable|"KUMF-ter-bul": 3 syllables, not com-for-ta-ble.
+Swallowed syllables|vegetable|"VEJ-tuh-bul": 3 syllables, not ve-ge-ta-ble.
+Swallowed syllables|chocolate|"CHAWK-lit": 2 syllables.
+Swallowed syllables|interesting|"IN-truh-sting": 3 syllables, stress on the first.
+Swallowed syllables|different|"DIF-rent": 2 syllables.
+Swallowed syllables|every|"EV-ree": 2 syllables.
+Swallowed syllables|family|"FAM-lee" or "FAM-uh-lee", with æ in the first syllable.
+Swallowed syllables|temperature|"TEM-pruh-cher": 3 syllables.
+Swallowed syllables|restaurant|"RES-tuh-rahnt" or "REST-rahnt": stress on the first.
+Swallowed syllables|business|"BIZ-niss": 2 syllables; the u sounds like i.
+Swallowed syllables|favorite|"FAY-vrit": 2 syllables.
+Swallowed syllables|camera|"KAM-ruh": 2 syllables.
+s + consonant|Spanish|Start straight on the s: "SPAN-ish". No "e" before it.
+s + consonant|school|"skool": no "e" before it.
+s + consonant|street|s-t-r with no vowel before or between.
+s + consonant|strength|s-t-r at the start and ng-th at the end.
+s + consonant|study|"STUH-dee": no "e" before it.
+s + consonant|special|"SPESH-ul": no "e" before it.
+s + consonant|sky|"skai": no "e" before it.
+s + consonant|small|"smawl": no "e" before it.
+s + consonant|snow|"snoh": no "e" before it.
+s + consonant|strategy|"STRAT-uh-jee": no "e" before it; stress on the first.
+Consonant endings|months|"munths": ʌ, then n-th-s. If th-s is too hard, "munts" is acceptable.
+Consonant endings|sixth|"siksth": k-s-th at the end.
+Consonant endings|sixths|"siksths": famously hard. k-s-th-s.
+Consonant endings|clothes|Most Americans say "klohz", like "close".
+Consonant endings|texts|"teksts": k-s-t-s.
+Consonant endings|asked|"askt": one syllable.
+Consonant endings|fifth|f, then th: "fifth".
+Consonant endings|twelfth|l-f-th at the end.
+Consonant endings|world|"wurld": one syllable, r and l together.
+th|three|Tongue between the teeth, like the z in Spain's "zapato": "θree". Not "tree".
+th|think|θ, tongue between the teeth. Not "tink" or "sink".
+th|thought|θ, then a wide "aw": "θawt".
+th|through|"θroo": sounds just like "threw".
+th|though|Voiced th (ð), like a soft Spanish d in "cada": "ðoh".
+th|thorough|"THUR-oh": θ, then a stressed er.
+th|breathe|Verb: long ee and a voiced ð at the end.
+th|breath|Noun: short e and a voiceless θ at the end.
+th|birthday|θ in the middle: "BURTH-day".
+th|Thursday|θ, then a stressed er: "THURZ-day".
+th|mouth|θ at the end, not t: "mowθ".
+b and v|very|v: upper teeth on the lower lip. Not "berry".
+b and v|vote|v, not b: "boat" is another word.
+b and v|voice|v at the start, and "oy" like Spanish "hoy".
+b and v|never|v in the middle: keep the teeth on the lip.
+b and v|believe|b at the start, v at the end: "bih-LEEV".
+b and v|nervous|v in the middle: "NUR-vus".
+b and v|visit|v, and the s buzzes like z: "VIZ-it".
+b and v|obvious|b, then v right after: "AHB-vee-us".
+z and s|zero|z: a buzzing s, like a bee. "ZEER-oh".
+z and s|easy|"EE-zee": the s buzzes.
+z and s|music|"MYOO-zik": the s buzzes.
+z and s|president|"PREZ-ih-dent": the s buzzes.
+z and s|lose|"looz": a buzzing z at the end. "loose" ends in a real s.
+z and s|loose|"loos": a real, sharp s.
+z and s|cousin|"KUZ-in": ʌ, and the s buzzes.
+z and s|is|"iz": the s buzzes, even in such a small word.
+h|hold|h is only a breath, much softer than Spanish j.
+h|behind|A soft h in the middle: "bih-HAIND".
+h|who|The w is silent: "hoo".
+h|whole|The w is silent: "hohl", just like "hole".
+h|hungry|A soft h, then ʌ: "HUNG-gree".
+h|hotel|A soft h, and stress on the second syllable: "hoh-TEL".
+h|hour|The h is silent: "OW-er", like "our".
+h|honest|The h is silent: "AH-nist".
+-ed endings|walked|"wawkt": -ed is just a t. One syllable.
+-ed endings|wanted|"WAHN-tid": after t or d, -ed adds a syllable.
+-ed endings|called|"kawld": -ed is just a d. One syllable.
+-ed endings|laughed|"laft": -ed is just a t.
+-ed endings|needed|"NEE-did": after d, -ed adds a syllable.
+-ed endings|washed|"washt": one syllable.
+-ed endings|stopped|"stahpt": one syllable.
+-ed endings|played|"playd": one syllable.
+-ed endings|finished|"FIN-isht": 2 syllables, not 3.
+-ed endings|decided|"dih-SAI-did": the extra syllable comes from the d.
+Silent letters|debt|Silent b: "det".
+Silent letters|doubt|Silent b: "dowt".
+Silent letters|salmon|Silent l: "SAM-un".
+Silent letters|island|Silent s: "AI-lund".
+Silent letters|receipt|Silent p: "rih-SEET".
+Silent letters|knife|Silent k: "naif".
+Silent letters|know|Silent k: "noh".
+Silent letters|listen|Silent t: "LIS-un".
+Silent letters|castle|Silent t: "KAS-ul".
+Silent letters|walk|Silent l: "wawk".
+Silent letters|subtle|Silent b: "SUT-ul".
+Silent letters|foreign|Silent g: "FOR-in".
+Silent letters|Wednesday|The first d is silent: "WENZ-day".
+Word stress|photograph|Stress on the first syllable: "FOH-tuh-graf".
+Word stress|photography|The stress moves to the second: "fuh-TAH-gruh-fee".
+Word stress|photographer|Stress on the second: "fuh-TAH-gruh-fer".
+Word stress|a record|Noun: stress on the first, "REK-erd".
+Word stress|to record|Verb: stress on the second, "rih-KORD".
+Word stress|a present|Noun: stress on the first, "PREZ-unt".
+Word stress|to present|Verb: stress on the second, "prih-ZENT".
+Word stress|economy|Stress on the second: "ih-KAH-nuh-mee".
+Word stress|economic|Stress on the third: "ee-kuh-NAH-mik".
+Word stress|determine|Stress on the second, and it ends in "min", not "mine": "dih-TUR-min".
+Word stress|analysis|Stress on the second: "uh-NAL-uh-sis".
+Word stress|Canada|Stress on the first: "KAN-uh-duh".
+Word stress|Canadian|The stress moves to the second: "kuh-NAY-dee-un".
+American t and r|water|"WAH-der": a t between vowels becomes a quick tap, like the r in Spanish "pero".
+American t and r|better|"BEH-der": tapped t.
+American t and r|little|"LIDL": tapped t, and the l makes its own syllable.
+American t and r|city|"SIH-dee": tapped t.
+American t and r|party|"PAR-dee": tapped t, even after r.
+American t and r|button|"BUH-ʔn": the t becomes a little catch in the throat.
+American t and r|red|American r: tongue curled back, never touching the roof. Not tapped or rolled.
+American t and r|girl|"gurl": one syllable, curled er and a dark l.
+American t and r|mirror|"MEER-er": two r's, and the tongue never taps.
+American t and r|rural|"RUR-ul": the tongue stays curled from start to end.
+American t and r|squirrel|"SKWUR-ul": just 2 syllables.
+Notorious words|colonel|Sounds exactly like "kernel": "KUR-nul".
+Notorious words|specifically|"spuh-SIF-ik-lee": no "e" before the s; stress on the second.
+Notorious words|particularly|"per-TIK-yuh-ler-lee": 5 syllables, stress on the second.
+Notorious words|entrepreneur|"ahn-truh-pruh-NUR": stress on the last syllable.
+Notorious words|thoroughly|"THUR-oh-lee": θ, then a stressed er.
+Notorious words|anonymous|"uh-NAH-nuh-mus": stress on the second.
+Notorious words|phenomenon|"fuh-NAH-muh-nahn": stress on the second.
+Notorious words|hierarchy|"HAI-er-ar-kee": 4 syllables.
+Notorious words|recipe|"RES-uh-pee": 3 syllables; the final e is said.
+Notorious words|February|"FEB-yoo-air-ee": most Americans drop the first r.
+Notorious words|pronunciation|"pruh-nun-see-AY-shun": not "pro-NOUN-ciation".
+Notorious words|queue|Just "kyoo": the "ueue" is silent.
+Notorious words|jewelry|"JOOL-ree": 2 syllables.
+Notorious words|epitome|"ih-PIT-uh-mee": 4 syllables; the final e is said.`;
+
+const CARDS = [];
+const seenIds = new Set();
+VOCAB_RAW.split("\n").forEach(line => {
+  const [group, de, en] = line.split("|").map(s => s.trim());
+  if (!de || seenIds.has(de)) return;
+  seenIds.add(de);
+  CARDS.push({ id: de, group, de, en });
+});
+const GROUPS = [...new Set(CARDS.map(c => c.group))];
+
+/* ==================== LOGIC (pure functions) ==================== */
+const DAY_MS = 86400000;
+// Day number in local time, with the day rolling over at 4 am.
+function dayNum(ts){
+  const d = new Date(ts);
+  return Math.floor((ts - d.getTimezoneOffset() * 60000 - 4 * 3600000) / DAY_MS);
+}
+
+/* Rating → schedule.
+   1–2: card repeats later in this session (and counts as due until passed).
+   3–5: interval grows; first pass gives 1 / 2 / 4 days.
+   failedThisSession: a card that was rated 1–2 earlier today gets a short interval. */
+function schedule(prev, rating, today, failedThisSession){
+  const s = prev ? { ...prev } : { iv: 0, ease: 2.5, reps: 0, lapses: 0 };
+  s.last = today;
+  if (rating <= 2){
+    if (s.reps > 0){
+      if (s.iv > 0) s.lapses++;
+      s.ease = Math.max(1.3, +(s.ease - (rating === 1 ? 0.2 : 0.15)).toFixed(2));
+    }
+    s.iv = 0;
+    s.due = today;
+    return { state: s, again: true };
+  }
+  let iv;
+  if (failedThisSession) iv = rating === 5 ? 2 : 1;
+  else if (s.iv === 0) iv = rating === 3 ? 1 : rating === 4 ? 2 : 4;
+  else if (rating === 3) iv = Math.max(s.iv + 1, Math.round(s.iv * 1.2));
+  else if (rating === 4) iv = Math.max(s.iv + 1, Math.round(s.iv * s.ease));
+  else iv = Math.max(s.iv + 2, Math.round(s.iv * s.ease * 1.3));
+  if (rating === 3) s.ease = Math.max(1.3, +(s.ease - 0.05).toFixed(2));
+  if (rating === 5) s.ease = Math.min(3.0, +(s.ease + 0.1).toFixed(2));
+  s.iv = Math.min(iv, 365);
+  s.reps++;
+  s.due = today + s.iv;
+  return { state: s, again: false };
+}
+
+/* Today's queue: due reviews first (oldest first), then new cards up to the daily allowance. */
+function buildQueue(cards, states, today, newAllowance){
+  const due = cards.filter(c => states[c.id] && states[c.id].due <= today)
+                   .sort((a, b) => states[a.id].due - states[b.id].due);
+  const fresh = cards.filter(c => !states[c.id]).slice(0, Math.max(0, newAllowance));
+  return [...due.map(c => ({ id: c.id, isNew: false, failed: states[c.id].iv === 0 })),
+          ...fresh.map(c => ({ id: c.id, isNew: true, failed: false }))];
+}
+
+/* Pronunciation hints: in this app each card carries its own note (card.en), so there are no generated hints. */
+function findHints(){ return []; }
+/* Silence trimming: find where speech starts and ends in mono samples.
+   Works on 10 ms frames; the threshold adapts to the room's noise floor. */
+function findSpeechBounds(samples, sampleRate, opts = {}){
+  const padBefore = opts.padBefore ?? 0.12, padAfter = opts.padAfter ?? 0.2;
+  const frame = Math.max(1, Math.round(sampleRate * 0.01));
+  const n = Math.floor(samples.length / frame);
+  if (n < 5) return null;
+  const rms = new Float32Array(n);
+  for (let f = 0; f < n; f++){
+    let sum = 0;
+    for (let i = f * frame, e = i + frame; i < e; i++) sum += samples[i] * samples[i];
+    rms[f] = Math.sqrt(sum / frame);
+  }
+  const sorted = Array.from(rms).sort((a, b) => a - b);
+  const noise = sorted[Math.floor(n * 0.15)];
+  const peak = sorted[n - 1];
+  if (peak < 0.003) return null;                       // nothing but silence
+  const thr = Math.max(noise * 2.5, peak * 0.06, 0.002);
+  // core of the speech = at least 3 consecutive frames (30 ms) above the threshold, so clicks don't count
+  const loud = f => rms[f] > thr;
+  let first = -1, last = -1;
+  for (let f = 0; f + 2 < n; f++) if (loud(f) && loud(f + 1) && loud(f + 2)){ first = f; break; }
+  for (let f = n - 1; f - 2 >= 0; f--) if (loud(f) && loud(f - 1) && loud(f - 2)){ last = f; break; }
+  if (first < 0 || last < first) return null;
+  // Word edges can be quiet and short: a final "t" after "f" (Saft) is a 10-20 ms burst after a pause,
+  // a first "f" or "h" is soft. Extend over any sound above a much lower threshold within a window
+  // around the core, but skip the first and last moments of the recording, where the taps are.
+  const soft = Math.max(noise * 2, peak * 0.012, 0.0012);
+  const edgeSkip = Math.round(0.08 * sampleRate / frame);
+  const tailWin = Math.round(0.6 * sampleRate / frame), headWin = Math.round(0.3 * sampleRate / frame);
+  let tail = last, head = first;
+  for (let f = last + 1; f <= Math.min(n - 1 - edgeSkip, last + tailWin); f++) if (rms[f] > soft) tail = f;
+  for (let f = first - 1; f >= Math.max(edgeSkip, first - headWin); f--) if (rms[f] > soft) head = f;
+  const t = fr => fr * frame / sampleRate;
+  const start = Math.max(0, Math.min(t(first) - padBefore, t(head) - 0.08));
+  const end = Math.min(samples.length / sampleRate, Math.max(t(last + 1) + padAfter, t(tail + 1) + 0.12));
+  if (end - start < 0.15) return null;
+  return { start, end };
+}
+
+/* Mono 16-bit PCM WAV from Float32 samples (plays everywhere, also with the iPhone's silent switch on). */
+function encodeWav(samples, sampleRate){
+  const buf = new ArrayBuffer(44 + samples.length * 2);
+  const v = new DataView(buf);
+  const str = (o, s) => { for (let i = 0; i < s.length; i++) v.setUint8(o + i, s.charCodeAt(i)); };
+  str(0, "RIFF"); v.setUint32(4, 36 + samples.length * 2, true); str(8, "WAVE");
+  str(12, "fmt "); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true);
+  v.setUint32(24, sampleRate, true); v.setUint32(28, sampleRate * 2, true);
+  v.setUint16(32, 2, true); v.setUint16(34, 16, true);
+  str(36, "data"); v.setUint32(40, samples.length * 2, true);
+  for (let i = 0, o = 44; i < samples.length; i++, o += 2){
+    const s = Math.max(-1, Math.min(1, samples[i]));
+    v.setInt16(o, s < 0 ? s * 0x8000 : s * 0x7fff, true);
+  }
+  return buf;
+}
+/* Downsample mono PCM (fallback when OfflineAudioContext isn't available).
+   Averages each output sample's source window, which doubles as a crude low-pass filter. */
+function downsample(pcm, srIn, srOut){
+  if (srIn === srOut) return pcm;
+  const ratio = srIn / srOut, n = Math.floor(pcm.length / ratio), out = new Float32Array(n);
+  for (let i = 0; i < n; i++){
+    const a = Math.floor(i * ratio), b = Math.min(pcm.length, Math.floor((i + 1) * ratio));
+    let s = 0; for (let j = a; j < b; j++) s += pcm[j];
+    out[i] = b > a ? s / (b - a) : pcm[a] || 0;
+  }
+  return out;
+}
+
+/* Azure pronunciation assessment → what the app shows.
+   Handles both the flat REST shape and the nested "PronunciationAssessment" shape. */
+function parseAssessment(json){
+  if (!json || json.RecognitionStatus !== "Success") return { ok: false, reason: (json && json.RecognitionStatus) || "NoResult" };
+  const nb = json.NBest && json.NBest[0];
+  if (!nb) return { ok: false, reason: "NoResult" };
+  const pa = nb.PronunciationAssessment || nb;
+  const num = v => (typeof v === "number" ? Math.round(v) : null);
+  const words = (nb.Words || []).map(w => {
+    const p = w.PronunciationAssessment || w;
+    return {
+      word: w.Word,
+      score: num(p.AccuracyScore),
+      error: p.ErrorType || "None",
+      phones: (w.Phonemes || []).map(ph => num((ph.PronunciationAssessment || ph).AccuracyScore)).filter(v => v !== null),
+      // for English, Azure names each sound and what it heard instead (NBestPhonemes)
+      sounds: (w.Phonemes || []).map(ph => {
+        const pp = ph.PronunciationAssessment || ph;
+        const nb = (pp.NBestPhonemes || [])[0];
+        return { sym: ph.Phoneme || "", score: num(pp.AccuracyScore), heard: nb ? nb.Phoneme : "" };
+      })
+    };
+  });
+  return {
+    ok: true,
+    overall: num(pa.PronScore ?? pa.PronunciationScore ?? pa.AccuracyScore),
+    accuracy: num(pa.AccuracyScore), fluency: num(pa.FluencyScore), completeness: num(pa.CompletenessScore),
+    heard: nb.Display || nb.Lexical || "",
+    words
+  };
+}
+function suggestRating(score){
+  if (score === null || score === undefined) return 0;
+  return score >= 90 ? 5 : score >= 78 ? 4 : score >= 60 ? 3 : score >= 40 ? 2 : 1;
+}
+/* IPA: split a transcription into sounds, and explain each for a Spanish speaker. */
+const IPA_INFO = {
+  // vowels
+  "iː": ["long ee", "Like Spanish i, but longer and tenser: smile and hold it (sheep, seat)."],
+  "i":  ["ee", "A tight Spanish i (happy, city)."],
+  "ɪ":  ["short i", "Relaxed, a little toward e. Shorter and looser than Spanish i (ship, sit). Not 'sheep'!"],
+  "eɪ": ["ay", "Like Spanish 'ei' in 'rey' (day, late)."],
+  "ɛ":  ["short e", "Like the e in Spanish 'perro' (bed, said)."],
+  "æ":  ["a as in cat", "Mouth open as for a, tongue as for e: between the two. No Spanish equivalent (cat, man)."],
+  "ɑ":  ["ah", "A wide-open a, close to Spanish a (hot, father)."],
+  "ʌ":  ["short uh", "A short, relaxed 'a', mouth half open (cut, love, money). Not Spanish u or o!"],
+  "ɔ":  ["aw", "An open o; many Americans say it like ɑ (thought, law)."],
+  "oʊ": ["oh", "Spanish o gliding toward u (go, home)."],
+  "ʊ":  ["short oo", "Looser than Spanish u, lips relaxed (full, good, look)."],
+  "uː": ["long oo", "Spanish u held longer, lips tight (fool, food)."],
+  "u":  ["oo", "A tight Spanish u (to, influence)."],
+  "aɪ": ["eye", "Like Spanish 'ai' in 'aire' (time, my)."],
+  "aʊ": ["ow", "Like Spanish 'au' in 'causa' (now, house)."],
+  "ɔɪ": ["oy", "Like Spanish 'oy' in 'hoy' (boy, voice)."],
+  "ə":  ["schwa", "The most common English sound: a weak, short 'uh' in unstressed syllables (about, sofa). Never a full Spanish vowel."],
+  "ɚ":  ["unstressed er", "A schwa said with the tongue curled back, like the -er in water and better."],
+  "ɝ":  ["stressed er", "Tongue curled back, lips a little rounded, with no vowel before it (bird, world, girl)."],
+  // consonants
+  "θ":  ["th (voiceless)", "Like the z in Spain's 'zapato': tongue between the teeth (think, three)."],
+  "ð":  ["th (voiced)", "Like the soft Spanish d in 'cada', with the tongue a bit further forward (this, though)."],
+  "ɹ":  ["American r", "Tongue curled back, never touching the roof of the mouth. Not tapped or rolled (red, very)."],
+  "ɾ":  ["quick tap", "The quick tap of Spanish r in 'pero': what Americans do with a t between vowels (water, city)."],
+  "ʔ":  ["glottal stop", "A tiny catch in the throat instead of a t (button, mountain)."],
+  "v":  ["v", "Upper teeth on the lower lip, with buzz. Never a Spanish b (very, vote)."],
+  "b":  ["b", "Lips fully closed every time, even between vowels (about, baby). Never the soft Spanish b."],
+  "d":  ["d", "Tongue behind the upper teeth, always firm. Never the soft Spanish d in 'nada'."],
+  "ɡ":  ["g", "Always firm, even between vowels. Never the soft Spanish g in 'lago'."],
+  "z":  ["z", "A buzzing s, like a bee (zero, busy, is)."],
+  "s":  ["s", "Like Spanish s."],
+  "ʃ":  ["sh", "As in 'shh!' (she, nation)."],
+  "ʒ":  ["zh", "A buzzing sh, like the Argentinian 'll' in 'calle' (vision, measure)."],
+  "t͡ʃ": ["ch", "Like Spanish ch (church, much)."],
+  "d͡ʒ": ["j", "A ch with voice, like an Argentinian 'y' with a d before it (just, change)."],
+  "h":  ["h", "Only a breath, much softer than Spanish j (hot, hope)."],
+  "j":  ["y", "Like Spanish y in 'yo', but softer (yes, you)."],
+  "w":  ["w", "Like the u in Spanish 'huevo' (we, world)."],
+  "ŋ":  ["ng", "The n in Spanish 'tengo', with no g after it (sing, thing)."],
+  "l":  ["l", "Like Spanish l at the start of a syllable; at the end, darker, with the tongue pulled back (feel, world)."],
+  "p":  ["p", "At the start of a stressed syllable, add a puff of air: 'p-h' (pen, people)."],
+  "t":  ["t", "At the start of a stressed syllable, add a puff of air (top, ten). Between vowels it often becomes a tap [ɾ]."],
+  "k":  ["k", "At the start of a stressed syllable, add a puff of air (cat, cold)."],
+  "f":  ["f", "As in Spanish."],
+  "m":  ["m", "As in Spanish."],
+  "n":  ["n", "As in Spanish."],
+  "n̩":  ["syllabic n", "The n is a syllable on its own, with no vowel before it (button ≈ 'buh-n')."],
+  "l̩":  ["syllabic l", "The l is a syllable on its own, with no vowel before it (little ≈ 'li-dl')."],
+  // marks
+  "ˈ": ["stress", "The syllable after this mark is stressed: louder, longer and higher."],
+  "ˌ": ["secondary stress", "A lighter stress on the syllable after this mark."]
+};
+// other spellings of the same sounds (Wiktionary and Azure write some differently)
+const IPA_ALIAS = { "tʃ": "t͡ʃ", "ʧ": "t͡ʃ", "dʒ": "d͡ʒ", "ʤ": "d͡ʒ", "g": "ɡ", "r": "ɹ", "ɜː": "ɝ", "ɜ": "ɝ", "ɜ˞": "ɝ", "ɝː": "ɝ",
+                    "əʊ": "oʊ", "o": "oʊ", "e": "eɪ", "ɒ": "ɑ", "ɑː": "ɑ", "ɔː": "ɔ", "a": "ɑ", "ɐ": "ʌ", "ɹ̩": "ɚ", "ə˞": "ɚ", "ɪ̈": "ɪ", "ʉ": "uː", "i:": "iː" };
+const IPA_MULTI = ["t͡ʃ", "d͡ʒ", "tʃ", "dʒ", "eɪ", "aɪ", "ɔɪ", "aʊ", "oʊ", "əʊ"];
+function tokenizeIpa(str){
+  const out = [];
+  const s = (str || "").normalize("NFD").replace(/[\[\]\/]/g, "");
+  let i = 0;
+  while (i < s.length){
+    const ch = s[i];
+    if (ch === " "){ out.push({ sym: " ", space: true }); i++; continue; }
+    if (ch === "ˈ" || ch === "ˌ" || ch === "." || ch === "‿"){ out.push({ sym: ch, mark: true }); i++; continue; }
+    let sym = IPA_MULTI.find(m => s.startsWith(m.normalize("NFD"), i));
+    sym = sym ? sym.normalize("NFD") : ch;
+    i += sym.length;
+    if (sym.endsWith("͡") && i < s.length){ sym += s[i]; i++; }          // tie bar: t͡s
+    while (i < s.length && (/[̀-ͯ]/.test(s[i]) || s[i] === "ː" || s[i] === "ˑ")){
+      sym += s[i]; i++;
+      if (sym.endsWith("͡") && i < s.length){ sym += s[i]; i++; }
+    }
+    out.push({ sym: sym.normalize("NFC") });
+  }
+  return out;
+}
+/* Explanation for one token: exact, alias, then without length/diacritics. */
+function ipaInfo(sym){
+  const tries = [sym, IPA_ALIAS[sym], sym.replace(/ː/g, ""), sym.normalize("NFD").replace(/[̀-͢͠-ͯ]/g, "").normalize("NFC")];
+  for (const t of tries){
+    if (!t) continue;
+    if (IPA_INFO[t]) return { key: t, name: IPA_INFO[t][0], tip: IPA_INFO[t][1] + (t !== sym && /ː/.test(sym) ? " Held long." : "") };
+    if (IPA_ALIAS[t] && IPA_INFO[IPA_ALIAS[t]]) return { key: IPA_ALIAS[t], name: IPA_INFO[IPA_ALIAS[t]][0], tip: IPA_INFO[IPA_ALIAS[t]][1] };
+  }
+  return null;
+}
+/* ==================== END LOGIC ==================== */
+
+/* ==================== STORAGE ==================== */
+const STORE_KEY = "envoicetrainer-v1";
+const DEFAULT_STORE = () => ({
+  app: "envoicetrainer", version: 1,
+  cards: {},
+  daily: { day: -1, newDone: 0, extra: 0 },
+  settings: { newPerDay: 10, autoplay: true, slow: false, trim: true, score: true, scoreUrl: "", scorePass: "" },
+  lastBackup: null
+});
+let store = DEFAULT_STORE();
+let storageOk = true;
+function load(){
+  try{
+    const raw = localStorage.getItem(STORE_KEY);
+    if (raw){
+      const parsed = JSON.parse(raw);
+      if (parsed && parsed.app === "envoicetrainer"){
+        store = { ...DEFAULT_STORE(), ...parsed,
+          settings: { ...DEFAULT_STORE().settings, ...(parsed.settings || {}) },
+          daily: { ...DEFAULT_STORE().daily, ...(parsed.daily || {}) } };
+      }
+    }
+  }catch(e){ storageOk = false; }
+}
+function save(){
+  try{ localStorage.setItem(STORE_KEY, JSON.stringify(store)); storageOk = true; }
+  catch(e){ storageOk = false; }
+}
+let persisted = null;
+async function askPersist(){
+  try{
+    if (navigator.storage && navigator.storage.persisted){
+      persisted = await navigator.storage.persisted();
+      if (!persisted && navigator.storage.persist) persisted = await navigator.storage.persist();
+    }
+  }catch(e){}
+  renderStoreStatus();
+}
+const isStandalone = () => (window.matchMedia && matchMedia("(display-mode: standalone)").matches) || navigator.standalone === true;
+const hasProgress = () => Object.keys(store.cards).length > 0;
+
+/* ==================== SPEECH (model voice) ==================== */
+const synth = window.speechSynthesis;
+let voice = null;
+let modelFiles = {}, modelVoice = "", nativeCards = {}, ipaCards = {};
+const nativeEl = new Audio(); nativeEl.preload = "auto";
+function pickVoice(){
+  if (!synth) return;
+  const de = synth.getVoices().filter(v => /^en([-_]|$)/i.test(v.lang));   // (named "de" from Sprechtrainer: the English voices)
+  const score = v => (/en[-_]US/i.test(v.lang) ? 4 : 0) + (/premium|enhanced|natural|neural/i.test(v.name) ? 3 : 0) + (/samantha|ava|zoe|allison|google us/i.test(v.name) ? 2 : 0);
+  de.sort((a, b) => score(b) - score(a));
+  voice = de[0] || null;
+  const el = document.getElementById("voice-name");
+  if (!el) return;
+  if (modelVoice) el.textContent = `${modelVoice} (recorded, ${Object.keys(modelFiles).length} cards)`;
+  else el.textContent = voice ? `${voice.name} (device voice)` : (synth.getVoices().length ? "No English voice installed. Add one in your phone's settings." : "Looking for a voice…");
+}
+if (synth){ pickVoice(); synth.onvoiceschanged = pickVoice; }
+/* Recorded model voice (Azure neural TTS files in audio/). Falls back to the device voice
+   for any text without a file, or when the files can't be loaded. */
+const modelEl = new Audio();   // one element, reused, so iOS keeps it unlocked after the first tap
+modelEl.preload = "auto";
+async function loadModelAudio(){
+  try{
+    const res = await fetch("audio/manifest.json", { cache: "no-cache" });
+    if (!res.ok) return;
+    const m = await res.json();
+    modelFiles = m.files || {};
+    modelVoice = (m.voice || "").replace(/^en-US-|Neural$/g, "");
+  }catch(e){}
+  try{
+    const r2 = await fetch("audio/native/manifest.json", { cache: "no-cache" });
+    if (r2.ok) nativeCards = (await r2.json()).cards || {};
+  }catch(e){}
+  try{
+    const r3 = await fetch("data/ipa.json", { cache: "no-cache" });
+    if (r3.ok) ipaCards = (await r3.json()).cards || {};
+  }catch(e){}
+  if (cur && cur.revealed) renderIpa();
+  await loadScoreBaseline();
+  renderCredits();
+  if (cur){
+    const unlocked = document.getElementById("listen-first").hidden;   // plays were already unlocked for this card
+    renderSources();
+    if (unlocked) document.querySelectorAll("#sources .src").forEach(b => b.disabled = false);
+  }
+  pickVoice();
+  if (cur) preloadModel(cur.card.de);
+}
+/* How well Azure's scorer rated its own model voice, per card and word (qa/model-audio-report.json).
+   Words where even the model scores low are ones the scorer handles badly. */
+let baseline = {}, azureWeak = {};
+const UNRELIABLE_FLAG = 60, UNRELIABLE_NOTE = 80;
+const normWord = w => (w || "").toLowerCase().replace(/[^a-zäöüßáéíóú']/g, "");
+async function loadScoreBaseline(){
+  try{
+    const res = await fetch("qa/model-audio-report.json", { cache: "no-cache" });
+    if (!res.ok) return;
+    const rep = await res.json();
+    baseline = {};
+    for (const r of rep.results || []){
+      const words = {};
+      for (const w of r.words || []) if (typeof w.score === "number") words[normWord(w.word)] = Math.round(w.score);
+      baseline[r.text] = words;
+      azureWeak[r.text] = Object.values(words).some(sc => sc < UNRELIABLE_FLAG);
+      // A native recording that scores well shows the scorer handles the word fine:
+      // the low score came from Azure's voice, so the word stops counting as unreliable.
+      const n = nativeCards[r.text];
+      const ns = n && Math.max(...["us"].filter(k => n[k]).map(k => n[k].score || 0));
+      if (ns) for (const w of n.word.split(/\s+/))
+        if (words[normWord(w)] !== undefined) words[normWord(w)] = Math.max(words[normWord(w)], ns);
+    }
+    if (cur) updateCardFlag();
+  }catch(e){}
+}
+function weakModelWords(text, limit){
+  const words = baseline[text] || {};
+  return Object.entries(words).filter(([, sc]) => sc < limit);
+}
+function updateCardFlag(){
+  const weak = weakModelWords(cur.card.de, UNRELIABLE_FLAG);
+  const badge = document.getElementById("c-badge");
+  const old = badge.querySelector(".flag"); if (old) old.remove();
+  if (weak.length){
+    const f = document.createElement("span");
+    f.className = "flag";
+    f.textContent = "⚑ trust your ear";
+    f.title = "Azure rates its own model audio low on: " + weak.map(([w, s]) => `${w} (${s})`).join(", ") + ". Either the voice or the score is off here.";
+    badge.appendChild(f);
+  }
+}
+function renderCredits(){
+  const list = document.getElementById("credits");
+  if (!list) return;
+  const rows = [];
+  for (const [card, n] of Object.entries(nativeCards))
+    for (const id of ["us"]) if (n[id])
+      rows.push(`<li>${n.word} (${SOURCE_LABEL[id]}): ${n[id].artist}, <a href="${n[id].page}">${n[id].license}</a></li>`);
+  list.innerHTML = rows.join("");
+  const c = Object.keys(nativeCards).length;
+  document.getElementById("native-summary").textContent = c
+    ? `${c} cards have a recording by an American speaker from Wiktionary / Wikimedia Commons, used under these licenses:`
+    : "No native recordings loaded yet.";
+}
+/* Audio files are downloaded ahead of time (the current and the next card) and kept in memory,
+   so tapping play starts the sound at once instead of waiting for the network. */
+const audioBlobs = new Map();   // url → object URL (ready) or a Promise (downloading)
+function prefetchAudio(url){
+  if (!url || audioBlobs.has(url)) return;
+  const p = fetch(url).then(r => r.ok ? r.blob() : null)
+    .then(b => { if (b) audioBlobs.set(url, URL.createObjectURL(b)); else audioBlobs.delete(url); })
+    .catch(() => audioBlobs.delete(url));
+  audioBlobs.set(url, p);
+}
+const readyUrl = url => { const v = audioBlobs.get(url); return typeof v === "string" ? v : url; };
+function preloadModel(text){
+  if (modelFiles[text]) prefetchAudio("audio/" + modelFiles[text]);
+  const n = nativeCards[text] || {};
+  if (n.us) prefetchAudio("audio/" + n.us.file);
+}
+function playModelFile(file){ return playFileOn(modelEl, "audio/" + file); }
+function speakModel(text){
+  if (modelFiles[text]) return playModelFile(modelFiles[text]);
+  return speakDevice(text);
+}
+/* The phone's own English voice (Web Speech API), used for comparison and as a fallback. */
+function speakDevice(text){
+  return new Promise(resolve => {
+    if (!synth){ resolve(); return; }
+    try{
+      synth.cancel();
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = "en-US"; if (voice) u.voice = voice;
+      u.rate = store.settings.slow ? 0.6 : 0.9;
+      let done = false;
+      const finish = () => { if (!done){ done = true; clearTimeout(t); resolve(); } };
+      // iOS sometimes never fires onend: fall back on a time estimate
+      const t = setTimeout(finish, 1500 + text.length * 160 / u.rate);
+      u.onend = u.onerror = finish;
+      synth.speak(u);
+    }catch(e){ resolve(); }
+  });
+}
+
+/* ==================== RECORDING ==================== */
+let mediaRec = null, recStream = null, recTimer = null, recStart = 0, myUrl = null, myAudio = null;
+const MAX_REC_MS = 10000;
+function pickMime(){
+  if (!window.MediaRecorder || !MediaRecorder.isTypeSupported) return "";
+  return ["audio/mp4", "audio/webm;codecs=opus", "audio/webm", "audio/ogg;codecs=opus"].find(t => MediaRecorder.isTypeSupported(t)) || "";
+}
+const canRecord = () => !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder);
+
+async function startRecording(){
+  stopPlayback();
+  if (!canRecord()){ setRecStatus("Recording isn't supported here. Open the app in Safari or Chrome over https.", true); return; }
+  try{
+    recStream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } });
+  }catch(e){
+    const denied = e && (e.name === "NotAllowedError" || e.name === "SecurityError");
+    setRecStatus(denied ? "Microphone blocked. Allow it for this site in your browser settings." : "Couldn't start the microphone.", true);
+    return;
+  }
+  const mime = pickMime();
+  const chunks = [];
+  try{ mediaRec = mime ? new MediaRecorder(recStream, { mimeType: mime }) : new MediaRecorder(recStream); }
+  catch(e){ mediaRec = new MediaRecorder(recStream); }
+  mediaRec.ondataavailable = e => { if (e.data && e.data.size) chunks.push(e.data); };
+  mediaRec.onstop = () => {
+    // release the mic right away: on iOS playback is quiet while it's held
+    if (recStream){ recStream.getTracks().forEach(t => t.stop()); recStream = null; }
+    clearInterval(recTimer);
+    recBtn.classList.remove("on");
+    recBtn.setAttribute("aria-label", "Record again");
+    const blob = new Blob(chunks, { type: (mediaRec && mediaRec.mimeType) || mime || "audio/webm" });
+    mediaRec = null;
+    if (!blob.size){ setRecStatus("Nothing was recorded. Try again.", true); return; }
+    const forCard = cur;
+    setRecStatus("Processing…");
+    prepareRecording(blob).then(({ playable, trimmed, silent, pcm, sr }) => {
+      if (cur !== forCard) return;           // moved on to another card meanwhile
+      if (myUrl) URL.revokeObjectURL(myUrl);
+      myUrl = URL.createObjectURL(playable);
+      myAudio = new Audio(myUrl);
+      cur.recorded = (cur.recorded || 0) + 1;
+      const take = cur.recorded > 1 ? `Take ${cur.recorded}. ` : "";
+      if (silent) setRecStatus(`${take}That sounded silent. Check your mic, or tap to try again.`, true);
+      else setRecStatus(`${take}${trimmed ? "Silence trimmed. " : ""}Tap the mic to try again.`);
+      unlockPlays();
+      if (store.settings.autoplay) runSeq(["me", autoSource(cur.card)]);
+      if (scoringOn() && pcm && !silent) scoreTake(pcm, sr, forCard);
+    });
+  };
+  mediaRec.start();
+  recStart = Date.now();
+  recBtn.classList.add("on");
+  recBtn.setAttribute("aria-label", "Stop recording");
+  const tick = () => {
+    const s = (Date.now() - recStart) / 1000;
+    setRecStatus(`Recording… ${s.toFixed(1)} s · tap to stop`);
+    if (Date.now() - recStart >= MAX_REC_MS) stopRecording();
+  };
+  tick(); recTimer = setInterval(tick, 100);
+}
+/* Decode the recording, cut the silence before and after speech, and re-encode as WAV.
+   If anything fails, the original recording is used unchanged. */
+let audioCtx = null;
+function getAudioCtx(){
+  if (!audioCtx){
+    const AC = window.AudioContext || window.webkitAudioContext;
+    if (AC) try{ audioCtx = new AC(); }catch(e){}
+  }
+  return audioCtx;
+}
+async function prepareRecording(blob){
+  if (!store.settings.trim && !scoringOn()) return { playable: blob, trimmed: false, silent: false, pcm: null };
+  try{
+    const ctx = getAudioCtx();
+    if (!ctx) throw new Error("no audio context");
+    const data = await blob.arrayBuffer();
+    const audio = await new Promise((res, rej) => {
+      const p = ctx.decodeAudioData(data, res, rej);   // callback form for older Safari
+      if (p && p.then) p.then(res, rej);
+    });
+    const sr = audio.sampleRate, len = audio.length;
+    const mono = new Float32Array(len);
+    for (let c = 0; c < audio.numberOfChannels; c++){
+      const ch = audio.getChannelData(c);
+      for (let i = 0; i < len; i++) mono[i] += ch[i] / audio.numberOfChannels;
+    }
+    const b = findSpeechBounds(mono, sr);
+    if (!b) return { playable: blob, trimmed: false, silent: true, pcm: null };
+    const s = Math.floor(b.start * sr), e = Math.ceil(b.end * sr);
+    const cut = mono.subarray(s, e);
+    // short fades so the cut edges don't click
+    const fade = Math.min(Math.floor(sr * 0.015), Math.floor(cut.length / 4));
+    const out = new Float32Array(cut);
+    for (let i = 0; i < fade; i++){ const g = i / fade; out[i] *= g; out[out.length - 1 - i] *= g; }
+    if (!store.settings.trim) return { playable: blob, trimmed: false, silent: false, pcm: out, sr };
+    const trimmed = (len - (e - s)) / sr > 0.1;
+    return { playable: new Blob([encodeWav(out, sr)], { type: "audio/wav" }), trimmed, silent: false, pcm: out, sr };
+  }catch(err){
+    return { playable: blob, trimmed: false, silent: false, pcm: null };
+  }
+}
+
+/* ==================== SCORING (Azure pronunciation assessment via the proxy) ==================== */
+const scoringOn = () => !!(store.settings.score && store.settings.scoreUrl && store.settings.scorePass);
+async function to16k(pcm, sr){
+  const OAC = window.OfflineAudioContext || window.webkitOfflineAudioContext;
+  if (OAC && sr !== 16000){
+    try{
+      const frames = Math.ceil(pcm.length * 16000 / sr);
+      const oc = new OAC(1, frames, 16000);
+      const buf = oc.createBuffer(1, pcm.length, sr);
+      buf.getChannelData(0).set(pcm);
+      const src = oc.createBufferSource(); src.buffer = buf; src.connect(oc.destination); src.start();
+      const rendered = await oc.startRendering();
+      return rendered.getChannelData(0);
+    }catch(e){}
+  }
+  return downsample(pcm, sr, 16000);
+}
+async function callScorer(text, wav){
+  const base = store.settings.scoreUrl.trim();
+  const url = base + (base.includes("?") ? "&" : "?") + "text=" + encodeURIComponent(text) + "&lang=en-US";
+  const ctl = new AbortController();
+  const t = setTimeout(() => ctl.abort(), 20000);
+  try{
+    const res = await fetch(url, { method: "POST", body: wav, signal: ctl.signal,
+      headers: { "Content-Type": "audio/wav", "x-passphrase": store.settings.scorePass } });
+    let body = null; try{ body = await res.json(); }catch(e){}
+    return { status: res.status, body };
+  }finally{ clearTimeout(t); }
+}
+let scoreSeq = 0;
+async function scoreTake(pcm, sr, forCard){
+  const id = ++scoreSeq;
+  const panel = document.getElementById("score");
+  panel.hidden = false;
+  panel.innerHTML = `<p class="scoremsg">Scoring…</p>`;
+  let result;
+  try{
+    const wav = encodeWav(await to16k(pcm, sr), 16000);
+    const { status, body } = await callScorer(forCard.card.de, wav);
+    if (id !== scoreSeq || cur !== forCard) return;
+    if (status === 401) throw new Error("The scoring passphrase is wrong. Check it in Settings.");
+    if (status !== 200) throw new Error((body && body.error) ? `Scoring failed: ${body.error}.` : `Scoring failed (error ${status}).`);
+    result = parseAssessment(body);
+  }catch(e){
+    if (id !== scoreSeq || cur !== forCard) return;
+    const msg = e.name === "AbortError" ? "Scoring took too long. Try again." :
+                (e instanceof TypeError ? "Couldn't reach the scoring server. Check your connection." : e.message);
+    panel.innerHTML = `<p class="scoremsg err">${msg}</p>`;
+    return;
+  }
+  renderScore(result);
+}
+const scoreClass = v => v === null ? "" : v >= 80 ? "hi" : v >= 60 ? "mid" : "lo";
+function renderScore(r){
+  const panel = document.getElementById("score");
+  rateBtns.forEach(b => b.classList.remove("suggested"));
+  if (!r.ok){
+    const why = { NoMatch: "Azure couldn't make out the words. Try again a bit louder or closer.",
+                  InitialSilenceTimeout: "Azure heard only silence.", BabbleTimeout: "Too much background noise." }[r.reason] || "Azure couldn't score this take.";
+    panel.innerHTML = `<p class="scoremsg err">${why}</p>`;
+    return;
+  }
+  const base = baseline[cur.card.de] || {};
+  const doubtful = r.words.filter(w => w.score !== null && w.score < UNRELIABLE_NOTE && base[normWord(w.word)] !== undefined && base[normWord(w.word)] < UNRELIABLE_NOTE);
+  const doubtSet = new Set(doubtful.map(w => normWord(w.word)));
+  const sug = suggestRating(r.overall);
+  if (sug) rateBtns.forEach(b => b.classList.toggle("suggested", +b.dataset.r === sug));
+  const words = r.words.map(w => {
+    const tag = w.error === "Omission" ? `<span class="wtag">missing</span>` : w.error === "Insertion" ? `<span class="wtag">extra</span>` : "";
+    const bars = w.phones.length ? `<span class="phones" aria-label="Sound scores ${w.phones.join(", ")}">${w.phones.map(p => `<i class="${scoreClass(p)}" style="height:${Math.max(12, p)}%"></i>`).join("")}</span>` : "";
+    const mark = doubtSet.has(normWord(w.word)) ? `<span class="unrel" title="The scorer is unreliable on this word">*</span>` : "";
+    return `<span class="wchip ${w.error === "Omission" ? "omit" : scoreClass(w.score)}"><b>${w.word}</b>${mark}${w.score !== null && w.error !== "Omission" ? `<span class="wsc">${w.score}</span>` : ""}${tag}${bars}</span>`;
+  }).join("");
+  const stat = (l, v) => v === null ? "" : `<span><b>${v}</b>${l}</span>`;
+  panel.innerHTML = `
+    <div class="shead">
+      <span class="sbig ${scoreClass(r.overall)}">${r.overall ?? "–"}</span>
+      <span class="sstats">${stat("accuracy", r.accuracy)}${stat("fluency", r.fluency)}${stat("complete", r.completeness)}</span>
+    </div>
+    <div class="words">${words}</div>
+    ${doubtful.length ? `<p class="scorewarn">* Azure's score is doubtful here: even its own model voice only gets ${doubtful.map(w => `${w.word} ${base[normWord(w.word)]}`).join(", ")}. Trust your ear, and treat the suggested rating as too low.</p>` : ""}
+    ${soundTips(r)}
+    <p class="snote">Bars = each sound in order. Suggested rating: <b>${sug || "–"}</b> (marked below). Your rating decides.</p>`;
+}
+/* The weakest sounds, and what Azure heard instead: "In very, [v] sounded like [b]". */
+function soundTips(r){
+  const tips = [];
+  for (const w of r.words) for (const ph of (w.sounds || [])){
+    if (ph.score === null || ph.score >= 60 || !ph.sym) continue;
+    tips.push({ w: w.word, ...ph, same: ipaKey(ph.heard) === ipaKey(ph.sym) });
+  }
+  if (!tips.length) return "";
+  tips.sort((a, b) => a.score - b.score);
+  const name = sym => { const i = ipaInfo(sym); return i && i.name !== sym ? ` (${i.name})` : ""; };
+  const items = tips.slice(0, 3).map(t => t.heard && !t.same
+    ? `<li>In <b>${t.w}</b>, <span class="ipa-s">[${t.sym}]</span>${name(t.sym)} sounded like <span class="ipa-s">[${t.heard}]</span>${name(t.heard)}.</li>`
+    : `<li>In <b>${t.w}</b>, <span class="ipa-s">[${t.sym}]</span>${name(t.sym)} was unclear.</li>`);
+  return `<ul class="soundtips">${items.join("")}</ul>`;
+}
+const ipaKey = sym => { const i = sym && ipaInfo(sym); return i ? i.key : sym; };
+function stopRecording(){
+  if (mediaRec && mediaRec.state !== "inactive"){ try{ mediaRec.stop(); }catch(e){} }
+}
+function abortRecording(){
+  if (mediaRec && mediaRec.state !== "inactive"){
+    mediaRec.onstop = null;
+    try{ mediaRec.stop(); }catch(e){}
+  }
+  mediaRec = null;
+  if (recStream){ recStream.getTracks().forEach(t => t.stop()); recStream = null; }
+  clearInterval(recTimer);
+  recBtn.classList.remove("on");
+}
+
+/* ==================== PLAYBACK ==================== */
+let playId = 0;
+function stopPlayback(){
+  playId++;
+  try{ synth && synth.cancel(); }catch(e){}
+  if (myAudio){ try{ myAudio.pause(); myAudio.currentTime = 0; }catch(e){} }
+  try{ modelEl.pause(); }catch(e){}
+  try{ nativeEl.pause(); }catch(e){}
+  document.querySelectorAll(".pbtn.playing, .src.playing").forEach(b => b.classList.remove("playing"));
+}
+function playMe(){
+  return new Promise(resolve => {
+    if (!myAudio){ resolve(); return; }
+    try{
+      myAudio.currentTime = 0;
+      let done = false;
+      const finish = () => { if (!done){ done = true; resolve(); } };
+      myAudio.onended = finish; myAudio.onerror = finish;
+      const p = myAudio.play();
+      if (p && p.catch) p.catch(finish);
+    }catch(e){ resolve(); }
+  });
+}
+const wait = ms => new Promise(r => setTimeout(r, ms));
+/* ---- Model sources: native US speaker (Wiktionary), Azure, Phone ---- */
+const SOURCE_LABEL = { us: "US speaker", azure: "Azure", phone: "Phone" };
+function sourcesFor(card){
+  const n = nativeCards[card.de] || {}, list = [];
+  for (const id of ["us"]) if (n[id]) list.push(id);
+  if (modelFiles[card.de]) list.push("azure");
+  if (synth) list.push("phone");
+  return list;
+}
+/* What plays by itself after a recording: the native US speaker; Azure only if there is no native one. */
+function autoSource(card){
+  const n = nativeCards[card.de] || {};
+  return ["us"].find(id => n[id]) || (modelFiles[card.de] ? "azure" : "phone");
+}
+function playSource(id, card){
+  const n = nativeCards[card.de] || {};
+  if (n[id]) return playFileOn(nativeEl, "audio/" + n[id].file);
+  if (id === "azure") return speakModel(card.de);
+  return speakDevice(card.de);
+}
+function playFileOn(el, url){
+  prefetchAudio(url);                       // for next time, if it wasn't downloaded yet
+  return new Promise(resolve => {
+    try{
+      const src = readyUrl(url);
+      if (el.dataset.src !== src){ el.src = src; el.dataset.src = src; }
+      el.currentTime = 0;
+      el.playbackRate = store.settings.slow ? 0.7 : 1;
+      el.preservesPitch = true; el.webkitPreservesPitch = true;
+      let done = false;
+      const finish = () => { if (!done){ done = true; resolve(); } };
+      el.onended = finish; el.onerror = finish;
+      const p = el.play();
+      if (p && p.catch) p.catch(finish);
+    }catch(e){ resolve(); }
+  });
+}
+function renderSources(){
+  const box = document.getElementById("sources");
+  box.innerHTML = "";
+  for (const id of sourcesFor(cur.card)){
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "src"; b.dataset.src = id; b.disabled = true;
+    const n = (nativeCards[cur.card.de] || {})[id];
+    b.innerHTML = `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>${SOURCE_LABEL[id]}` +
+                  (n && nativeCards[cur.card.de].word !== cur.card.de ? ` <small>${nativeCards[cur.card.de].word}</small>` : "");
+    b.title = n ? `Native speaker (${n.artist}, ${n.license}), word only` : id === "azure" ? "Azure neural voice" : "Your phone's built-in voice";
+    if (id === "azure" && azureWeak[cur.card.de] && autoSource(cur.card) !== "azure"){
+      b.innerHTML += ` <small style="color:var(--warn)">doubtful</small>`;
+      b.title = "Azure's voice scored low on this card, while the native speaker scored high: trust the native recording";
+    }
+    b.onclick = () => runSeq([id]);
+    box.appendChild(b);
+  }
+  markLast();
+}
+function markLast(){
+  const last = cur && (cur.last || autoSource(cur.card));
+  document.querySelectorAll("#sources .src").forEach(b => b.classList.toggle("last", b.dataset.src === last));
+  document.getElementById("cmp-label").textContent = cur ? `Compare with ${SOURCE_LABEL[last]}` : "Compare";
+}
+async function runSeq(steps){
+  stopPlayback();
+  const id = ++playId;
+  for (let i = 0; i < steps.length; i++){
+    if (id !== playId) return;
+    const step = steps[i];
+    const btn = step === "me" ? playMeBtn : document.querySelector(`#sources .src[data-src="${step}"]`);
+    if (step !== "me"){ cur.last = step; markLast(); }
+    if (btn) btn.classList.add("playing");
+    if (step === "me") await playMe(); else await playSource(step, cur.card);
+    if (btn) btn.classList.remove("playing");
+    if (id !== playId) return;
+    if (i < steps.length - 1) await wait(500);
+  }
+}
+/* Compare: the sample heard last (or the one that plays by default), then me, then that sample again. */
+function compareSteps(){
+  const src = cur.last || autoSource(cur.card);
+  return [src, "me", src];
+}
+
+/* ==================== SESSION ==================== */
+let today = dayNum(Date.now());
+let queue = [];
+let cur = null;   // { item, card, rating, recorded, revealed }
+
+function rollDay(){
+  today = dayNum(Date.now());
+  if (store.daily.day !== today) store.daily = { day: today, newDone: 0, extra: 0 };
+}
+function newAllowance(){
+  return store.settings.newPerDay + store.daily.extra - store.daily.newDone;
+}
+function startSession(){
+  rollDay();
+  queue = buildQueue(CARDS, store.cards, today, newAllowance());
+  showNext();
+}
+function showNext(){
+  abortRecording(); stopPlayback();
+  if (myUrl){ URL.revokeObjectURL(myUrl); myUrl = null; myAudio = null; }
+  updateCounts();
+  if (!queue.length){
+    cur = null;
+    document.getElementById("study-card").hidden = true;
+    document.getElementById("done").hidden = false;
+    const left = CARDS.filter(c => !store.cards[c.id]).length;
+    const tomorrow = CARDS.filter(c => store.cards[c.id] && store.cards[c.id].due <= today + 1).length;
+    document.getElementById("done-text").textContent =
+      `${tomorrow} card${tomorrow === 1 ? "" : "s"} due tomorrow · ${left} new card${left === 1 ? "" : "s"} not started yet.`;
+    document.getElementById("more-new").hidden = left === 0;
+    return;
+  }
+  document.getElementById("study-card").hidden = false;
+  document.getElementById("done").hidden = true;
+  const item = queue[0];
+  const card = CARDS.find(c => c.id === item.id);
+  cur = { item, card, rating: 0, recorded: 0, revealed: false };
+  preloadModel(card.de);
+  if (queue[1]) preloadModel(queue[1].id);
+  document.getElementById("ipa").hidden = true; document.getElementById("phtip").hidden = true;
+  document.getElementById("c-group").textContent = card.group;
+  document.getElementById("c-badge").textContent = item.isNew ? "New" : (item.failed ? "Again" : "Review");
+  updateCardFlag();
+  const p = document.getElementById("prompt");
+  const m = card.de.match(/^(der|die|das) (.+)$/);
+  cur.article = m ? m[1] : null;
+  // hide the article until the first recording, so it isn't given away
+  p.innerHTML = m ? `<span class="artslot" id="artslot" aria-label="article">?</span> ${m[2]}` : card.de;
+  p.classList.toggle("long", card.de.length > 18);
+  document.getElementById("meaning").textContent = "";
+  recBtn.setAttribute("aria-label", "Record your pronunciation");
+  setRecStatus("Read it aloud, then tap to record");
+  [playMeBtn, playCompareBtn].forEach(b => b.disabled = true);
+  renderSources();
+  document.getElementById("listen-first").hidden = false;
+  rateBtns.forEach(b => b.setAttribute("aria-pressed", "false"));
+  document.getElementById("rubric").textContent = "";
+  document.getElementById("after").hidden = true;
+  scoreSeq++;
+  const sp = document.getElementById("score"); sp.hidden = true; sp.innerHTML = "";
+  rateBtns.forEach(b => b.classList.remove("suggested"));
+  nextBtn.disabled = true;
+}
+function revealArticle(){
+  const slot = document.getElementById("artslot");
+  if (slot && cur && cur.article){
+    slot.textContent = cur.article;
+    slot.classList.add("shown");
+    slot.removeAttribute("aria-label");
+  }
+  // the meaning and IPA appear together with the article: after the first recording or "listen first"
+  if (cur){ document.getElementById("meaning").textContent = cur.card.en; cur.revealed = true; renderIpa(); }
+}
+function ipaHtml(text, interactive){
+  const e = ipaCards[text];
+  if (!e) return "";
+  // group symbols into words so a word never breaks across lines and word gaps stay clear
+  const words = [[]];
+  for (const t of tokenizeIpa(e.ipa)){
+    if (t.space){ if (words[words.length-1].length) words.push([]); continue; }
+    const info = ipaInfo(t.sym);
+    words[words.length-1].push(!interactive || !info
+      ? `<span class="${t.mark ? "ph mark" : ""}">${t.sym}</span>`
+      : `<button type="button" class="ph${t.mark ? " mark" : ""}" data-sym="${t.sym}">${t.sym}</button>`);
+  }
+  const ws = words.filter(w => w.length);
+  if (!ws.length) return "";
+  ws[0].unshift(`<span class="br">[</span>`); ws[ws.length-1].push(`<span class="br">]</span>`);
+  const approx = e.approx ? `<span class="approx" title="Stitched together from the single words; real speech blends them">≈</span>` : "";
+  return approx + ws.map(w => `<span class="w">${w.join("")}</span>`).join(interactive ? `<span class="gap"> </span>` : " ");
+}
+function renderIpa(){
+  const el = document.getElementById("ipa"), tip = document.getElementById("phtip");
+  const html = cur ? ipaHtml(cur.card.de, true) : "";
+  el.innerHTML = html; el.hidden = !html;
+  tip.hidden = true; tip.innerHTML = "";
+  el.querySelectorAll(".ph").forEach(b => b.onclick = () => {
+    const info = ipaInfo(b.dataset.sym);
+    el.querySelectorAll(".ph.on").forEach(x => x.classList.remove("on"));
+    b.classList.add("on");
+    tip.innerHTML = info ? `<b>[${b.dataset.sym}] ${info.name}</b>: ${info.tip}` : "";
+    tip.hidden = !info;
+  });
+}
+function renderSounds(){
+  const groups = [
+    ["Vowels", ["iː","ɪ","eɪ","ɛ","æ","ɑ","ʌ","ɔ","oʊ","ʊ","uː","ə","ɚ","ɝ"]],
+    ["Diphthongs", ["aɪ","aʊ","ɔɪ"]],
+    ["Consonants", ["θ","ð","ɹ","ɾ","ʔ","v","b","d","ɡ","z","ʃ","ʒ","t͡ʃ","d͡ʒ","h","j","w","ŋ","l","p","t","k","n̩","l̩"]],
+    ["Marks", ["ˈ","ˌ"]]
+  ];
+  // first card whose IPA contains the sound; single words with a native recording first
+  const cards = Object.keys(ipaCards).sort((a, b) => (nativeCards[b] ? 1 : 0) - (nativeCards[a] ? 1 : 0) || a.length - b.length);
+  const example = key => cards.find(c => tokenizeIpa(ipaCards[c].ipa).some(t => { const i = ipaInfo(t.sym); return i && i.key === key; }));
+  const list = document.getElementById("sounds-list");
+  list.innerHTML = "";
+  for (const [title, keys] of groups){
+    const h = document.createElement("h2"); h.className = "snd-group"; h.textContent = title;
+    const box = document.createElement("div"); box.className = "rows";
+    for (const k of keys){
+      const info = ipaInfo(k);
+      if (!info) continue;
+      const ex = example(k);
+      const row = document.createElement("div"); row.className = "snd";
+      row.innerHTML = `<span class="sym">${k}</span><span class="txt"><b>${info.name}</b><span>${info.tip}</span></span>` +
+        (ex ? `<button type="button" class="ex" data-card="${ex}">${ex}</button>` : "<span></span>");
+      const btn = row.querySelector(".ex");
+      if (btn) btn.onclick = () => { const n = nativeCards[ex] || {}; n.us ? playFileOn(nativeEl, "audio/" + n.us.file) : speakModel(ex); };
+      box.appendChild(row);
+    }
+    list.append(h, box);
+  }
+}
+function unlockPlays(){
+  revealArticle();
+  document.querySelectorAll("#sources .src").forEach(b => b.disabled = false);
+  playMeBtn.disabled = !myAudio;
+  playCompareBtn.disabled = !myAudio;
+  document.getElementById("listen-first").hidden = true;
+}
+const RUBRIC = {
+  1: "Couldn't say it, or way off.",
+  2: "Several sounds wrong.",
+  3: "Understandable, but clearly accented.",
+  4: "One small slip.",
+  5: "Sounds like the model."
+};
+function fmtInterval(d){
+  if (d <= 0) return "again later today";
+  if (d === 1) return "tomorrow";
+  if (d < 30) return `in ${d} days`;
+  const m = Math.round(d / 30);
+  return `in about ${m} month${m === 1 ? "" : "s"}`;
+}
+function rate(r){
+  if (!cur) return;
+  cur.rating = r;
+  rateBtns.forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.r === r)));
+  document.getElementById("rubric").textContent = RUBRIC[r];
+  document.getElementById("meaning").textContent = cur.card.en;
+  const hints = findHints(cur.card.de);
+  document.getElementById("hints").innerHTML = hints.map(h => `<li><span>${h}</span></li>`).join("");
+  const preview = schedule(store.cards[cur.card.id], r, today, cur.item.failed);
+  document.getElementById("sched").textContent = `Next time: ${fmtInterval(preview.again ? 0 : preview.state.iv)}`;
+  document.getElementById("after").hidden = false;
+  if (playMeBtn.disabled && !document.querySelector("#sources .src:not(:disabled)")) unlockPlays();
+  nextBtn.disabled = false;
+}
+function commit(){
+  if (!cur || !cur.rating) return;
+  const { item, card, rating } = cur;
+  const res = schedule(store.cards[card.id], rating, today, item.failed);
+  store.cards[card.id] = res.state;
+  if (item.isNew) store.daily.newDone++;
+  queue.shift();
+  if (res.again){
+    const pos = Math.min(queue.length, 4);
+    queue.splice(pos, 0, { id: card.id, isNew: false, failed: true });
+  }
+  save();
+  if (persisted === null) askPersist();
+  updateBanner();
+  showNext();
+}
+function updateCounts(){
+  const due = queue.filter(q => !q.isNew && !q.failed).length;
+  const fresh = queue.filter(q => q.isNew).length;
+  const again = queue.filter(q => q.failed).length;
+  document.getElementById("n-due").textContent = due;
+  document.getElementById("n-new").textContent = fresh;
+  document.getElementById("n-again").textContent = again;
+}
+
+/* ==================== BACKUP ==================== */
+function daysSince(ts){ return ts ? Math.floor((Date.now() - ts) / DAY_MS) : Infinity; }
+function updateBanner(){
+  const b = document.getElementById("backup-banner");
+  const d = daysSince(store.lastBackup);
+  const show = hasProgress() && Object.keys(store.cards).length >= 10 && d >= 7;
+  b.hidden = !show;
+  if (show) document.getElementById("backup-banner-text").textContent =
+    store.lastBackup ? `Last backup was ${d} days ago.` : "You haven't backed up your progress yet.";
+}
+function renderStoreStatus(){
+  const el = document.getElementById("store-status");
+  const n = Object.keys(store.cards).length;
+  const d = daysSince(store.lastBackup);
+  const parts = [];
+  parts.push(`<b>${n}</b> of ${CARDS.length} cards started.`);
+  parts.push(store.lastBackup ? `Last backup: ${d === 0 ? "today" : d === 1 ? "yesterday" : d + " days ago"}.` : `<span class="no">Never backed up.</span>`);
+  if (!storageOk) parts.push(`<span class="no">This browser isn't saving progress. Back up after each session.</span>`);
+  else if (isStandalone()) parts.push(`<span class="ok">Running from the home screen</span>, so the browser keeps your data.`);
+  else parts.push(`<span class="no">Not on the home screen yet.</span> In Safari, tap Share → Add to Home Screen, then open it from there. Otherwise iOS may clear your progress after 7 days without a visit.`);
+  if (persisted === true) parts.push(`<span class="ok">Storage is marked as persistent.</span>`);
+  el.innerHTML = parts.join("<br>");
+}
+async function doBackup(){
+  const msg = document.getElementById("backup-msg");
+  const now = new Date();
+  const stamp = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
+  // the scoring passphrase stays on this device, out of backup files
+  const data = { ...store, settings: { ...store.settings, scorePass: "" }, exported: now.toISOString() };
+  const json = JSON.stringify(data, null, 1);
+  const name = `envoicetrainer-backup-${stamp}.json`;
+  let ok = false;
+  try{
+    const file = new File([json], name, { type: "application/json" });
+    if (navigator.canShare && navigator.canShare({ files: [file] })){
+      await navigator.share({ files: [file], title: "EnVoice Trainer backup" });
+      ok = true;
+    }
+  }catch(e){
+    if (e && e.name === "AbortError"){ msg.textContent = "Backup cancelled."; return; }
+  }
+  if (!ok){
+    try{
+      const url = URL.createObjectURL(new Blob([json], { type: "application/json" }));
+      const a = document.createElement("a");
+      a.href = url; a.download = name;
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 4000);
+      ok = true;
+    }catch(e){}
+  }
+  if (ok){
+    store.lastBackup = Date.now(); save();
+    msg.textContent = `Saved ${name}. Keep it in Files or iCloud Drive.`;
+  }else{
+    msg.textContent = "Couldn't create the backup file in this browser.";
+  }
+  renderStoreStatus(); updateBanner();
+}
+let pendingRestore = null;
+function onRestoreFile(e){
+  const f = e.target.files && e.target.files[0];
+  const msg = document.getElementById("backup-msg");
+  e.target.value = "";
+  if (!f) return;
+  const reader = new FileReader();
+  reader.onload = () => {
+    try{
+      const data = JSON.parse(reader.result);
+      if (!data || data.app !== "envoicetrainer" || typeof data.cards !== "object") throw new Error("bad");
+      pendingRestore = data;
+      const n = Object.keys(data.cards).length;
+      msg.innerHTML = `This backup has ${n} started cards${data.exported ? ` (from ${data.exported.slice(0, 10)})` : ""}. It replaces your current progress. <button type="button" class="danger" id="confirm-restore">Restore it</button>`;
+      document.getElementById("confirm-restore").onclick = () => {
+        const keepPass = store.settings.scorePass, keepUrl = store.settings.scoreUrl;
+        store = { ...DEFAULT_STORE(), ...pendingRestore,
+          settings: { ...DEFAULT_STORE().settings, ...(pendingRestore.settings || {}),
+                      scorePass: keepPass, scoreUrl: (pendingRestore.settings && pendingRestore.settings.scoreUrl) || keepUrl },
+          daily: { ...DEFAULT_STORE().daily, ...(pendingRestore.daily || {}) } };
+        delete store.exported;
+        pendingRestore = null;
+        save(); applySettings(); renderStoreStatus(); updateBanner(); startSession();
+        msg.textContent = "Progress restored.";
+      };
+    }catch(err){
+      msg.textContent = "That file isn't an EnVoice Trainer backup.";
+    }
+  };
+  reader.readAsText(f);
+}
+
+/* ==================== WORDS LIST ==================== */
+function renderWords(){
+  rollDay();
+  const states = store.cards;
+  const started = CARDS.filter(c => states[c.id]);
+  const dueNow = started.filter(c => states[c.id].due <= today).length;
+  const mature = started.filter(c => states[c.id].iv >= 21).length;
+  document.getElementById("wsum").innerHTML =
+    `<span><b>${started.length}</b>/${CARDS.length} started</span><span><b>${dueNow}</b> due</span><span><b>${mature}</b> well known</span>`;
+  const list = document.getElementById("wlist");
+  list.innerHTML = "";
+  GROUPS.forEach(g => {
+    const h = document.createElement("h2"); h.className = "group-h"; h.textContent = g;
+    const box = document.createElement("div"); box.className = "rows";
+    CARDS.filter(c => c.group === g).forEach(c => {
+      const s = states[c.id];
+      let pill;
+      if (!s) pill = `<span class="pill new">New</span>`;
+      else if (s.iv === 0) pill = `<span class="pill learn">Learning</span>`;
+      else if (s.due <= today) pill = `<span class="pill due">Due</span>`;
+      else { const d = s.due - today; pill = `<span class="pill later">${d === 1 ? "Tomorrow" : d < 30 ? d + " days" : Math.round(d / 30) + " mo"}</span>`; }
+      const r = document.createElement("button");
+      r.type = "button"; r.className = "row";
+      const ipa = ipaCards[c.de];
+      r.innerHTML = `<span><span class="de" lang="en">${c.de}</span><span class="en">${c.en}${ipa ? ` · <span class="ipa-s">${ipa.approx ? "≈" : ""}[${ipa.ipa}]</span>` : ""}</span></span>${pill}`;
+      r.setAttribute("aria-label", `${c.de}, ${c.en}. Tap to hear it.`);
+      r.onclick = () => { const n = nativeCards[c.de] || {}; const src = ["us"].find(k => n[k]); src ? playFileOn(nativeEl, "audio/" + n[src].file) : speakModel(c.de); };
+      box.appendChild(r);
+    });
+    list.append(h, box);
+  });
+}
+
+/* ==================== SETTINGS ==================== */
+function applySettings(){
+  document.getElementById("new-per-day").value = String(store.settings.newPerDay);
+  document.getElementById("autoplay").checked = !!store.settings.autoplay;
+  document.getElementById("trim").checked = !!store.settings.trim;
+  document.getElementById("score-on").checked = !!store.settings.score;
+  document.getElementById("score-url").value = store.settings.scoreUrl || "";
+  document.getElementById("score-pass").value = store.settings.scorePass || "";
+  document.getElementById("spd-normal").setAttribute("aria-pressed", String(!store.settings.slow));
+  document.getElementById("spd-slow").setAttribute("aria-pressed", String(!!store.settings.slow));
+}
+
+/* ==================== WIRING ==================== */
+const recBtn = document.getElementById("rec");
+const playMeBtn = document.getElementById("play-me");
+const playCompareBtn = document.getElementById("play-compare");
+const nextBtn = document.getElementById("next");
+const rateBtns = [...document.querySelectorAll(".rate")];
+function setRecStatus(t, err){
+  const el = document.getElementById("recstatus");
+  el.textContent = t; el.classList.toggle("err", !!err);
+}
+
+recBtn.onclick = () => { if (mediaRec && mediaRec.state === "recording") stopRecording(); else startRecording(); };
+playMeBtn.onclick = () => runSeq(["me"]);
+playCompareBtn.onclick = () => runSeq(compareSteps());
+document.getElementById("listen-first").onclick = () => { unlockPlays(); runSeq([autoSource(cur.card)]); };
+rateBtns.forEach(b => b.onclick = () => rate(+b.dataset.r));
+nextBtn.onclick = commit;
+document.getElementById("more-new").onclick = () => { store.daily.extra += 10; save(); startSession(); };
+document.getElementById("banner-backup").onclick = doBackup;
+document.getElementById("do-backup").onclick = doBackup;
+document.getElementById("do-restore").onclick = () => document.getElementById("restore-file").click();
+document.getElementById("restore-file").onchange = onRestoreFile;
+document.getElementById("new-per-day").onchange = e => {
+  store.settings.newPerDay = +e.target.value; save();
+  if (cur && cur.rating === 0 && !cur.recorded) startSession();
+};
+document.getElementById("autoplay").onchange = e => { store.settings.autoplay = e.target.checked; save(); };
+document.getElementById("trim").onchange = e => { store.settings.trim = e.target.checked; save(); };
+document.getElementById("score-on").onchange = e => { store.settings.score = e.target.checked; save(); };
+document.getElementById("score-url").onchange = e => { store.settings.scoreUrl = e.target.value.trim(); save(); };
+document.getElementById("score-pass").onchange = e => { store.settings.scorePass = e.target.value; save(); };
+document.getElementById("score-test").onclick = async () => {
+  const msg = document.getElementById("score-msg");
+  store.settings.scoreUrl = document.getElementById("score-url").value.trim();
+  store.settings.scorePass = document.getElementById("score-pass").value;
+  save();
+  if (!store.settings.scoreUrl || !store.settings.scorePass){ msg.textContent = "Enter the server address and the passphrase first."; return; }
+  msg.textContent = "Testing…";
+  try{
+    // half a second of near-silence: Azure answers without scoring anything
+    const quiet = new Float32Array(8000).map(() => (Math.random() - 0.5) * 0.0005);
+    const { status, body } = await callScorer("hello", encodeWav(quiet, 16000));
+    if (status === 200 && body && body.RecognitionStatus) msg.innerHTML = `<span style="color:var(--good);font-weight:700">Connected.</span> Scoring is ready.`;
+    else if (status === 401) msg.textContent = "The server answered, but the passphrase is wrong.";
+    else msg.textContent = `The server answered with error ${status}${body && body.error ? `: ${body.error}` : ""}.`;
+  }catch(e){
+    msg.textContent = e.name === "AbortError" ? "The server took too long to answer." : "Couldn't reach the server. Check the address.";
+  }
+};
+document.getElementById("spd-normal").onclick = () => { store.settings.slow = false; save(); applySettings(); };
+document.getElementById("spd-slow").onclick = () => { store.settings.slow = true; save(); applySettings(); };
+document.getElementById("voice-test").onclick = () => speakModel("Wie geht's?");
+const resetBtn = document.getElementById("reset");
+let resetArmed = false;
+resetBtn.onclick = () => {
+  if (!resetArmed){
+    resetArmed = true; resetBtn.textContent = "Tap again to erase all progress";
+    setTimeout(() => { resetArmed = false; resetBtn.textContent = "Reset all progress"; }, 3500);
+    return;
+  }
+  const keep = store.settings;
+  store = DEFAULT_STORE(); store.settings = keep;
+  save(); resetArmed = false; resetBtn.textContent = "Reset all progress";
+  renderStoreStatus(); updateBanner(); startSession();
+};
+
+document.addEventListener("keydown", e => {
+  if (e.target && /INPUT|SELECT|TEXTAREA/.test(e.target.tagName)) return;
+  if (document.getElementById("view-study").hidden || !cur) return;
+  const k = e.key.toLowerCase();
+  if (k === "r"){ e.preventDefault(); recBtn.click(); }
+  else if (k === "m" && !playMeBtn.disabled) playMeBtn.click();
+  else if (k === "o" && document.querySelector("#sources .src:not(:disabled)")) runSeq([cur.last || autoSource(cur.card)]);
+  else if (k === "c" && !playCompareBtn.disabled) playCompareBtn.click();
+  else if (/^[1-5]$/.test(k)) rate(+k);
+  else if (k === "enter" && !nextBtn.disabled && e.target === document.body){ e.preventDefault(); commit(); }
+});
+
+/* tabs (hash routing) */
+const VIEWS = ["study", "words", "sounds", "settings"];
+function show(view){
+  if (!VIEWS.includes(view)) view = "study";
+  VIEWS.forEach(v => {
+    document.getElementById("view-" + v).hidden = v !== view;
+    document.getElementById("tab-" + v).setAttribute("aria-selected", String(v === view));
+  });
+  if (view !== "study"){ abortRecording(); stopPlayback(); }
+  if (view === "words") renderWords();
+  if (view === "sounds") renderSounds();
+  if (view === "settings"){ pickVoice(); renderStoreStatus(); }
+}
+document.querySelectorAll("nav.tabs button").forEach(b => {
+  b.onclick = () => { const v = b.dataset.view; show(v); try{ history.replaceState(null, "", "#" + v); }catch(e){} window.scrollTo(0, 0); };
+});
+window.addEventListener("hashchange", () => show(location.hash.slice(1)));
+
+/* release the mic and refresh the day when the app goes to the background / comes back */
+document.addEventListener("visibilitychange", () => {
+  if (document.hidden){ abortRecording(); stopPlayback(); }
+  else if (dayNum(Date.now()) !== today && (!cur || (!cur.rating && !cur.recorded))) startSession();
+});
+
+/* ==================== UPDATES ====================
+   Phones may keep an old copy of the page for a while. Fetch the live page with
+   cache:"reload" (which also refreshes the browser's copy); if its version differs, offer a reload. */
+function newerThan(a, b){
+  const pa = a.split(".").map(Number), pb = b.split(".").map(Number);
+  for (let i = 0; i < Math.max(pa.length, pb.length); i++){
+    const x = pa[i] || 0, y = pb[i] || 0;
+    if (x !== y) return x > y;
+  }
+  return false;
+}
+let lastUpdateCheck = 0;
+async function checkForUpdate(){
+  if (location.protocol !== "https:" || Date.now() - lastUpdateCheck < 60000) return;
+  lastUpdateCheck = Date.now();
+  try{
+    const res = await fetch(location.pathname, { cache: "reload" });
+    if (!res.ok) return;
+    const m = (await res.text()).match(/const APP_VERSION = "([\d.]+)"/);
+    if (m && newerThan(m[1], APP_VERSION)){
+      document.getElementById("update-text").textContent = `Version ${m[1]} is available.`;
+      document.getElementById("update-banner").hidden = false;
+    }
+  }catch(e){}
+}
+document.getElementById("update-btn").onclick = () => location.reload();
+document.addEventListener("visibilitychange", () => { if (!document.hidden) checkForUpdate(); });
+
+document.getElementById("ver").textContent = "v" + APP_VERSION;
+document.getElementById("ver-foot").textContent = APP_VERSION;
+load();
+applySettings();
+checkForUpdate();
+loadModelAudio();
+updateBanner();
+startSession();
+show(location.hash.slice(1));
+if (hasProgress()) askPersist();
+</script>
+</body>
+</html>

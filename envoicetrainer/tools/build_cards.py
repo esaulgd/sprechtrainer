@@ -1,0 +1,319 @@
+#!/usr/bin/env python3
+"""Build EnVoice Trainer's audio and IPA for every card in index.html (VOCAB_RAW).
+
+For each card:
+  1. American IPA from English Wiktionary (the General American / US line of the English section).
+  2. Azure neural voice (American) MP3, leading silence trimmed.
+  3. A native US recording from Wiktionary / Wikimedia Commons (files marked US: En-us-…),
+     checked with Azure pronunciation assessment (score >= 70), trimmed and normalised.
+
+Wikimedia lets a few downloads through, then asks for a pause (Retry-After). This stops at the
+first long pause; the workflow waits it out and runs again until every card is settled.
+Progress lives in qa/state.json.
+
+Usage: AZURE_SPEECH_KEY=... AZURE_SPEECH_REGION=japaneast python3 tools/build_cards.py
+Writes audio/*.mp3 + audio/manifest.json, audio/native/*.mp3 + audio/native/manifest.json,
+data/ipa.json and qa/report.md.
+"""
+import base64, hashlib, json, os, re, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
+from xml.sax.saxutils import escape
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import trim_audio  # noqa: E402
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+AUDIO, NATIVE = os.path.join(ROOT, "audio"), os.path.join(ROOT, "audio", "native")
+STATE = os.path.join(ROOT, "qa", "state.json")
+VOICE = os.environ.get("VOICE", "en-US-AvaNeural")
+LANG = "en-US"
+WIKT = "https://en.wiktionary.org/w/api.php"
+COMMONS = "https://commons.wikimedia.org/w/api.php"
+UA = {"User-Agent": "EnVoiceTrainer/0.1 (personal language-learning app; github.com/esaulgd/envoicetrainer)"}
+PASS = 70
+PACE = float(os.environ.get("PACE", "3"))
+US_LABELS = {"ga", "genam", "us", "usa", "general american", "american", "nam", "north american"}
+NON_US = {"uk", "rp", "gb", "british", "au", "aus", "australia", "ca", "canada", "nz", "ie", "ireland", "scotland", "india", "sa"}
+# cards Wiktionary can't give one IPA for: two-word cards whose stress depends on noun vs verb
+MANUAL_IPA = {"a record": "ə ˈɹɛkɚd", "to record": "tə ɹɪˈkɔɹd",
+              "a present": "ə ˈpɹɛzənt", "to present": "tə pɹɪˈzɛnt"}
+
+def cards():
+    html = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
+    raw = re.search(r"const VOCAB_RAW = `(.*?)`;", html, re.S).group(1)
+    out = []
+    for line in raw.splitlines():
+        p = [x.strip() for x in line.split("|")]
+        if len(p) >= 3 and p[1] and p[1] not in out: out.append(p[1])
+    return out
+
+def http_json(url, params):
+    q = urllib.parse.urlencode({"format": "json", **params})
+    for attempt in range(6):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(f"{url}?{q}", headers=UA), timeout=30) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code == 429 and attempt < 5:
+                time.sleep(min(60, int(e.headers.get("Retry-After") or 0) or 5 * (attempt + 1))); continue
+            raise
+
+# ---------- Wiktionary: American IPA and US audio files ----------
+def wikitext(titles):
+    data = http_json(WIKT, {"action": "query", "prop": "revisions", "rvprop": "content", "rvslots": "main",
+                            "titles": "|".join(titles), "redirects": "1"})
+    q = data.get("query", {}); back = {}
+    for n in q.get("normalized", []): back[n["to"]] = n["from"]
+    for rd in q.get("redirects", []): back[rd["to"]] = back.get(rd["from"], rd["from"])
+    out = {}
+    for page in q.get("pages", {}).values():
+        revs = page.get("revisions")
+        if revs: out[back.get(page["title"], page["title"])] = revs[0]["slots"]["main"]["*"]
+    return out
+
+def english_section(text):
+    m = re.search(r"^==\s*English\s*==\s*$", text or "", re.M)
+    if not m: return ""
+    rest = text[m.end():]
+    n = re.search(r"^==[^=].*?==\s*$", rest, re.M)
+    return rest[:n.start()] if n else rest
+
+def accents(line):
+    labels = []
+    for m in re.finditer(r"\{\{(?:a|accent|lb)\|([^}]*)\}\}", line):
+        labels += [x.strip().lower() for x in m.group(1).split("|") if x.strip() and "=" not in x and x.strip() != "en"]
+    return labels
+
+def template_args(line, name):
+    for m in re.finditer(r"\{\{" + name + r"\|([^{}]*)\}\}", line):
+        yield [x.strip() for x in m.group(1).split("|")]
+
+def clean_ipa(s):
+    s = s.strip().strip("/[]")
+    s = re.sub(r"\([^)]*\)", "", s)               # optional sounds: ˈvɛd͡ʒ(ə)təbəl → ˈvɛd͡ʒtəbəl
+    s = s.replace("ɡ", "ɡ").replace("'", "ˈ")
+    return re.sub(r"\s+", " ", s).strip()
+
+def us_ipa(section):
+    """First phonemic IPA on a General American / US line; else on an unlabelled line."""
+    unlabelled = None
+    for line in section.splitlines():
+        if "{{IPA|" not in line: continue
+        labs = accents(line)
+        for args in template_args(line, "IPA"):
+            vals = [a for a in args if a and "=" not in a and a != "en"]
+            phon = [a for a in vals if a.startswith("/")] or [a for a in vals if a.startswith("[")]
+            if not phon: continue
+            if any(l in US_LABELS for l in labs): return clean_ipa(phon[0])
+            if not labs and unlabelled is None: unlabelled = clean_ipa(phon[0])
+    return unlabelled
+
+def us_audio(section, word):
+    """Commons file names of US recordings of exactly this word."""
+    files = []
+    for line in section.splitlines():
+        for args in template_args(line, "audio"):
+            vals = [a for a in args if a and a != "en"]
+            if not vals: continue
+            f = vals[0]
+            named = dict(a.split("=", 1) for a in args if "=" in a)
+            labs = {x.strip().lower() for x in named.get("a", "").split(",") if x.strip()} | set(accents(line))
+            us = f.lower().startswith("en-us-") or bool(labs & US_LABELS)
+            uk = re.match(r"(?i)en-(uk|gb|au|ca|nz|ie|in|za|sc)-", f) or bool(labs & NON_US)
+            if not us or uk: continue
+            base = re.sub(r"\.(ogg|oga|wav|mp3|flac|opus)$", "", f, flags=re.I)
+            base = re.sub(r"(?i)^(en-us-|LL-Q1860 \(eng\)-[^-]+-)", "", base)
+            base = re.sub(r"\d+$", "", base).strip().replace("_", " ")
+            if base.casefold() == word.casefold() and f not in files: files.append(f)
+    return files
+
+# ---------- Azure ----------
+def synth(text, key, region):
+    ssml = (f'<speak version="1.0" xml:lang="{LANG}"><voice name="{VOICE}">{escape(text)}</voice></speak>').encode("utf-8")
+    req = urllib.request.Request(f"https://{region}.tts.speech.microsoft.com/cognitiveservices/v1", data=ssml, method="POST",
+        headers={"Ocp-Apim-Subscription-Key": key, "Content-Type": "application/ssml+xml",
+                 "X-Microsoft-OutputFormat": "audio-24khz-48kbitrate-mono-mp3", "User-Agent": "envoicetrainer"})
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r: return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code == 429 and attempt < 3: time.sleep(2 + attempt * 3); continue
+            raise
+
+def to_wav16k(mp3):
+    return subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-i", "-", "-ac", "1", "-ar", "16000", "-f", "wav", "-"],
+                          input=mp3, capture_output=True, check=True).stdout
+
+def assess(text, wav, key, region):
+    params = {"ReferenceText": text, "GradingSystem": "HundredMark", "Granularity": "Phoneme",
+              "Dimension": "Comprehensive", "EnableMiscue": True}
+    req = urllib.request.Request(
+        f"https://{region}.stt.speech.microsoft.com/speech/recognition/conversation/cognitiveservices/v1?language={LANG}&format=detailed",
+        data=wav, method="POST",
+        headers={"Ocp-Apim-Subscription-Key": key, "Content-Type": "audio/wav; codecs=audio/pcm; samplerate=16000",
+                 "Accept": "application/json", "Pronunciation-Assessment": base64.b64encode(json.dumps(params).encode()).decode()})
+    for attempt in range(5):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r: res = json.load(r)
+            break
+        except urllib.error.HTTPError as e:
+            if e.code == 429 and attempt < 4: time.sleep(3 + attempt * 5); continue
+            raise
+    if res.get("RecognitionStatus") != "Success" or not res.get("NBest"): return None
+    pa = res["NBest"][0].get("PronunciationAssessment", res["NBest"][0])
+    return pa.get("PronScore")
+
+# ---------- Commons ----------
+def file_info(names):
+    out = {}
+    data = http_json(COMMONS, {"action": "query", "prop": "imageinfo", "iiprop": "url|extmetadata",
+                               "titles": "|".join("File:" + n for n in names)})
+    back = {n["to"]: n["from"] for n in data.get("query", {}).get("normalized", [])}
+    for page in data.get("query", {}).get("pages", {}).values():
+        ii = (page.get("imageinfo") or [None])[0]
+        if not ii: continue
+        meta = ii.get("extmetadata", {})
+        strip = lambda v: re.sub(r"<[^>]+>", "", (v or {}).get("value", "")).strip()
+        title = back.get(page["title"], page["title"]).split(":", 1)[1]
+        out[title] = {"url": ii["url"], "page": ii.get("descriptionurl", ""),
+                      "artist": strip(meta.get("Artist")) or "unknown", "license": strip(meta.get("LicenseShortName")) or "see Commons"}
+    return out
+
+class Blocked(Exception): pass
+WAIT = [0]; _last = [0.0]
+
+def download(url):
+    """Paced; short Retry-After waits (<= 30 s) are honoured, a long one ends this run's downloads."""
+    for attempt in range(5):
+        gap = PACE - (time.time() - _last[0])
+        if gap > 0: time.sleep(gap)
+        _last[0] = time.time()
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r: return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 403, 503): raise
+            ra = e.headers.get("Retry-After"); wait = int(ra) if ra and ra.isdigit() else 999
+            if wait > 30 or attempt == 4:
+                WAIT[0] = max(WAIT[0], wait if wait < 999 else 600); raise Blocked(f"HTTP {e.code}, Retry-After {ra}")
+            time.sleep(wait + 2 + attempt * 3)
+
+NORM = ("silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.12,areverse,"
+        "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.2,areverse,loudnorm=I=-18:TP=-2:LRA=11")
+
+def to_mp3(raw, name):
+    tmp = "/tmp/native_in" + (os.path.splitext(name)[1] or ".ogg")
+    open(tmp, "wb").write(raw)
+    mp3 = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-i", tmp, "-af", NORM, "-ac", "1", "-ar", "24000", "-b:a", "64k", "-f", "mp3", "-"],
+                         check=True, capture_output=True).stdout
+    return trim_audio.trim_bytes(mp3)
+
+def duration(mp3):
+    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", "-"],
+                         input=mp3, capture_output=True).stdout.decode().strip()
+    return float(out or 0)
+
+def pick_native(word, st, info, key, region):
+    """Try US candidates in order until one passes. Returns True if Wikimedia asked for a long pause."""
+    tried = st.setdefault("tried", {})
+    for f in st.get("cands", []):
+        if f in tried: continue
+        meta = info.get(f)
+        if not meta: tried[f] = "not on Commons"; continue
+        try: raw = download(meta["url"])
+        except Blocked as e:
+            print(f"  paused by Wikimedia at {f}: {e}", flush=True); return True
+        except Exception as e:
+            tried[f] = f"error: {e}"; continue
+        try:
+            mp3 = to_mp3(raw, f)
+            d = duration(mp3)
+            if not 0.2 <= d <= 4: tried[f] = f"rejected: {d:.1f} s long"; continue
+            score = assess(word, to_wav16k(mp3), key, region)
+        except Exception as e:
+            tried[f] = f"error: {e}"; continue
+        if score is None or score < PASS:
+            tried[f] = f"rejected: score {score if score is None else round(score)}"; continue
+        name = "native/" + hashlib.sha1(f.encode()).hexdigest()[:12] + ".mp3"
+        open(os.path.join(AUDIO, name), "wb").write(mp3)
+        tried[f] = f"ok: {round(score)}"
+        st["native"] = {"file": name, "source": f, "page": meta["page"], "artist": meta["artist"],
+                        "license": meta["license"], "score": round(score)}
+        return False
+    return False
+
+def main():
+    key, region = os.environ.get("AZURE_SPEECH_KEY"), os.environ.get("AZURE_SPEECH_REGION", "japaneast")
+    if not key: sys.exit("Set AZURE_SPEECH_KEY.")
+    budget, t0 = float(os.environ.get("TIME_BUDGET", "900")), time.time()
+    words = cards()
+    for d in (NATIVE, os.path.join(ROOT, "data"), os.path.join(ROOT, "qa")): os.makedirs(d, exist_ok=True)
+    state = json.load(open(STATE, encoding="utf-8")) if os.path.exists(STATE) else {}
+    state = {w: v for w, v in state.items() if w in words}
+    for w in words: state.setdefault(w, {})
+
+    # 1. Wiktionary: IPA and the US audio files (re-read on a run's first round; reused while it loops)
+    if not (os.environ.get("REUSE_WIKT") and all("ipa" in state[w] for w in words)):
+        single = [w for w in words if w not in MANUAL_IPA]
+        pages = {}
+        for i in range(0, len(single), 20):
+            pages.update(wikitext(single[i:i + 20])); time.sleep(1)
+        for w in words:
+            if w in MANUAL_IPA:
+                state[w].update(ipa=MANUAL_IPA[w], cands=[]); continue
+            sec = english_section(pages.get(w))
+            state[w]["ipa"] = us_ipa(sec)
+            state[w]["cands"] = us_audio(sec, w)
+    print(f"IPA for {sum(1 for w in words if state[w]['ipa'])} of {len(words)} cards", flush=True)
+
+    # 2. Azure voice for every card
+    made = 0
+    for w in words:
+        fn = hashlib.sha1(f"{VOICE}|{w}".encode()).hexdigest()[:12] + ".mp3"
+        if not os.path.exists(os.path.join(AUDIO, fn)):
+            open(os.path.join(AUDIO, fn), "wb").write(trim_audio.trim_bytes(synth(w, key, region))); made += 1; time.sleep(0.25)
+        state[w]["azure"] = fn
+    print(f"Azure audio: {made} new files", flush=True)
+
+    # 3. Native US recordings
+    need = [w for w in words if not state[w].get("native") and not state[w].get("native_done")]
+    if need:
+        names = sorted({f for w in need for f in state[w].get("cands", [])})
+        info = {}
+        for i in range(0, len(names), 50):
+            info.update(file_info(names[i:i + 50])); time.sleep(1)
+        blocked = False
+        for w in need:
+            if time.time() - t0 > budget: print("Time budget reached.", flush=True); break
+            st = state[w]
+            if not blocked: blocked = pick_native(w, st, info, key, region)
+            if st.get("native") or all(f in st.get("tried", {}) for f in st.get("cands", [])): st["native_done"] = True
+            json.dump(state, open(STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+    # 4. Outputs in the shapes the app reads
+    used = {state[w]["azure"] for w in words} | {state[w]["native"]["file"].split("/", 1)[1] for w in words if state[w].get("native")}
+    for d in (AUDIO, NATIVE):
+        for f in os.listdir(d):
+            if f.endswith(".mp3") and f not in used: os.remove(os.path.join(d, f))
+    json.dump({"voice": VOICE, "files": {w: state[w]["azure"] for w in words}},
+              open(os.path.join(AUDIO, "manifest.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump({"source": "Wiktionary / Wikimedia Commons, US recordings", "cards":
+               {w: {"word": w, "us": state[w]["native"]} for w in words if state[w].get("native")}},
+              open(os.path.join(NATIVE, "manifest.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump({"source": "en.wiktionary.org (CC BY-SA), General American", "cards":
+               {w: {"ipa": state[w]["ipa"], "approx": False} for w in words if state[w].get("ipa")}},
+              open(os.path.join(ROOT, "data", "ipa.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump(state, open(STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    pending = [w for w in words if not state[w].get("native") and not state[w].get("native_done")]
+    nat = sum(1 for w in words if state[w].get("native"))
+    lines = ["# EnVoice Trainer card data", "",
+             f"{len(words)} cards. IPA for {sum(1 for w in words if state[w].get('ipa'))}. {nat} have a native US recording, "
+             f"{len(words) - nat - len(pending)} have none (Azure only), {len(pending)} still pending.", "",
+             "| Card | IPA | Native |", "|---|---|---|"] + \
+            [f"| {w} | {state[w].get('ipa') or '—'} | " + (f"{state[w]['native']['score']}" if state[w].get("native")
+              else "pending" if w in pending else ("none: " + "; ".join(f"{f} ({r})" for f, r in state[w].get("tried", {}).items()) if state[w].get("tried") else "none on Wiktionary")) + " |"
+             for w in words]
+    open(os.path.join(ROOT, "qa", "report.md"), "w", encoding="utf-8").write("\n".join(lines) + "\n")
+    print(lines[2], flush=True)
+    open("/tmp/cards_status", "w").write(f"{len(pending)} {WAIT[0]}\n")
+
+if __name__ == "__main__":
+    main()
