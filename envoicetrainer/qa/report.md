@@ -1,6 +1,6 @@
 # EnVoice Trainer card data
 
-157 cards. IPA for 148. 0 have a native US recording, 33 have none (Azure only), 124 still pending.
+157 cards. IPA for 157. 0 have a native US recording, 38 have none (Azure only), 119 still pending.
 
 | Card | IPA | Native |
 |---|---|---|
@@ -18,14 +18,14 @@
 | women | ˈwɪmɪn | none on Wiktionary |
 | cat | ˈkæt | none: En-us-cat.ogg (error: could not convert string to float: 'N/A'); LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-cat.wav (error: could not convert string to float: 'N/A') |
 | cut | kʌt | none: En-us-cut.ogg (error: could not convert string to float: 'N/A') |
-| hot | hɒt | none: en-us-hot.ogg (error: could not convert string to float: 'N/A') |
-| bad | bæd | pending |
-| bed | bɛd | pending |
-| man | ˈmæn | pending |
-| money | ˈmʌn.i | pending |
-| love | lʌv | pending |
+| hot | hɑt | none: en-us-hot.ogg (error: could not convert string to float: 'N/A') |
+| bad | bæd | none: en-us-bad.ogg (error: could not convert string to float: 'N/A') |
+| bed | bɛd | none: En-us-bed.ogg (error: could not convert string to float: 'N/A') |
+| man | ˈmæn | none: en-us-man.ogg (error: could not convert string to float: 'N/A') |
+| money | ˈmʌn.i | none: en-us-money.ogg (error: could not convert string to float: 'N/A') |
+| love | lʌv | none: En-us-love.ogg (error: could not convert string to float: 'N/A') |
 | country | ˈkʌntɹi | pending |
-| does | dəz | none on Wiktionary |
+| does | doʊz | none on Wiktionary |
 | full | fʊl | pending |
 | fool | ful | none on Wiktionary |
 | pull | pʊl | pending |
@@ -36,7 +36,7 @@
 | woman | ˈwʊmən | pending |
 | comfortable | ˈkʌmf.tə.bəl | pending |
 | vegetable | ˈvɛd͡ʒ.tə.bəl | pending |
-| chocolate | — | pending |
+| chocolate | ˈtʃɔklət | pending |
 | interesting | ˈɪntəɹəstɪŋ | pending |
 | different | ˈdɪf.ɚ.ənt | pending |
 | every | ˈɛv.ɹi | pending |
@@ -53,12 +53,12 @@
 | study | ˈstʌd.i | pending |
 | special | ˈspɛʃ.əl | pending |
 | sky | skaɪ | pending |
-| small | — | pending |
-| snow | snəʊ̯ | pending |
+| small | smɔl | pending |
+| snow | snoʊ̯ | pending |
 | strategy | ˈstɹæt.ɪ.d͡ʒi | none on Wiktionary |
 | months | mʌnθs | pending |
 | sixth | sɪksθ | pending |
-| sixths | — | pending |
+| sixths | sɪksθs | pending |
 | clothes | kloʊz | pending |
 | texts | tɛksts | none on Wiktionary |
 | asked | ˈæskt | pending |
@@ -67,9 +67,9 @@
 | world | wɝld | pending |
 | three | θɹiː | pending |
 | think | ˈθɪŋk | pending |
-| thought | — | pending |
+| thought | θɔt | pending |
 | through | θɹu | pending |
-| though | ðəʊ | pending |
+| though | ðoʊ | pending |
 | thorough | ˈθʌɹoʊ | pending |
 | breathe | bɹið | pending |
 | breath | bɹɛθ | pending |
@@ -85,20 +85,20 @@
 | visit | ˈvɪzɪt | pending |
 | obvious | ˈɑb.vi.əs | pending |
 | zero | ˈzɪɹoʊ | pending |
-| easy | — | pending |
+| easy | ˈiːzi | pending |
 | music | ˈmju.zɪk | pending |
 | president | ˈpɹɛz.ɪ.dənt | pending |
 | lose | luz | pending |
 | loose | lus | pending |
 | cousin | ˈkʌzn | pending |
 | is | ɪz | pending |
-| hold | həʊld | pending |
+| hold | hoʊld | pending |
 | behind | ˈbiˌhaɪnd | pending |
 | who | hu | pending |
 | whole | hoʊl | pending |
 | hungry | ˈhʌŋ.ɡɹi | pending |
-| hotel | — | none on Wiktionary |
-| hour | aʊə | pending |
+| hotel | hoʊˈtɛl | none on Wiktionary |
+| hour | aʊɚ | pending |
 | honest | ˈɑ.nɪst | pending |
 | walked | wɔkt | pending |
 | wanted | ˈwɑn.tɪd | pending |
@@ -109,7 +109,7 @@
 | stopped | stɑpt | pending |
 | played | pleɪd | pending |
 | finished | ˈfɪnɪʃt | pending |
-| decided | — | pending |
+| decided | dɪˈsaɪ̯.dɪd | pending |
 | debt | ˈdɛt | pending |
 | doubt | daʊt | pending |
 | salmon | ˈsæmən | pending |
@@ -118,7 +118,7 @@
 | knife | ˈnaɪ̯f | pending |
 | know | noʊ | pending |
 | listen | ˈlɪsən | pending |
-| castle | ˈkɑːsəl | pending |
+| castle | ˈkæsəl | pending |
 | walk | wɔk | pending |
 | subtle | ˈsʌtəl | pending |
 | foreign | ˈfɔɹɪn | pending |
@@ -132,11 +132,11 @@
 | to present | tə pɹɪˈzɛnt | none on Wiktionary |
 | economy | iˈkɑ.nə.mi | pending |
 | economic | ˌɛkəˈnɑmɪk | pending |
-| determine | — | pending |
+| determine | dɪˈtɝmɪn | pending |
 | analysis | əˈnælɪsɪs | pending |
 | Canada | ˈkænədə | pending |
 | Canadian | kəˈneɪ.di.ən | none on Wiktionary |
-| water | — | pending |
+| water | ˈwɔ.tɚ | pending |
 | better | ˈbɛɾ.ɚ | pending |
 | little | ˈlɪ.tl̩ | pending |
 | city | ˈsɪt.i/ [ˈsɪɾ.i | pending |

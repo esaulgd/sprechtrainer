@@ -58,7 +58,7 @@
    "approx": false
   },
   "hot": {
-   "ipa": "hɒt",
+   "ipa": "hɑt",
    "approx": false
   },
   "bad": {
@@ -86,7 +86,7 @@
    "approx": false
   },
   "does": {
-   "ipa": "dəz",
+   "ipa": "doʊz",
    "approx": false
   },
   "full": {
@@ -127,6 +127,10 @@
   },
   "vegetable": {
    "ipa": "ˈvɛd͡ʒ.tə.bəl",
+   "approx": false
+  },
+  "chocolate": {
+   "ipa": "ˈtʃɔklət",
    "approx": false
   },
   "interesting": {
@@ -193,8 +197,12 @@
    "ipa": "skaɪ",
    "approx": false
   },
+  "small": {
+   "ipa": "smɔl",
+   "approx": false
+  },
   "snow": {
-   "ipa": "snəʊ̯",
+   "ipa": "snoʊ̯",
    "approx": false
   },
   "strategy": {
@@ -207,6 +215,10 @@
   },
   "sixth": {
    "ipa": "sɪksθ",
+   "approx": false
+  },
+  "sixths": {
+   "ipa": "sɪksθs",
    "approx": false
   },
   "clothes": {
@@ -241,12 +253,16 @@
    "ipa": "ˈθɪŋk",
    "approx": false
   },
+  "thought": {
+   "ipa": "θɔt",
+   "approx": false
+  },
   "through": {
    "ipa": "θɹu",
    "approx": false
   },
   "though": {
-   "ipa": "ðəʊ",
+   "ipa": "ðoʊ",
    "approx": false
   },
   "thorough": {
@@ -309,6 +325,10 @@
    "ipa": "ˈzɪɹoʊ",
    "approx": false
   },
+  "easy": {
+   "ipa": "ˈiːzi",
+   "approx": false
+  },
   "music": {
    "ipa": "ˈmju.zɪk",
    "approx": false
@@ -334,7 +354,7 @@
    "approx": false
   },
   "hold": {
-   "ipa": "həʊld",
+   "ipa": "hoʊld",
    "approx": false
   },
   "behind": {
@@ -353,8 +373,12 @@
    "ipa": "ˈhʌŋ.ɡɹi",
    "approx": false
   },
+  "hotel": {
+   "ipa": "hoʊˈtɛl",
+   "approx": false
+  },
   "hour": {
-   "ipa": "aʊə",
+   "ipa": "aʊɚ",
    "approx": false
   },
   "honest": {
@@ -397,6 +421,10 @@
    "ipa": "ˈfɪnɪʃt",
    "approx": false
   },
+  "decided": {
+   "ipa": "dɪˈsaɪ̯.dɪd",
+   "approx": false
+  },
   "debt": {
    "ipa": "ˈdɛt",
    "approx": false
@@ -430,7 +458,7 @@
    "approx": false
   },
   "castle": {
-   "ipa": "ˈkɑːsəl",
+   "ipa": "ˈkæsəl",
    "approx": false
   },
   "walk": {
@@ -485,6 +513,10 @@
    "ipa": "ˌɛkəˈnɑmɪk",
    "approx": false
   },
+  "determine": {
+   "ipa": "dɪˈtɝmɪn",
+   "approx": false
+  },
   "analysis": {
    "ipa": "əˈnælɪsɪs",
    "approx": false
@@ -495,6 +527,10 @@
   },
   "Canadian": {
    "ipa": "kəˈneɪ.di.ən",
+   "approx": false
+  },
+  "water": {
+   "ipa": "ˈwɔ.tɚ",
    "approx": false
   },
   "better": {

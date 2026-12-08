@@ -234,7 +234,7 @@
   "native_done": true
  },
  "hot": {
-  "ipa": "hɒt",
+  "ipa": "hɑt",
   "cands": [
    "en-us-hot.ogg"
   ],
@@ -266,7 +266,10 @@
    "* {{IPA|en|/bɛəd/|a=æ-tensing,NYC,New Orleans,Philadelphia,Baltimore}}",
    "* {{audio|en|en-uk-bad.ogg|a=UK}}"
   ],
-  "tried": {}
+  "tried": {
+   "en-us-bad.ogg": "error: could not convert string to float: 'N/A'"
+  },
+  "native_done": true
  },
  "bed": {
   "ipa": "bɛd",
@@ -280,7 +283,11 @@
    "** {{audio|en|En-us-bed.ogg|a=US}}",
    "* {{IPA|en|[beː]|a=AAVE,some speakers}}",
    "* {{IPA|en|/bed/|[be̝d]|a=AU,NZ,SG,South African}}"
-  ]
+  ],
+  "tried": {
+   "En-us-bed.ogg": "error: could not convert string to float: 'N/A'"
+  },
+  "native_done": true
  },
  "man": {
   "ipa": "ˈmæn",
@@ -295,7 +302,11 @@
    "* {{IPA|en|/ˈman/|/ˈmaːn/|a=SSB|a2=bad-lad split}}",
    "** {{audio|en|en-uk-man.ogg|a=SSB,bad-lad split}}",
    "* {{IPA|en|[ˈman]|a=Jamaica}}"
-  ]
+  ],
+  "tried": {
+   "en-us-man.ogg": "error: could not convert string to float: 'N/A'"
+  },
+  "native_done": true
  },
  "money": {
   "ipa": "ˈmʌn.i",
@@ -310,7 +321,11 @@
    "** {{audio|en|en-us-money.ogg|a=US}}",
    "* {{IPA|en|/ˈmʊn.i/|a=Northern England}}",
    "* {{IPA|en|a=Scotland|/ˈmʌn.e/}}"
-  ]
+  ],
+  "tried": {
+   "en-us-money.ogg": "error: could not convert string to float: 'N/A'"
+  },
+  "native_done": true
  },
  "love": {
   "ipa": "lʌv",
@@ -325,7 +340,11 @@
    "** {{audio|en|En-us-love.ogg|a=GA}}",
    "* {{IPA|en|/lɐv/|[lä̝v]|~|[lɐ̞v]|a=AU,NZ}}",
    "* {{IPA|en|/lʌ/|a=AAVE}}"
-  ]
+  ],
+  "tried": {
+   "En-us-love.ogg": "error: could not convert string to float: 'N/A'"
+  },
+  "native_done": true
  },
  "country": {
   "ipa": "ˈkʌntɹi",
@@ -341,10 +360,13 @@
    "*** {{audio|en|en-us-country.ogg|a=US}}",
    "** {{IPA|en|/ˈkʌntɹɪj/|a=SSB}}",
    "** {{IPA|en|/ˈkʊntɹi/|a=Northern England,Midlands}}"
-  ]
+  ],
+  "tried": {
+   "en-us-country.ogg": "error: could not convert string to float: 'N/A'"
+  }
  },
  "does": {
-  "ipa": "dəz",
+  "ipa": "doʊz",
   "cands": [],
   "azure": "14b921d6f5d3.mp3",
   "native_done": true,
@@ -502,7 +524,7 @@
   ]
  },
  "chocolate": {
-  "ipa": null,
+  "ipa": "ˈtʃɔklət",
   "cands": [
    "En-us-chocolate.ogg"
   ],
@@ -732,7 +754,7 @@
   ]
  },
  "small": {
-  "ipa": null,
+  "ipa": "smɔl",
   "cands": [
    "en-us-small.ogg"
   ],
@@ -747,7 +769,7 @@
   ]
  },
  "snow": {
-  "ipa": "snəʊ̯",
+  "ipa": "snoʊ̯",
   "cands": [
    "En-us-snow.ogg"
   ],
@@ -800,7 +822,7 @@
   ]
  },
  "sixths": {
-  "ipa": null,
+  "ipa": "sɪksθs",
   "cands": [
    "en-us-sixths.ogg"
   ],
@@ -918,7 +940,7 @@
   ]
  },
  "thought": {
-  "ipa": null,
+  "ipa": "θɔt",
   "cands": [
    "en-us-thought.ogg"
   ],
@@ -948,7 +970,7 @@
   ]
  },
  "though": {
-  "ipa": "ðəʊ",
+  "ipa": "ðoʊ",
   "cands": [
    "En-us-though.ogg"
   ],
@@ -1168,7 +1190,7 @@
   ]
  },
  "easy": {
-  "ipa": null,
+  "ipa": "ˈiːzi",
   "cands": [
    "En-us-easy.ogg"
   ],
@@ -1269,7 +1291,7 @@
   ]
  },
  "hold": {
-  "ipa": "həʊld",
+  "ipa": "hoʊld",
   "cands": [
    "en-us-hold.ogg"
   ],
@@ -1341,7 +1363,7 @@
   ]
  },
  "hotel": {
-  "ipa": null,
+  "ipa": "hoʊˈtɛl",
   "cands": [],
   "azure": "79a66157b224.mp3",
   "native_done": true,
@@ -1355,7 +1377,7 @@
   ]
  },
  "hour": {
-  "ipa": "aʊə",
+  "ipa": "aʊɚ",
   "cands": [
    "En-us-hour.ogg",
    "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-hour.wav"
@@ -1503,7 +1525,7 @@
   ]
  },
  "decided": {
-  "ipa": null,
+  "ipa": "dɪˈsaɪ̯.dɪd",
   "cands": [
    "en-us-decided.ogg"
   ],
@@ -1626,7 +1648,7 @@
   ]
  },
  "castle": {
-  "ipa": "ˈkɑːsəl",
+  "ipa": "ˈkæsəl",
   "cands": [
    "En-us-castle.ogg"
   ],
@@ -1789,7 +1811,7 @@
   ]
  },
  "determine": {
-  "ipa": null,
+  "ipa": "dɪˈtɝmɪn",
   "cands": [
    "en-us-determine.ogg"
   ],
@@ -1848,7 +1870,7 @@
   ]
  },
  "water": {
-  "ipa": null,
+  "ipa": "ˈwɔ.tɚ",
   "cands": [
    "En-us-water.ogg",
    "LL-Q1860 (eng)-Nail123Real-water.wav"
