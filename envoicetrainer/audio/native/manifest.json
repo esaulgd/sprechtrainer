@@ -1012,6 +1012,72 @@
     "license": "CC BY-SA 3.0",
     "score": 99
    }
+  },
+  "stopped": {
+   "word": "stopped",
+   "us": {
+    "file": "native/15663b5bd375.mp3",
+    "source": "en-us-stopped.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-stopped.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 99
+   }
+  },
+  "played": {
+   "word": "played",
+   "us": {
+    "file": "native/65947d86947f.mp3",
+    "source": "en-us-played.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-played.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 99
+   }
+  },
+  "finished": {
+   "word": "finished",
+   "us": {
+    "file": "native/66e4aedb689b.mp3",
+    "source": "en-us-finished.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-finished.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "decided": {
+   "word": "decided",
+   "us": {
+    "file": "native/0d74f45a3ed8.mp3",
+    "source": "en-us-decided.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-decided.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "debt": {
+   "word": "debt",
+   "us": {
+    "file": "native/1648dec306be.mp3",
+    "source": "en-us-debt.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-debt.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 98
+   }
+  },
+  "doubt": {
+   "word": "doubt",
+   "us": {
+    "file": "native/f4d848425a6e.mp3",
+    "source": "En-us-doubt.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-doubt.ogg",
+    "artist": "No machine-readable author provided. Dvortygirl assumed (based on copyright claims).",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   }
  }
 }

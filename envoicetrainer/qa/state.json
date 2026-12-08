@@ -2528,7 +2528,18 @@
    "* {{IPA|en|/stɒpt/|a=CA}}",
    "* {{IPA|en|/stɒpt/|[stɔ̟pt]|a=NZ}}"
   ],
-  "tried": {}
+  "tried": {
+   "en-us-stopped.ogg": "ok: 99"
+  },
+  "native": {
+   "file": "native/15663b5bd375.mp3",
+   "source": "en-us-stopped.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-stopped.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "played": {
   "ipa": "pleɪd",
@@ -2539,7 +2550,19 @@
   "pron": [
    "* {{IPA|en|/pleɪd/}}",
    "* {{audio|en|en-us-played.ogg|a=US}}"
-  ]
+  ],
+  "tried": {
+   "en-us-played.ogg": "ok: 99"
+  },
+  "native": {
+   "file": "native/65947d86947f.mp3",
+   "source": "en-us-played.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-played.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "finished": {
   "ipa": "ˈfɪnɪʃt",
@@ -2550,7 +2573,19 @@
   "pron": [
    "* {{IPA|en|/ˈfɪnɪʃt/}}",
    "* {{audio|en|en-us-finished.ogg|a=US}}"
-  ]
+  ],
+  "tried": {
+   "en-us-finished.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/66e4aedb689b.mp3",
+   "source": "en-us-finished.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-finished.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "decided": {
   "ipa": "dɪˈsaɪ̯.dɪd",
@@ -2562,7 +2597,19 @@
    "* {{IPA|en|/dɪˈsaɪ̯.dɪd/|/diˈsaɪ̯.dɪd/|a=non-weak vowel}}",
    "** {{audio|en|en-us-decided.ogg|a=US}}",
    "*** {{IPA|en|/dəˈsaɪ.dəd/|a=weak vowel}}"
-  ]
+  ],
+  "tried": {
+   "en-us-decided.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/0d74f45a3ed8.mp3",
+   "source": "en-us-decided.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-decided.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "debt": {
   "ipa": "ˈdɛt",
@@ -2573,7 +2620,19 @@
   "pron": [
    "* {{IPA|en|/ˈdɛt/|[ˈdɛt]|a=RP,GA}}",
    "** {{audio|en|en-us-debt.ogg|a=US}}"
-  ]
+  ],
+  "tried": {
+   "en-us-debt.ogg": "ok: 98"
+  },
+  "native": {
+   "file": "native/1648dec306be.mp3",
+   "source": "en-us-debt.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-debt.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 98
+  },
+  "native_done": true
  },
  "doubt": {
   "ipa": "daʊt",
@@ -2587,7 +2646,19 @@
    "* {{audio|en|En-us-doubt.ogg|a=GA}}",
    "* {{audio|en|LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-doubt.wav|a=GA}}",
    "* {{IPA|en|/dʌʊt/|a=Canada}}"
-  ]
+  ],
+  "tried": {
+   "En-us-doubt.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/f4d848425a6e.mp3",
+   "source": "En-us-doubt.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-doubt.ogg",
+   "artist": "No machine-readable author provided. Dvortygirl assumed (based on copyright claims).",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "salmon": {
   "ipa": "ˈsæmən",
@@ -2602,7 +2673,8 @@
    "** {{IPA|en|/ˈsæmən/|a=AU}}",
    "* {{IPA|en|/ˈsælmən/|a=Southern US,sometimes}}",
    "* {{IPA|en|/ˈsɑmən/|a=Canada}}"
-  ]
+  ],
+  "tried": {}
  },
  "island": {
   "ipa": "ˈaɪ.lənd",
