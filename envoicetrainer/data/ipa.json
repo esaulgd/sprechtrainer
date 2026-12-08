@@ -1,0 +1,633 @@
+{
+ "source": "en.wiktionary.org (CC BY-SA), General American",
+ "cards": {
+  "ship": {
+   "ipa": "ʃɪp",
+   "approx": false
+  },
+  "sheep": {
+   "ipa": "ˈʃiːp",
+   "approx": false
+  },
+  "live": {
+   "ipa": "ˈlɪv",
+   "approx": false
+  },
+  "leave": {
+   "ipa": "ˈliːv",
+   "approx": false
+  },
+  "sit": {
+   "ipa": "sɪt",
+   "approx": false
+  },
+  "seat": {
+   "ipa": "siːt",
+   "approx": false
+  },
+  "fill": {
+   "ipa": "fɪl",
+   "approx": false
+  },
+  "feel": {
+   "ipa": "fiːl",
+   "approx": false
+  },
+  "beach": {
+   "ipa": "biːt͡ʃ",
+   "approx": false
+  },
+  "sheet": {
+   "ipa": "ʃiːt",
+   "approx": false
+  },
+  "busy": {
+   "ipa": "ˈbɪz.i",
+   "approx": false
+  },
+  "women": {
+   "ipa": "ˈwɪmɪn",
+   "approx": false
+  },
+  "cat": {
+   "ipa": "ˈkæt",
+   "approx": false
+  },
+  "cut": {
+   "ipa": "kʌt",
+   "approx": false
+  },
+  "hot": {
+   "ipa": "hɒt",
+   "approx": false
+  },
+  "bad": {
+   "ipa": "bæd",
+   "approx": false
+  },
+  "bed": {
+   "ipa": "bɛd",
+   "approx": false
+  },
+  "man": {
+   "ipa": "ˈmæn",
+   "approx": false
+  },
+  "money": {
+   "ipa": "ˈmʌn.i",
+   "approx": false
+  },
+  "love": {
+   "ipa": "lʌv",
+   "approx": false
+  },
+  "country": {
+   "ipa": "ˈkʌntɹi",
+   "approx": false
+  },
+  "does": {
+   "ipa": "dəz",
+   "approx": false
+  },
+  "full": {
+   "ipa": "fʊl",
+   "approx": false
+  },
+  "fool": {
+   "ipa": "fuːl",
+   "approx": false
+  },
+  "pull": {
+   "ipa": "pʊl",
+   "approx": false
+  },
+  "pool": {
+   "ipa": "puːl",
+   "approx": false
+  },
+  "good": {
+   "ipa": "ɡʊd",
+   "approx": false
+  },
+  "food": {
+   "ipa": "fuːd",
+   "approx": false
+  },
+  "could": {
+   "ipa": "kəd",
+   "approx": false
+  },
+  "woman": {
+   "ipa": "ˈwʊmən",
+   "approx": false
+  },
+  "comfortable": {
+   "ipa": "ˈkʌmf.tə.bəl",
+   "approx": false
+  },
+  "vegetable": {
+   "ipa": "ˈvɛd͡ʒ.tə.bəl",
+   "approx": false
+  },
+  "chocolate": {
+   "ipa": "ˈtʃɒklət",
+   "approx": false
+  },
+  "interesting": {
+   "ipa": "ˈɪntɹəstɪŋ",
+   "approx": false
+  },
+  "different": {
+   "ipa": "ˈdɪf.ə.ɹənt",
+   "approx": false
+  },
+  "every": {
+   "ipa": "ˈɛv.ɹi",
+   "approx": false
+  },
+  "family": {
+   "ipa": "ˈfæmli",
+   "approx": false
+  },
+  "temperature": {
+   "ipa": "ˈtɛm.pəɹ.ə.t͡ʃə",
+   "approx": false
+  },
+  "restaurant": {
+   "ipa": "ˈɹɛs.tɹɒnt",
+   "approx": false
+  },
+  "business": {
+   "ipa": "ˈbɪz.nɪs",
+   "approx": false
+  },
+  "favorite": {
+   "ipa": "ˈfeɪv.ɹɪt",
+   "approx": false
+  },
+  "camera": {
+   "ipa": "ˈkæməɹə",
+   "approx": false
+  },
+  "Spanish": {
+   "ipa": "ˈspænɪʃ",
+   "approx": false
+  },
+  "school": {
+   "ipa": "skuːl",
+   "approx": false
+  },
+  "street": {
+   "ipa": "stɹiːt",
+   "approx": false
+  },
+  "strength": {
+   "ipa": "stɹɛŋθ",
+   "approx": false
+  },
+  "study": {
+   "ipa": "ˈstʌd.i",
+   "approx": false
+  },
+  "special": {
+   "ipa": "ˈspɛʃ.əl",
+   "approx": false
+  },
+  "sky": {
+   "ipa": "skaɪ",
+   "approx": false
+  },
+  "small": {
+   "ipa": "smɔl",
+   "approx": false
+  },
+  "snow": {
+   "ipa": "snəʊ̯",
+   "approx": false
+  },
+  "strategy": {
+   "ipa": "ˈstɹæt.ɪ.d͡ʒɪ",
+   "approx": false
+  },
+  "months": {
+   "ipa": "mʌnθs",
+   "approx": false
+  },
+  "sixth": {
+   "ipa": "sɪksθ",
+   "approx": false
+  },
+  "sixths": {
+   "ipa": "sɪksθs",
+   "approx": false
+  },
+  "clothes": {
+   "ipa": "kləʊz",
+   "approx": false
+  },
+  "texts": {
+   "ipa": "tɛksts",
+   "approx": false
+  },
+  "asked": {
+   "ipa": "ˈɑːskt",
+   "approx": false
+  },
+  "fifth": {
+   "ipa": "fɪfθ",
+   "approx": false
+  },
+  "twelfth": {
+   "ipa": "twəlfθ",
+   "approx": false
+  },
+  "world": {
+   "ipa": "wɜːld",
+   "approx": false
+  },
+  "three": {
+   "ipa": "θɹɪj",
+   "approx": false
+  },
+  "think": {
+   "ipa": "ˈθɪŋk",
+   "approx": false
+  },
+  "thought": {
+   "ipa": "θɔt",
+   "approx": false
+  },
+  "through": {
+   "ipa": "θɹuː",
+   "approx": false
+  },
+  "though": {
+   "ipa": "ðəʊ",
+   "approx": false
+  },
+  "thorough": {
+   "ipa": "ˈθʌɹə",
+   "approx": false
+  },
+  "breathe": {
+   "ipa": "bɹiːð",
+   "approx": false
+  },
+  "breath": {
+   "ipa": "bɹɛθ",
+   "approx": false
+  },
+  "birthday": {
+   "ipa": "ˈbɜːθ.deɪ",
+   "approx": false
+  },
+  "Thursday": {
+   "ipa": "ˈθɜːz.deɪ",
+   "approx": false
+  },
+  "mouth": {
+   "ipa": "maʊθ",
+   "approx": false
+  },
+  "very": {
+   "ipa": "ˈvɛɹi",
+   "approx": false
+  },
+  "vote": {
+   "ipa": "vəʊt",
+   "approx": false
+  },
+  "voice": {
+   "ipa": "vɔɪs",
+   "approx": false
+  },
+  "never": {
+   "ipa": "ˈnɛv.ə",
+   "approx": false
+  },
+  "believe": {
+   "ipa": "bɪˈliːv",
+   "approx": false
+  },
+  "nervous": {
+   "ipa": "ˈnɜːvəs",
+   "approx": false
+  },
+  "visit": {
+   "ipa": "ˈvɪzɪt",
+   "approx": false
+  },
+  "obvious": {
+   "ipa": "ˈɑb.vi.əs",
+   "approx": false
+  },
+  "zero": {
+   "ipa": "ˈzɪəɹəʊ",
+   "approx": false
+  },
+  "easy": {
+   "ipa": "ˈiːzi",
+   "approx": false
+  },
+  "music": {
+   "ipa": "ˈmjuːzɪk",
+   "approx": false
+  },
+  "president": {
+   "ipa": "ˈpɹɛz.ɪ.dənt",
+   "approx": false
+  },
+  "lose": {
+   "ipa": "luːz",
+   "approx": false
+  },
+  "loose": {
+   "ipa": "luːs",
+   "approx": false
+  },
+  "cousin": {
+   "ipa": "ˈkʌzn̩",
+   "approx": false
+  },
+  "is": {
+   "ipa": "ɪz",
+   "approx": false
+  },
+  "hold": {
+   "ipa": "həʊld",
+   "approx": false
+  },
+  "behind": {
+   "ipa": "bɪˈhaɪnd",
+   "approx": false
+  },
+  "who": {
+   "ipa": "huː",
+   "approx": false
+  },
+  "whole": {
+   "ipa": "həʊl",
+   "approx": false
+  },
+  "hungry": {
+   "ipa": "ˈhʌŋ.ɡɹi",
+   "approx": false
+  },
+  "hotel": {
+   "ipa": "həʊˈtɛl",
+   "approx": false
+  },
+  "hour": {
+   "ipa": "aʊə",
+   "approx": false
+  },
+  "honest": {
+   "ipa": "ˈɒn.ɪst",
+   "approx": false
+  },
+  "walked": {
+   "ipa": "wɔːkt",
+   "approx": false
+  },
+  "wanted": {
+   "ipa": "ˈwɒn.tɪd",
+   "approx": false
+  },
+  "called": {
+   "ipa": "kɔːld",
+   "approx": false
+  },
+  "laughed": {
+   "ipa": "læft",
+   "approx": false
+  },
+  "needed": {
+   "ipa": "ˈniː.dɪd",
+   "approx": false
+  },
+  "washed": {
+   "ipa": "wɒʃt",
+   "approx": false
+  },
+  "stopped": {
+   "ipa": "stɒpt",
+   "approx": false
+  },
+  "played": {
+   "ipa": "pleɪd",
+   "approx": false
+  },
+  "finished": {
+   "ipa": "ˈfɪnɪʃt",
+   "approx": false
+  },
+  "decided": {
+   "ipa": "dɪˈsaɪ̯.dɪd",
+   "approx": false
+  },
+  "debt": {
+   "ipa": "ˈdɛt",
+   "approx": false
+  },
+  "doubt": {
+   "ipa": "daʊt",
+   "approx": false
+  },
+  "salmon": {
+   "ipa": "ˈsæmən",
+   "approx": false
+  },
+  "island": {
+   "ipa": "ˈaɪ.lənd",
+   "approx": false
+  },
+  "receipt": {
+   "ipa": "ɹɪˈsiːt",
+   "approx": false
+  },
+  "knife": {
+   "ipa": "ˈnaɪ̯f",
+   "approx": false
+  },
+  "know": {
+   "ipa": "nəʊ",
+   "approx": false
+  },
+  "listen": {
+   "ipa": "ˈlɪsən",
+   "approx": false
+  },
+  "castle": {
+   "ipa": "ˈkɑːsəl",
+   "approx": false
+  },
+  "walk": {
+   "ipa": "wɔːk",
+   "approx": false
+  },
+  "subtle": {
+   "ipa": "ˈsʌtl̩",
+   "approx": false
+  },
+  "foreign": {
+   "ipa": "ˈfɒɹɪn",
+   "approx": false
+  },
+  "Wednesday": {
+   "ipa": "ˈwɛnz.deɪ",
+   "approx": false
+  },
+  "photograph": {
+   "ipa": "ˈfəʊ.təˌɡɹɑːf",
+   "approx": false
+  },
+  "photography": {
+   "ipa": "fəˈtɒɡ.ɹə.fi",
+   "approx": false
+  },
+  "photographer": {
+   "ipa": "fəˈtɒɡ.ɹə.fə",
+   "approx": false
+  },
+  "a record": {
+   "ipa": "ə ˈɹɛkɚd",
+   "approx": false
+  },
+  "to record": {
+   "ipa": "tə ɹɪˈkɔɹd",
+   "approx": false
+  },
+  "a present": {
+   "ipa": "ə ˈpɹɛzənt",
+   "approx": false
+  },
+  "to present": {
+   "ipa": "tə pɹɪˈzɛnt",
+   "approx": false
+  },
+  "economy": {
+   "ipa": "ɪˈkɒ.nə.mi",
+   "approx": false
+  },
+  "economic": {
+   "ipa": "ˌiːkəˈnɒmɪk",
+   "approx": false
+  },
+  "determine": {
+   "ipa": "dɪˈtɜː.mɪn",
+   "approx": false
+  },
+  "analysis": {
+   "ipa": "əˈnælɪsɪs",
+   "approx": false
+  },
+  "Canada": {
+   "ipa": "ˈkænədə",
+   "approx": false
+  },
+  "Canadian": {
+   "ipa": "kəˈneɪ.di.ən",
+   "approx": false
+  },
+  "water": {
+   "ipa": "ˈwɔː.tə",
+   "approx": false
+  },
+  "better": {
+   "ipa": "ˈbɛt.ə",
+   "approx": false
+  },
+  "little": {
+   "ipa": "ˈlɪ.tl̩",
+   "approx": false
+  },
+  "city": {
+   "ipa": "ˈsɪti",
+   "approx": false
+  },
+  "party": {
+   "ipa": "ˈpɑːti",
+   "approx": false
+  },
+  "button": {
+   "ipa": "ˈbʌt.ən",
+   "approx": false
+  },
+  "red": {
+   "ipa": "ɹɛd",
+   "approx": false
+  },
+  "girl": {
+   "ipa": "ˈɡɜːl",
+   "approx": false
+  },
+  "mirror": {
+   "ipa": "ˈmɪɹə",
+   "approx": false
+  },
+  "rural": {
+   "ipa": "ˈɹʊəɹəl",
+   "approx": false
+  },
+  "squirrel": {
+   "ipa": "ˈskwɪ.ɹl",
+   "approx": false
+  },
+  "colonel": {
+   "ipa": "ˈkɜːnəl",
+   "approx": false
+  },
+  "specifically": {
+   "ipa": "spɪˈsɪf.ɪ.kli",
+   "approx": false
+  },
+  "particularly": {
+   "ipa": "pəˈtɪkjələli",
+   "approx": false
+  },
+  "entrepreneur": {
+   "ipa": "ˌɒn.tɹə.pɹəˈnɜː",
+   "approx": false
+  },
+  "thoroughly": {
+   "ipa": "ˈθʌɹ.ə.li",
+   "approx": false
+  },
+  "anonymous": {
+   "ipa": "əˈnɑ.nə.məs",
+   "approx": false
+  },
+  "phenomenon": {
+   "ipa": "fɪˈnɒm.ɪ.nən",
+   "approx": false
+  },
+  "hierarchy": {
+   "ipa": "ˈhaɪ.ə.ɹɑː.ki",
+   "approx": false
+  },
+  "recipe": {
+   "ipa": "ˈɹɛs.ɪ.pi",
+   "approx": false
+  },
+  "February": {
+   "ipa": "ˈfɛb.ɹʊ.ə.ɹi",
+   "approx": false
+  },
+  "pronunciation": {
+   "ipa": "pɹəˌnʌn.siˈeɪ.ʃən",
+   "approx": false
+  },
+  "queue": {
+   "ipa": "kjuː",
+   "approx": false
+  },
+  "jewelry": {
+   "ipa": "ˈd͡ʒuːlɹi",
+   "approx": false
+  },
+  "epitome": {
+   "ipa": "əˈpɪt.ə.mi",
+   "approx": false
+  }
+ }
+}
