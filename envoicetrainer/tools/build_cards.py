@@ -235,8 +235,9 @@ def to_mp3(raw, name):
     return trim_audio.trim_bytes(mp3)
 
 def duration(mp3):
-    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", "-"],
-                         input=mp3, capture_output=True).stdout.decode().strip()
+    p = "/tmp/native_dur.mp3"; open(p, "wb").write(mp3)      # ffprobe can't read an MP3's length from a pipe
+    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p],
+                         capture_output=True, text=True).stdout.strip()
     return float(out or 0)
 
 def pick_native(word, st, info, key, region):
@@ -277,6 +278,11 @@ def main():
     state = json.load(open(STATE, encoding="utf-8")) if os.path.exists(STATE) else {}
     state = {w: v for w, v in state.items() if w in words}
     for w in words: state.setdefault(w, {})
+    if not os.environ.get("REUSE_WIKT"):          # a new run retries downloads that failed with an error
+        for w in words:
+            tried = state[w].get("tried", {})
+            for f in [f for f, r in tried.items() if r.startswith("error")]: del tried[f]
+            if not state[w].get("native") and any(f not in tried for f in state[w].get("cands", [])): state[w].pop("native_done", None)
 
     # 1. Wiktionary: IPA and the US audio files (re-read on a run's first round; reused while it loops)
     if not (os.environ.get("REUSE_WIKT") and all("ipa" in state[w] for w in words)):
