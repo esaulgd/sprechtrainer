@@ -1408,6 +1408,72 @@
     "license": "CC BY-SA 3.0",
     "score": 100
    }
+  },
+  "entrepreneur": {
+   "word": "entrepreneur",
+   "us": {
+    "file": "native/51d2916322da.mp3",
+    "source": "en-us-entrepreneur.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-entrepreneur.ogg",
+    "artist": "DroEsperanto",
+    "license": "Public domain",
+    "score": 99
+   }
+  },
+  "thoroughly": {
+   "word": "thoroughly",
+   "us": {
+    "file": "native/05138e9e47fa.mp3",
+    "source": "en-us-thoroughly.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-thoroughly.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 99
+   }
+  },
+  "anonymous": {
+   "word": "anonymous",
+   "us": {
+    "file": "native/57b7a21a3fce.mp3",
+    "source": "en-us-anonymous.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-anonymous.ogg",
+    "artist": "Sylvanmoon",
+    "license": "CC BY-SA 4.0",
+    "score": 99
+   }
+  },
+  "hierarchy": {
+   "word": "hierarchy",
+   "us": {
+    "file": "native/102016a6bfd0.mp3",
+    "source": "en-us-hierarchy.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-hierarchy.ogg",
+    "artist": "DroEsperanto",
+    "license": "Public domain",
+    "score": 99
+   }
+  },
+  "recipe": {
+   "word": "recipe",
+   "us": {
+    "file": "native/9872f1e05469.mp3",
+    "source": "En-us-recipe.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-recipe.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 99
+   }
+  },
+  "February": {
+   "word": "February",
+   "us": {
+    "file": "native/c7af2606e593.mp3",
+    "source": "en-us-February.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-February.ogg",
+    "artist": "No machine-readable author provided. Dvortygirl assumed (based on copyright claims).",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   }
  }
 }

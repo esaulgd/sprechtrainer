@@ -1,6 +1,6 @@
 # EnVoice Trainer card data
 
-157 cards. IPA for 157. 128 have a native US recording, 20 have none (Azure only), 9 still pending.
+157 cards. IPA for 157. 134 have a native US recording, 20 have none (Azure only), 3 still pending.
 
 | Card | IPA | Native |
 |---|---|---|
@@ -150,13 +150,13 @@
 | colonel | ˈkɝnəl | 94 |
 | specifically | spɪˈsɪf.ɪ.kli | 98 |
 | particularly | pɚˈtɪkjəlɚli | 100 |
-| entrepreneur | ˌɑn.tɹə.pɹəˈnɝ | pending |
-| thoroughly | ˈθʌɹ.ə.li | pending |
-| anonymous | əˈnɑ.nə.məs | pending |
+| entrepreneur | ˌɑn.tɹə.pɹəˈnɝ | 99 |
+| thoroughly | ˈθʌɹ.ə.li | 99 |
+| anonymous | əˈnɑ.nə.məs | 99 |
 | phenomenon | fəˈnɑ.məˌnɑn | none on Wiktionary |
-| hierarchy | ˈhaɪ.ə.ɹɑː.ki | pending |
-| recipe | ˈɹɛs.ɪ.pi | pending |
-| February | ˈfɛb.ɹuˌɛɹi | pending |
+| hierarchy | ˈhaɪ.ə.ɹɑː.ki | 99 |
+| recipe | ˈɹɛs.ɪ.pi | 99 |
+| February | ˈfɛb.ɹuˌɛɹi | 100 |
 | pronunciation | pɹəˌnʌn.siˈeɪ.ʃən | pending |
 | queue | kju | pending |
 | jewelry | ˈd͡ʒuːlɹi | none on Wiktionary |

@@ -3548,7 +3548,18 @@
    "* {{audio|en|en-us-entrepreneur.ogg|a=US}}",
    "* {{IPA|en|/ˌɑn.tɹə.pɹəˈnɝ/|a=CA}}"
   ],
-  "tried": {}
+  "tried": {
+   "en-us-entrepreneur.ogg": "ok: 99"
+  },
+  "native": {
+   "file": "native/51d2916322da.mp3",
+   "source": "en-us-entrepreneur.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-entrepreneur.ogg",
+   "artist": "DroEsperanto",
+   "license": "Public domain",
+   "score": 99
+  },
+  "native_done": true
  },
  "thoroughly": {
   "ipa": "ˈθʌɹ.ə.li",
@@ -3560,7 +3571,19 @@
    "* {{IPA|en|/ˈθʌɹ.ə.li/|a=RP,GA}}",
    "* {{IPA|en|/ˈθɜɹ.ə.li/|a=US,hurry-furry}}",
    "** {{audio|en|en-us-thoroughly.ogg|a=California,hurry-furry}}"
-  ]
+  ],
+  "tried": {
+   "en-us-thoroughly.ogg": "ok: 99"
+  },
+  "native": {
+   "file": "native/05138e9e47fa.mp3",
+   "source": "en-us-thoroughly.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-thoroughly.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "anonymous": {
   "ipa": "əˈnɑ.nə.məs",
@@ -3573,7 +3596,19 @@
    "* {{IPA|en|/əˈnɑ.nə.məs/|a=US,CA}}",
    "** {{audio|en|en-us-anonymous.ogg|a=US}}",
    "* {{IPA|en|/əˈnɔn.ə.məs/|a=AU}}"
-  ]
+  ],
+  "tried": {
+   "en-us-anonymous.ogg": "ok: 99"
+  },
+  "native": {
+   "file": "native/57b7a21a3fce.mp3",
+   "source": "en-us-anonymous.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-anonymous.ogg",
+   "artist": "Sylvanmoon",
+   "license": "CC BY-SA 4.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "phenomenon": {
   "ipa": "fəˈnɑ.məˌnɑn",
@@ -3598,7 +3633,19 @@
   "pron": [
    "* {{IPA|en|/ˈhaɪ.ə.ɹɑː(ɹ).ki/|/ˈhaɪ.ɹɑː(ɹ).ki/|/ˈhaɪ.ɑː(ɹ).ki/|a3=nonstandard}}",
    "* {{audio|en|en-us-hierarchy.ogg|a=US}}"
-  ]
+  ],
+  "tried": {
+   "en-us-hierarchy.ogg": "ok: 99"
+  },
+  "native": {
+   "file": "native/102016a6bfd0.mp3",
+   "source": "en-us-hierarchy.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-hierarchy.ogg",
+   "artist": "DroEsperanto",
+   "license": "Public domain",
+   "score": 99
+  },
+  "native_done": true
  },
  "recipe": {
   "ipa": "ˈɹɛs.ɪ.pi",
@@ -3613,7 +3660,19 @@
    "* {{IPA|en|/ˈɹes.ə.pi/|a=AU,NZ}}",
    "* {{IPA|en|/ˈɾɛsɪpe/|/-pɪ/|/-pi/|a=Scotland}}",
    "* {{IPA|en|/ˈɾɛsɪpi/|a=Wales}}"
-  ]
+  ],
+  "tried": {
+   "En-us-recipe.ogg": "ok: 99"
+  },
+  "native": {
+   "file": "native/9872f1e05469.mp3",
+   "source": "En-us-recipe.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-recipe.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "February": {
   "ipa": "ˈfɛb.ɹuˌɛɹi",
@@ -3628,7 +3687,19 @@
    "** {{audio|en|LL-Q1860_(eng)-Commonsense1776-February.wav|a=GA}}",
    "** {{audio|en|en-us-February.ogg|a=GA}}",
    "* {{IPA|en|/feb.juː.eː.ɹiː/|/feb.jə.ɹiː/|a=AU}}"
-  ]
+  ],
+  "tried": {
+   "en-us-February.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/c7af2606e593.mp3",
+   "source": "en-us-February.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-February.ogg",
+   "artist": "No machine-readable author provided. Dvortygirl assumed (based on copyright claims).",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "pronunciation": {
   "ipa": "pɹəˌnʌn.siˈeɪ.ʃən",
@@ -3641,7 +3712,8 @@
    "* {{audio|en|En-us-pronunciation.ogg|a=US}}",
    "* {{enPR|prə-noun'-sē-ā′-shən}} {{IPA|en|/pɹəˌnaʊn.siˈeɪ.ʃən/}} {{q|common but proscribed, corresponding to the misspelling {{m|en|pronounciation}}}}",
    "* {{i|obsolete}} {{enPR|prə-nŭn'-shē-ā′-shən}}, {{IPA|en|/pɹəˌnʌn.ʃiˈeɪ.ʃən/|/pɹəˌnʌn.ʃiˈeɪ.ʃʌn/}}<ref>{{R:Jespersen:1909-1949|I|12.24|343}}</ref>"
-  ]
+  ],
+  "tried": {}
  },
  "queue": {
   "ipa": "kju",
