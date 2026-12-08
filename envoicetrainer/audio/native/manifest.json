@@ -946,6 +946,72 @@
     "license": "Public domain",
     "score": 100
    }
+  },
+  "walked": {
+   "word": "walked",
+   "us": {
+    "file": "native/f316647965f4.mp3",
+    "source": "en-us-walked.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-walked.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "wanted": {
+   "word": "wanted",
+   "us": {
+    "file": "native/9e7546fc96a0.mp3",
+    "source": "en-us-wanted.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-wanted.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "called": {
+   "word": "called",
+   "us": {
+    "file": "native/5e86fc895ad6.mp3",
+    "source": "en-us-called.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-called.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 99
+   }
+  },
+  "laughed": {
+   "word": "laughed",
+   "us": {
+    "file": "native/6332516f9ed4.mp3",
+    "source": "en-us-laughed.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-laughed.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "needed": {
+   "word": "needed",
+   "us": {
+    "file": "native/65ab9838c739.mp3",
+    "source": "En-us-needed.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-needed.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "washed": {
+   "word": "washed",
+   "us": {
+    "file": "native/66587e8cfb9f.mp3",
+    "source": "en-us-washed.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-washed.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 99
+   }
   }
  }
 }
