@@ -2987,7 +2987,18 @@
    "* {{IPA|en|/fəˈtɔɡ.ɹə.fi/|aa=AU}}",
    "* {{IPA|en|[fəˈtɔ̟ɡ.ɹə.fi]|aa=NZ}}"
   ],
-  "tried": {}
+  "tried": {
+   "En-us-photography.ogg": "ok: 99"
+  },
+  "native": {
+   "file": "native/7ef1fb06caf6.mp3",
+   "source": "En-us-photography.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-photography.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "photographer": {
   "ipa": "fəˈtɑ.ɡɹə.fɚ",
@@ -3037,7 +3048,19 @@
    "* {{IPA|en|/ɪˈkɒn.ə.mi/|/iˈkɒn.ə.mi/|a=CA,dialects of the US}}",
    "* {{IPA|en|/ɪˈkɔn.ə.mi/|a=AU}}",
    "* {{IPA|en|/əˈkɒn.ə.mi/|[əˈkɔ̟n.ə.mi]|a=NZ}}"
-  ]
+  ],
+  "tried": {
+   "en-us-economy.ogg": "ok: 97"
+  },
+  "native": {
+   "file": "native/3e91aa6bf09d.mp3",
+   "source": "en-us-economy.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-economy.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 97
+  },
+  "native_done": true
  },
  "economic": {
   "ipa": "ˌɛkəˈnɑmɪk",
@@ -3052,7 +3075,19 @@
    "* {{audio|en|En-us-economic.ogg|a=GA}}",
    "* {{IPA|en|/ˌikəˈnɑmɪk/|a=CA}}",
    "* {{audio|en|LL-Q1860 (eng)-PerfectSoundWhatever-economic.wav|a=Ontario}}"
-  ]
+  ],
+  "tried": {
+   "En-us-economic.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/7df17d7fa16e.mp3",
+   "source": "En-us-economic.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-economic.ogg",
+   "artist": "Persent101",
+   "license": "CC BY-SA 4.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "determine": {
   "ipa": "dɪˈtɝmɪn",
@@ -3067,7 +3102,19 @@
    "** {{audio|en|en-us-determine.ogg|a=US}}",
    "** {{audio|en|en-ca-determine.ogg|a=CA}}",
    "* {{IPA|en|/ˌdɛ.təɹˈmɪn/|/dɛˈtəɹ.mɪn/|a=Philippine}}"
-  ]
+  ],
+  "tried": {
+   "en-us-determine.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/88216906ed5b.mp3",
+   "source": "en-us-determine.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-determine.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "analysis": {
   "ipa": "əˈnælɪsɪs",
@@ -3082,7 +3129,19 @@
    "** {{audio|en|en-us-analysis.ogg|a=US}}",
    "* {{IPA|en|/əˈnæləsɪs/|a=AU}}",
    "* {{IPA|en|/əˈnɛləsəs/|a=NZ}}"
-  ]
+  ],
+  "tried": {
+   "en-us-analysis.ogg": "ok: 99"
+  },
+  "native": {
+   "file": "native/5fc2f4eec5f6.mp3",
+   "source": "en-us-analysis.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-analysis.ogg",
+   "artist": "Sylvanmoon",
+   "license": "CC BY-SA 4.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "Canada": {
   "ipa": "ˈkænədə",
@@ -3097,7 +3156,19 @@
    "* {{IPA|en|/ˈkanədə/|a=SSB,Northern England,Scotland,Wales}}",
    "** {{audio|en|LL-Q1860 (eng)-Soundguys-Canada.wav|a=SSB}}",
    "* {{IPA|en|/ˈkɛnədə/|a=NZ}}"
-  ]
+  ],
+  "tried": {
+   "En-us-Canada.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/aaff32055888.mp3",
+   "source": "En-us-Canada.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-Canada.ogg",
+   "artist": "EncycloPetey",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Canadian": {
   "ipa": "kəˈneɪ.di.ən",
@@ -3127,7 +3198,8 @@
    "*** {{IPA|en|/ˈwa.tɐ/|a=Northumbria}}",
    "*** {{IPA|en|/ˈwa.tə/|a=Yorkshire}}",
    "** {{IPA|en|/ˈwɔ.tɚ/|[ˈwɔ.ɾɚ]|a=non-cot-caught}}"
-  ]
+  ],
+  "tried": {}
  },
  "better": {
   "ipa": "ˈbɛɾ.ɚ",

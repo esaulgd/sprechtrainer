@@ -1210,6 +1210,72 @@
     "license": "CC BY-SA 3.0",
     "score": 100
    }
+  },
+  "photography": {
+   "word": "photography",
+   "us": {
+    "file": "native/7ef1fb06caf6.mp3",
+    "source": "En-us-photography.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-photography.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 99
+   }
+  },
+  "economy": {
+   "word": "economy",
+   "us": {
+    "file": "native/3e91aa6bf09d.mp3",
+    "source": "en-us-economy.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-economy.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 97
+   }
+  },
+  "economic": {
+   "word": "economic",
+   "us": {
+    "file": "native/7df17d7fa16e.mp3",
+    "source": "En-us-economic.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-economic.ogg",
+    "artist": "Persent101",
+    "license": "CC BY-SA 4.0",
+    "score": 100
+   }
+  },
+  "determine": {
+   "word": "determine",
+   "us": {
+    "file": "native/88216906ed5b.mp3",
+    "source": "en-us-determine.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-determine.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "analysis": {
+   "word": "analysis",
+   "us": {
+    "file": "native/5fc2f4eec5f6.mp3",
+    "source": "en-us-analysis.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-analysis.ogg",
+    "artist": "Sylvanmoon",
+    "license": "CC BY-SA 4.0",
+    "score": 99
+   }
+  },
+  "Canada": {
+   "word": "Canada",
+   "us": {
+    "file": "native/aaff32055888.mp3",
+    "source": "En-us-Canada.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-Canada.ogg",
+    "artist": "EncycloPetey",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   }
  }
 }

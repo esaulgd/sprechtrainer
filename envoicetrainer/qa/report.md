@@ -1,6 +1,6 @@
 # EnVoice Trainer card data
 
-157 cards. IPA for 157. 110 have a native US recording, 20 have none (Azure only), 27 still pending.
+157 cards. IPA for 157. 116 have a native US recording, 20 have none (Azure only), 21 still pending.
 
 | Card | IPA | Native |
 |---|---|---|
@@ -124,17 +124,17 @@
 | foreign | ˈfɔɹɪn | 99 |
 | Wednesday | ˈwɛnz.deɪ | 99 |
 | photograph | ˈfoʊ.təˌɡɹæf | 100 |
-| photography | fəˈtɑ.ɡɹə.fi | pending |
+| photography | fəˈtɑ.ɡɹə.fi | 99 |
 | photographer | fəˈtɑ.ɡɹə.fɚ | none on Wiktionary |
 | a record | ə ˈɹɛkɚd | none on Wiktionary |
 | to record | tə ɹɪˈkɔɹd | none on Wiktionary |
 | a present | ə ˈpɹɛzənt | none on Wiktionary |
 | to present | tə pɹɪˈzɛnt | none on Wiktionary |
-| economy | iˈkɑ.nə.mi | pending |
-| economic | ˌɛkəˈnɑmɪk | pending |
-| determine | dɪˈtɝmɪn | pending |
-| analysis | əˈnælɪsɪs | pending |
-| Canada | ˈkænədə | pending |
+| economy | iˈkɑ.nə.mi | 97 |
+| economic | ˌɛkəˈnɑmɪk | 100 |
+| determine | dɪˈtɝmɪn | 100 |
+| analysis | əˈnælɪsɪs | 99 |
+| Canada | ˈkænədə | 100 |
 | Canadian | kəˈneɪ.di.ən | none on Wiktionary |
 | water | ˈwɔ.tɚ | pending |
 | better | ˈbɛɾ.ɚ | pending |
