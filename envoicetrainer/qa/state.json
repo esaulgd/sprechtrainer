@@ -718,7 +718,18 @@
    "* {{IPA|en|[ˈkɵ̠mfəɹ̠θ̠əb(ə)l]|[-ft̪ɾəb(ə)l]|a=Ottawa-Valley}}",
    "** {{IPA|en|/ˈkɐmf.tə.bəl/|[ˈkʰɐɱf.tə.bɫ̩]}}"
   ],
-  "tried": {}
+  "tried": {
+   "En-us-comfortable.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/af024d067f6a.mp3",
+   "source": "En-us-comfortable.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-comfortable.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "vegetable": {
   "ipa": "ˈvɛd͡ʒ.tə.bəl",
@@ -734,7 +745,18 @@
    "* {{IPA|en|/ˈvɛt͡ʃ.tə.bəl/|a=US,CA,dialectal}}",
    "* {{IPA|en|/ˈved͡ʒ.tə.bəl/|[ˈved͡ʒ.tə.bɫ̩]|a=AU,NZ}}"
   ],
-  "tried": {}
+  "tried": {
+   "en-us-vegetable.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/c595dd1f20fa.mp3",
+   "source": "en-us-vegetable.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-vegetable.ogg",
+   "artist": "No machine-readable author provided. Dvortygirl assumed (based on copyright claims).",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "chocolate": {
   "ipa": "ˈtʃɔklət",
@@ -749,7 +771,19 @@
    "** {{audio|en|LL-Q1860 (eng)-Vealhurl-chocolate.wav|a=Southern England}}",
    "** {{audio|en|en-au-chocolate.ogg|a=AU}}",
    "** {{IPA|en|/ˈtʃɔk(ə)lət/|/ˈtʃɑk(ə)lət/|a=non-cot-caught}}"
-  ]
+  ],
+  "tried": {
+   "En-us-chocolate.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/e981e45a6c9b.mp3",
+   "source": "En-us-chocolate.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-chocolate.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "interesting": {
   "ipa": "ˈɪntəɹəstɪŋ",
@@ -762,7 +796,19 @@
    "* {{IPA|en|/ˈɪntəɹəstɪŋ/|/ˈɪntɹɛstɪŋ/|/ˈɪntɹɪstɪŋ/|/ˈɪn(t)əɹɛstɪŋ/|/ˈɪnt͡ʃɹɛstɪŋ/|a=US}}",
    "* {{audio|en|en-us-interesting-2.ogg|a=US}}",
    "* {{audio|en|en-us-interesting.ogg|a=US}}"
-  ]
+  ],
+  "tried": {
+   "en-us-interesting.ogg": "ok: 98"
+  },
+  "native": {
+   "file": "native/917146887b07.mp3",
+   "source": "en-us-interesting.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-interesting.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 98
+  },
+  "native_done": true
  },
  "different": {
   "ipa": "ˈdɪf.ɚ.ənt",
@@ -774,7 +820,19 @@
    "* {{IPA|en|/ˈdɪf.ə.ɹənt/|/ˈdɪf.ɹənt/|a=RP,AU,ZA}}",
    "* {{IPA|en|/ˈdɪf.ɚ.ənt/|/ˈdɪf.ɹənt/|a=GA,CA}}",
    "** {{audio|en|en-us-different.ogg|a=GA}}"
-  ]
+  ],
+  "tried": {
+   "en-us-different.ogg": "ok: 98"
+  },
+  "native": {
+   "file": "native/c3983e5e3cbc.mp3",
+   "source": "en-us-different.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-different.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 98
+  },
+  "native_done": true
  },
  "every": {
   "ipa": "ˈɛv.ɹi",
@@ -786,7 +844,19 @@
    "* {{IPA|en|/ˈɛv.(ə.)ɹi/|a=RP,GA,CA}}",
    "* {{audio|en|En-us-every.ogg|a=US}}",
    "* {{IPA|en|/ˈev.(ə.)ɹi/|a=AU,NZ}}"
-  ]
+  ],
+  "tried": {
+   "En-us-every.ogg": "ok: 95"
+  },
+  "native": {
+   "file": "native/8f9c758d1c0a.mp3",
+   "source": "En-us-every.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-every.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 95
+  },
+  "native_done": true
  },
  "family": {
   "ipa": "ˈfæmli",
@@ -801,7 +871,8 @@
    "** {{IPA|en|/ˈfaːməlɪj/|/ˈfaːmɪlɪj/|/ˈfaːmlɪj/|a=bad-lad split}}",
    "* {{IPA|en|/ˈfæm(ə)li/|a2=æ-tensing|[ˈfeə̯m(ə)li]|~|[ˈfɛə̯m(ə)li]|a=GA,CA}}",
    "** {{audio|en|en-us-family.ogg|a=US}}"
-  ]
+  ],
+  "tried": {}
  },
  "temperature": {
   "ipa": "ˈtɛm.pəɹ.ə.t͡ʃə",

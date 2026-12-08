@@ -264,6 +264,72 @@
     "license": "CC BY-SA 3.0",
     "score": 98
    }
+  },
+  "comfortable": {
+   "word": "comfortable",
+   "us": {
+    "file": "native/af024d067f6a.mp3",
+    "source": "En-us-comfortable.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-comfortable.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "vegetable": {
+   "word": "vegetable",
+   "us": {
+    "file": "native/c595dd1f20fa.mp3",
+    "source": "en-us-vegetable.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-vegetable.ogg",
+    "artist": "No machine-readable author provided. Dvortygirl assumed (based on copyright claims).",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "chocolate": {
+   "word": "chocolate",
+   "us": {
+    "file": "native/e981e45a6c9b.mp3",
+    "source": "En-us-chocolate.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-chocolate.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "interesting": {
+   "word": "interesting",
+   "us": {
+    "file": "native/917146887b07.mp3",
+    "source": "en-us-interesting.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-interesting.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 98
+   }
+  },
+  "different": {
+   "word": "different",
+   "us": {
+    "file": "native/c3983e5e3cbc.mp3",
+    "source": "en-us-different.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-different.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 98
+   }
+  },
+  "every": {
+   "word": "every",
+   "us": {
+    "file": "native/8f9c758d1c0a.mp3",
+    "source": "En-us-every.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-every.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 95
+   }
   }
  }
 }
