@@ -872,7 +872,18 @@
    "* {{IPA|en|/ˈfæm(ə)li/|a2=æ-tensing|[ˈfeə̯m(ə)li]|~|[ˈfɛə̯m(ə)li]|a=GA,CA}}",
    "** {{audio|en|en-us-family.ogg|a=US}}"
   ],
-  "tried": {}
+  "tried": {
+   "en-us-family.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/5dfb36102583.mp3",
+   "source": "en-us-family.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-family.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "temperature": {
   "ipa": "ˈtɛm.pəɹ.ə.t͡ʃə",
@@ -883,7 +894,19 @@
   "pron": [
    "* {{IPA|en|/ˈtɛm.pəɹ.ə.t͡ʃə(ɹ)/|/-pə.ɹə-/|/-pɹə-/|/-pə(ɹ)-/}}",
    "** {{audio|en|en-us-temperature.ogg|a=US}}"
-  ]
+  ],
+  "tried": {
+   "en-us-temperature.ogg": "ok: 98"
+  },
+  "native": {
+   "file": "native/1a77eb76f021.mp3",
+   "source": "en-us-temperature.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-temperature.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 98
+  },
+  "native_done": true
  },
  "restaurant": {
   "ipa": "ˈɹɛs.tɹɑnt",
@@ -908,7 +931,19 @@
    "* {{audio|en|en-us-business.ogg|a=US}}",
    "* {{audio|en|LL-Q1860 (eng)-Vealhurl-business.wav|a=Southern England}}",
    "* {{IPA|en|/ˈbɪz.nɪs/|/ˈbɪd.nɪs/|a=Southern American English}}<!-- also /-nəs/ ? -->"
-  ]
+  ],
+  "tried": {
+   "en-us-business.ogg": "ok: 99"
+  },
+  "native": {
+   "file": "native/5c8b429020c4.mp3",
+   "source": "en-us-business.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-business.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "favorite": {
   "ipa": "ˈfeɪv.ɹɪt",
@@ -923,7 +958,19 @@
    "** {{audio|en|LL-Q1860 (eng)-Wodencafe-favorite.wav|a=Texas}}",
    "** {{audio|en|LL-Q1860 (eng)-Grendelkhan-favorite.wav|a=Connecticut}}",
    "* {{IPA|en|/ˈfæɪv.ɹɪt/|a=AU}}"
-  ]
+  ],
+  "tried": {
+   "En-us-favorite.ogg": "ok: 98"
+  },
+  "native": {
+   "file": "native/dd573034bfc8.mp3",
+   "source": "En-us-favorite.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-favorite.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 98
+  },
+  "native_done": true
  },
  "camera": {
   "ipa": "ˈkæməɹə",
@@ -939,7 +986,19 @@
    "* {{IPA|en|/ˈkæməɹə/|/ˈkæmɚ.ə/|/ˈkæmɹə/|a=GA,CA}}",
    "** {{audio|en|en-us-camera.ogg|a=US|IPA=/ˈkæmɹə/}}",
    "** {{audio|en|LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-camera.wav|a=GA|IPA=/ˈkæmɚ.ə/}}"
-  ]
+  ],
+  "tried": {
+   "en-us-camera.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/7475495253e9.mp3",
+   "source": "en-us-camera.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-camera.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "Spanish": {
   "ipa": "ˈspænɪʃ",
@@ -950,7 +1009,19 @@
   "pron": [
    "* {{enPR|spăn'ĭsh}}, {{IPA|en|/ˈspænɪʃ/|a=RP,GA}}",
    "* {{audio|en|En-us-Spanish.ogg|a=GA}}"
-  ]
+  ],
+  "tried": {
+   "En-us-Spanish.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/eec876958dfd.mp3",
+   "source": "En-us-Spanish.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-Spanish.ogg",
+   "artist": "No machine-readable author provided. Muke assumed (based on copyright claims).",
+   "license": "Public domain",
+   "score": 100
+  },
+  "native_done": true
  },
  "school": {
   "ipa": "skul",
@@ -965,7 +1036,8 @@
    "** {{audio|en|LL-Q1860 (eng)-Qwertygiy-school.wav|a=US}}",
    "* {{IPA|en|/skʉːl/|[skʉːɫ]|a=AU,NZ}}",
    "* {{IPA|en|/skʉl/|a=Scotland,Northern Ireland,pull-pool}}"
-  ]
+  ],
+  "tried": {}
  },
  "street": {
   "ipa": "stɹit",

@@ -1,6 +1,6 @@
 # EnVoice Trainer card data
 
-157 cards. IPA for 157. 30 have a native US recording, 20 have none (Azure only), 107 still pending.
+157 cards. IPA for 157. 36 have a native US recording, 20 have none (Azure only), 101 still pending.
 
 | Card | IPA | Native |
 |---|---|---|
@@ -40,13 +40,13 @@
 | interesting | ˈɪntəɹəstɪŋ | 98 |
 | different | ˈdɪf.ɚ.ənt | 98 |
 | every | ˈɛv.ɹi | 95 |
-| family | ˈfæmli | pending |
-| temperature | ˈtɛm.pəɹ.ə.t͡ʃə | pending |
+| family | ˈfæmli | 100 |
+| temperature | ˈtɛm.pəɹ.ə.t͡ʃə | 98 |
 | restaurant | ˈɹɛs.tɹɑnt | none on Wiktionary |
-| business | ˈbɪz.nɪs | pending |
-| favorite | ˈfeɪv.ɹɪt | pending |
-| camera | ˈkæməɹə | pending |
-| Spanish | ˈspænɪʃ | pending |
+| business | ˈbɪz.nɪs | 99 |
+| favorite | ˈfeɪv.ɹɪt | 98 |
+| camera | ˈkæməɹə | 100 |
+| Spanish | ˈspænɪʃ | 100 |
 | school | skul | pending |
 | street | stɹit | pending |
 | strength | st̠͡ɹ̠ɛŋkθ | pending |

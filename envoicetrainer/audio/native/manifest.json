@@ -330,6 +330,72 @@
     "license": "CC BY-SA 3.0",
     "score": 95
    }
+  },
+  "family": {
+   "word": "family",
+   "us": {
+    "file": "native/5dfb36102583.mp3",
+    "source": "en-us-family.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-family.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "temperature": {
+   "word": "temperature",
+   "us": {
+    "file": "native/1a77eb76f021.mp3",
+    "source": "en-us-temperature.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-temperature.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 98
+   }
+  },
+  "business": {
+   "word": "business",
+   "us": {
+    "file": "native/5c8b429020c4.mp3",
+    "source": "en-us-business.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-business.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 99
+   }
+  },
+  "favorite": {
+   "word": "favorite",
+   "us": {
+    "file": "native/dd573034bfc8.mp3",
+    "source": "En-us-favorite.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-favorite.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 98
+   }
+  },
+  "camera": {
+   "word": "camera",
+   "us": {
+    "file": "native/7475495253e9.mp3",
+    "source": "en-us-camera.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-camera.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "Spanish": {
+   "word": "Spanish",
+   "us": {
+    "file": "native/eec876958dfd.mp3",
+    "source": "En-us-Spanish.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-Spanish.ogg",
+    "artist": "No machine-readable author provided. Muke assumed (based on copyright claims).",
+    "license": "Public domain",
+    "score": 100
+   }
   }
  }
 }
