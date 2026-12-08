@@ -396,6 +396,72 @@
     "license": "Public domain",
     "score": 100
    }
+  },
+  "school": {
+   "word": "school",
+   "us": {
+    "file": "native/886819affa46.mp3",
+    "source": "LL-Q1860 (eng)-Qwertygiy-school.wav",
+    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Qwertygiy-school.wav",
+    "artist": "Speaker: Qwertygiy\nRecorder: Qwertygiy",
+    "license": "CC0",
+    "score": 100
+   }
+  },
+  "street": {
+   "word": "street",
+   "us": {
+    "file": "native/4a1fe78736df.mp3",
+    "source": "En-us-street.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-street.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 99
+   }
+  },
+  "strength": {
+   "word": "strength",
+   "us": {
+    "file": "native/1de9132b47e1.mp3",
+    "source": "en-us-strength.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-strength.ogg",
+    "artist": "Dvortygirl",
+    "license": "Public domain",
+    "score": 99
+   }
+  },
+  "study": {
+   "word": "study",
+   "us": {
+    "file": "native/a6e3e40d5d4c.mp3",
+    "source": "en-us-study.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-study.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 99
+   }
+  },
+  "special": {
+   "word": "special",
+   "us": {
+    "file": "native/36914c073224.mp3",
+    "source": "En-us-special.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-special.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "sky": {
+   "word": "sky",
+   "us": {
+    "file": "native/1194c8abfdec.mp3",
+    "source": "En-us-sky.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-sky.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   }
  }
 }

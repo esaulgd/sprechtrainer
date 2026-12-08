@@ -1037,7 +1037,18 @@
    "* {{IPA|en|/skʉːl/|[skʉːɫ]|a=AU,NZ}}",
    "* {{IPA|en|/skʉl/|a=Scotland,Northern Ireland,pull-pool}}"
   ],
-  "tried": {}
+  "tried": {
+   "LL-Q1860 (eng)-Qwertygiy-school.wav": "ok: 100"
+  },
+  "native": {
+   "file": "native/886819affa46.mp3",
+   "source": "LL-Q1860 (eng)-Qwertygiy-school.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Qwertygiy-school.wav",
+   "artist": "Speaker: Qwertygiy\nRecorder: Qwertygiy",
+   "license": "CC0",
+   "score": 100
+  },
+  "native_done": true
  },
  "street": {
   "ipa": "stɹit",
@@ -1052,7 +1063,19 @@
    "*** {{IPA|en|[skɹitˀ]|[ʃkɹitˀ]|a=AAE}}",
    "* {{audio|en|En-uk-a street.ogg|a=RP}}",
    "* {{audio|en|LL-Q1860 (eng)-Xavier hillier-street.wav|a=UK}}"
-  ]
+  ],
+  "tried": {
+   "En-us-street.ogg": "ok: 99"
+  },
+  "native": {
+   "file": "native/4a1fe78736df.mp3",
+   "source": "En-us-street.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-street.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "strength": {
   "ipa": "st̠͡ɹ̠ɛŋkθ",
@@ -1068,7 +1091,19 @@
    "** {{IPA|en|[st̠͡ɹ̠ɛɪŋkθ]|[st̠͡ɹ̠eɪŋkθ]|a=pre-/ŋ/ tensing}}",
    "*** {{audio|en|en-us-strength.ogg|a=US}}",
    "* {{audio|en|strength.wav|a=US}}"
-  ]
+  ],
+  "tried": {
+   "en-us-strength.ogg": "ok: 99"
+  },
+  "native": {
+   "file": "native/1de9132b47e1.mp3",
+   "source": "en-us-strength.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-strength.ogg",
+   "artist": "Dvortygirl",
+   "license": "Public domain",
+   "score": 99
+  },
+  "native_done": true
  },
  "study": {
   "ipa": "ˈstʌd.i",
@@ -1083,7 +1118,19 @@
    "** {{audio|en|en-us-study.ogg|a=US}}",
    "* {{IPA|en|/ˈstʊd.i/|a=Northern England,Dublin}}",
    "* {{IPA|en|/(ɪ)ˈsʈəɖ.i/|a=Indic}}"
-  ]
+  ],
+  "tried": {
+   "en-us-study.ogg": "ok: 99"
+  },
+  "native": {
+   "file": "native/a6e3e40d5d4c.mp3",
+   "source": "en-us-study.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-study.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "special": {
   "ipa": "ˈspɛʃ.əl",
@@ -1095,7 +1142,19 @@
    "* {{enPR|spĕʹshəl|a=RP,GA}}, {{IPA|en|/ˈspɛʃ.əl/|[ˈspɛʃ.ɫ̩]}}",
    "* {{audio|en|En-us-special.ogg|a=GA}}",
    "* {{IPA|en|/ˈspeʃ.əl/|[ˈspeʃ.ɫ̩]|a=AU,NZ}}"
-  ]
+  ],
+  "tried": {
+   "En-us-special.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/36914c073224.mp3",
+   "source": "En-us-special.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-special.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "sky": {
   "ipa": "skaɪ",
@@ -1107,7 +1166,19 @@
    "* {{enPR|skī|a=RP,GA}}, {{IPA|en|/skaɪ/}}",
    "* {{audio|en|En-uk-sky.ogg|a=RP}}",
    "* {{audio|en|En-us-sky.ogg|a=GA}}"
-  ]
+  ],
+  "tried": {
+   "En-us-sky.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/1194c8abfdec.mp3",
+   "source": "En-us-sky.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-sky.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "small": {
   "ipa": "smɔl",
@@ -1122,7 +1193,8 @@
    "** {{IPA|en|/smɔl/|a=Scotland}}",
    "** {{IPA|en|/smaːl/|a=Northumbria}}",
    "* {{IPA|en|/smoːl/|a=AU,NZ}}"
-  ]
+  ],
+  "tried": {}
  },
  "snow": {
   "ipa": "snoʊ̯",
