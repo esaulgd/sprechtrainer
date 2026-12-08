@@ -814,6 +814,72 @@
     "license": "CC BY-SA 3.0",
     "score": 98
    }
+  },
+  "president": {
+   "word": "president",
+   "us": {
+    "file": "native/7245d4f7ae5c.mp3",
+    "source": "en-us-president.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-president.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 99
+   }
+  },
+  "lose": {
+   "word": "lose",
+   "us": {
+    "file": "native/3a83e3953be0.mp3",
+    "source": "en-us-lose.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-lose.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "loose": {
+   "word": "loose",
+   "us": {
+    "file": "native/c21b19f2ab55.mp3",
+    "source": "en-us-loose.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-loose.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "cousin": {
+   "word": "cousin",
+   "us": {
+    "file": "native/5be8cd24d537.mp3",
+    "source": "En-us-cousin.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-cousin.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 89
+   }
+  },
+  "is": {
+   "word": "is",
+   "us": {
+    "file": "native/13e3183636a9.mp3",
+    "source": "en-us-is.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-is.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "hold": {
+   "word": "hold",
+   "us": {
+    "file": "native/657e4f6ecb03.mp3",
+    "source": "en-us-hold.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-hold.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   }
  }
 }
