@@ -1708,7 +1708,18 @@
    "** {{audio|en|En-us-Thursday.ogg|a=GA}}",
    "* {{IPA|en|/ˈθɘːz.dæɪ̯/|a=AU}}"
   ],
-  "tried": {}
+  "tried": {
+   "En-us-Thursday.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/412cc273fd72.mp3",
+   "source": "En-us-Thursday.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-Thursday.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "mouth": {
   "ipa": "maʊθ",
@@ -1723,7 +1734,19 @@
    "* {{IPA|en|/muːθ/|a=Northumbria,conservatively}}",
    "* {{audio|en|En-uk-mouth.ogg|a=UK}}",
    "* {{audio|en|en-us-mouth.ogg|a=US}}"
-  ]
+  ],
+  "tried": {
+   "en-us-mouth.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/703ebbde5f8e.mp3",
+   "source": "en-us-mouth.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-mouth.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "very": {
   "ipa": "ˈvɛɹi",
@@ -1738,7 +1761,19 @@
    "* {{IPA|en|/ˈvɛəɹi/|a=US,Mary-merry}}",
    "** {{audio|en|en-us-very.ogg|a=US,Mary-merry}}",
    "* {{IPA|en|/ˈveɹi/|a=AU,NZ}}"
-  ]
+  ],
+  "tried": {
+   "en-us-very.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/c2683123ef01.mp3",
+   "source": "en-us-very.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-very.ogg",
+   "artist": "Dvortygirl",
+   "license": "Public domain",
+   "score": 100
+  },
+  "native_done": true
  },
  "vote": {
   "ipa": "voʊt",
@@ -1752,7 +1787,19 @@
    "** {{audio|en|en-us-vote.ogg|a=GA}}",
    "* {{IPA|en|/vəʉt/|a=AU}}",
    "* {{IPA|en|/(ʋ)oːʈ/|a=India}}"
-  ]
+  ],
+  "tried": {
+   "en-us-vote.ogg": "ok: 99"
+  },
+  "native": {
+   "file": "native/9d4e38aeb23e.mp3",
+   "source": "en-us-vote.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-vote.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "voice": {
   "ipa": "vɔɪs",
@@ -1764,7 +1811,19 @@
    "* {{IPA|en|a=RP,GA|/vɔɪs/}}",
    "** {{audio|en|en-us-voice.ogg|a=US}}",
    "* {{IPA|en|a=Indic|/vɔjs/|/vɑjs/<a:father-bother>}}"
-  ]
+  ],
+  "tried": {
+   "en-us-voice.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/fb00d4e73b8d.mp3",
+   "source": "en-us-voice.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-voice.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "never": {
   "ipa": "ˈnɛv.ɚ",
@@ -1777,7 +1836,19 @@
    "** {{audio|en|En-uk-never.ogg|a=UK}}",
    "* {{IPA|en|/ˈnɛv.ɚ/|a=GA,CA}}",
    "** {{audio|en|en-us-never.ogg|a=US}}"
-  ]
+  ],
+  "tried": {
+   "en-us-never.ogg": "ok: 98"
+  },
+  "native": {
+   "file": "native/24cd956c689a.mp3",
+   "source": "en-us-never.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-never.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 98
+  },
+  "native_done": true
  },
  "believe": {
   "ipa": "bɪˈliv",
@@ -1790,7 +1861,8 @@
    "* {{IPA|en|/bɪˈliv/|/bi-/|/bə-/|a=GA}}",
    "** {{audio|en|En-us-believe.ogg|a=GA}}",
    "** {{audio|en|en-us-believe in.ogg|a=Mid-Atlantic US|text=believe in}}"
-  ]
+  ],
+  "tried": {}
  },
  "nervous": {
   "ipa": "ˈnɝvəs",
