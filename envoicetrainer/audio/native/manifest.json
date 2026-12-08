@@ -1144,6 +1144,72 @@
     "license": "CC BY-SA 3.0",
     "score": 98
    }
+  },
+  "castle": {
+   "word": "castle",
+   "us": {
+    "file": "native/5ab99def0ab2.mp3",
+    "source": "En-us-castle.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-castle.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 99
+   }
+  },
+  "walk": {
+   "word": "walk",
+   "us": {
+    "file": "native/808ed5948ea0.mp3",
+    "source": "en-us-walk.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-walk.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 99
+   }
+  },
+  "subtle": {
+   "word": "subtle",
+   "us": {
+    "file": "native/7ec55b0342e5.mp3",
+    "source": "En-us-subtle.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-subtle.ogg",
+    "artist": "Dvortygirl",
+    "license": "Public domain",
+    "score": 98
+   }
+  },
+  "foreign": {
+   "word": "foreign",
+   "us": {
+    "file": "native/32bc37806118.mp3",
+    "source": "En-us-foreign.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-foreign.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 99
+   }
+  },
+  "Wednesday": {
+   "word": "Wednesday",
+   "us": {
+    "file": "native/e12a83d37342.mp3",
+    "source": "en-us-Wednesday.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-Wednesday.ogg",
+    "artist": "No machine-readable author provided. Dvortygirl assumed (based on copyright claims).",
+    "license": "CC BY-SA 3.0",
+    "score": 99
+   }
+  },
+  "photograph": {
+   "word": "photograph",
+   "us": {
+    "file": "native/9e11c811f765.mp3",
+    "source": "en-us-photograph.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-photograph.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   }
  }
 }

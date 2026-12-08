@@ -2830,7 +2830,18 @@
    "** {{audio|en|En-us-castle.ogg|a=US}}",
    "* {{audio|en|En-au-castle.ogg|a=AU}}"
   ],
-  "tried": {}
+  "tried": {
+   "En-us-castle.ogg": "ok: 99"
+  },
+  "native": {
+   "file": "native/5ab99def0ab2.mp3",
+   "source": "En-us-castle.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-castle.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "walk": {
   "ipa": "wɔk",
@@ -2845,7 +2856,19 @@
    "** {{IPA|en|/waːk/|a=Northumbria}}",
    "**  {{IPA|en|/wɔk/|a=Scotland}}",
    "** {{enPR|wôk|a=non-cot-caught}}, {{IPA|en|/wɔk/}}"
-  ]
+  ],
+  "tried": {
+   "en-us-walk.ogg": "ok: 99"
+  },
+  "native": {
+   "file": "native/808ed5948ea0.mp3",
+   "source": "en-us-walk.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-walk.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "subtle": {
   "ipa": "ˈsʌtəl",
@@ -2857,7 +2880,19 @@
    "* {{enPR|sŭt'l|a=RP}}, {{IPA|en|/ˈsʌtl̩/}}",
    "* {{IPA|en|/ˈsʌtəl/|[ˈsʌɾɫ̩]|a=GA}}",
    "* {{audio|en|En-us-subtle.ogg|a=GA|IPA=[ˈsʌɾɫ̩]}}{{audio|en|LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-subtle.wav|-}}"
-  ]
+  ],
+  "tried": {
+   "En-us-subtle.ogg": "ok: 98"
+  },
+  "native": {
+   "file": "native/7ec55b0342e5.mp3",
+   "source": "En-us-subtle.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-subtle.ogg",
+   "artist": "Dvortygirl",
+   "license": "Public domain",
+   "score": 98
+  },
+  "native_done": true
  },
  "foreign": {
   "ipa": "ˈfɔɹɪn",
@@ -2872,7 +2907,19 @@
    "** {{audio|en|En-us-foreign.ogg|a=US}}",
    "* {{IPA|en|/ˈfɑɹɪn/|a=NYC,Baltimore,Philadelphia}}",
    "** {{audio|en|LL-Q1860 (eng)-Byrhtnoð-foreign.wav|a=Baltimore}}"
-  ]
+  ],
+  "tried": {
+   "En-us-foreign.ogg": "ok: 99"
+  },
+  "native": {
+   "file": "native/32bc37806118.mp3",
+   "source": "En-us-foreign.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-foreign.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "Wednesday": {
   "ipa": "ˈwɛnz.deɪ",
@@ -2888,7 +2935,19 @@
    "** {{IPA|en|/ˈwɛ(ʔə)nzde/|a=Scotland}}",
    "* {{IPA|en|/ˈwɛnz.deɪ/|/-di/|a=GA}}",
    "** {{audio|en|en-us-Wednesday.ogg|a=US}}"
-  ]
+  ],
+  "tried": {
+   "en-us-Wednesday.ogg": "ok: 99"
+  },
+  "native": {
+   "file": "native/e12a83d37342.mp3",
+   "source": "en-us-Wednesday.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-Wednesday.ogg",
+   "artist": "No machine-readable author provided. Dvortygirl assumed (based on copyright claims).",
+   "license": "CC BY-SA 3.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "photograph": {
   "ipa": "ˈfoʊ.təˌɡɹæf",
@@ -2900,7 +2959,19 @@
    "* {{IPA|en|/ˈfəʊ.təˌɡɹɑːf/|[ˈfəʊ̯.tʰə̥ˌɡɹ̠ɑːf]|a=RP}}",
    "* {{IPA|en|/ˈfoʊ.təˌɡɹæf/|[ˈfoʊ̯.ɾəˌɡɹ̠æf]|a=GA}}",
    "* {{audio|en|en-us-photograph.ogg|a=US}}"
-  ]
+  ],
+  "tried": {
+   "en-us-photograph.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/9e11c811f765.mp3",
+   "source": "en-us-photograph.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-photograph.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "photography": {
   "ipa": "fəˈtɑ.ɡɹə.fi",
@@ -2915,7 +2986,8 @@
    "* {{IPA|en|/fəˈtɒɡ.ɹə.fi/|aa=CA,Boston,Maine}}",
    "* {{IPA|en|/fəˈtɔɡ.ɹə.fi/|aa=AU}}",
    "* {{IPA|en|[fəˈtɔ̟ɡ.ɹə.fi]|aa=NZ}}"
-  ]
+  ],
+  "tried": {}
  },
  "photographer": {
   "ipa": "fəˈtɑ.ɡɹə.fɚ",

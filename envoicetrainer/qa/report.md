@@ -1,6 +1,6 @@
 # EnVoice Trainer card data
 
-157 cards. IPA for 157. 104 have a native US recording, 20 have none (Azure only), 33 still pending.
+157 cards. IPA for 157. 110 have a native US recording, 20 have none (Azure only), 27 still pending.
 
 | Card | IPA | Native |
 |---|---|---|
@@ -118,12 +118,12 @@
 | knife | ˈnaɪ̯f | 100 |
 | know | noʊ | 95 |
 | listen | ˈlɪsən | 98 |
-| castle | ˈkæsəl | pending |
-| walk | wɔk | pending |
-| subtle | ˈsʌtəl | pending |
-| foreign | ˈfɔɹɪn | pending |
-| Wednesday | ˈwɛnz.deɪ | pending |
-| photograph | ˈfoʊ.təˌɡɹæf | pending |
+| castle | ˈkæsəl | 99 |
+| walk | wɔk | 99 |
+| subtle | ˈsʌtəl | 98 |
+| foreign | ˈfɔɹɪn | 99 |
+| Wednesday | ˈwɛnz.deɪ | 99 |
+| photograph | ˈfoʊ.təˌɡɹæf | 100 |
 | photography | fəˈtɑ.ɡɹə.fi | pending |
 | photographer | fəˈtɑ.ɡɹə.fɚ | none on Wiktionary |
 | a record | ə ˈɹɛkɚd | none on Wiktionary |
