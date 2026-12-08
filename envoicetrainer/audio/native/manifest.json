@@ -66,6 +66,72 @@
     "license": "CC BY-SA 3.0",
     "score": 100
    }
+  },
+  "feel": {
+   "word": "feel",
+   "us": {
+    "file": "native/4cc1cbd2af41.mp3",
+    "source": "en-us-feel.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-feel.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "beach": {
+   "word": "beach",
+   "us": {
+    "file": "native/e943c67b3c4b.mp3",
+    "source": "en-us-beach.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-beach.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "sheet": {
+   "word": "sheet",
+   "us": {
+    "file": "native/8984172ab9dd.mp3",
+    "source": "En-us-sheet.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-sheet.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 97
+   }
+  },
+  "busy": {
+   "word": "busy",
+   "us": {
+    "file": "native/a263bbe920e1.mp3",
+    "source": "en-us-busy.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-busy.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "cat": {
+   "word": "cat",
+   "us": {
+    "file": "native/642c0f6cbe16.mp3",
+    "source": "En-us-cat.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-cat.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "cut": {
+   "word": "cut",
+   "us": {
+    "file": "native/52a2bfe8925d.mp3",
+    "source": "En-us-cut.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-cut.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
   }
  }
 }

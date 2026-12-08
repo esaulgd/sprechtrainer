@@ -172,7 +172,18 @@
    "** {{audio|en|LL-Q1860 (eng)-Vealhurl-feel.wav|a=Southern England}}",
    "** {{audio|en|en-us-feel.ogg|a=US}}"
   ],
-  "tried": {}
+  "tried": {
+   "en-us-feel.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/4cc1cbd2af41.mp3",
+   "source": "en-us-feel.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-feel.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "beach": {
   "ipa": "biːt͡ʃ",
@@ -185,7 +196,18 @@
    "** {{audio|en|En-uk-beach.ogg|a=UK}}",
    "** {{audio|en|en-us-beach.ogg|a=US}}"
   ],
-  "tried": {}
+  "tried": {
+   "en-us-beach.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/e943c67b3c4b.mp3",
+   "source": "en-us-beach.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-beach.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "sheet": {
   "ipa": "ʃit",
@@ -199,7 +221,18 @@
    "* {{IPA|en|/ʃit/|a=US}}",
    "** {{audio|en|En-us-sheet.ogg|a=US}}"
   ],
-  "tried": {}
+  "tried": {
+   "En-us-sheet.ogg": "ok: 97"
+  },
+  "native": {
+   "file": "native/8984172ab9dd.mp3",
+   "source": "En-us-sheet.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-sheet.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 97
+  },
+  "native_done": true
  },
  "busy": {
   "ipa": "ˈbɪz.i",
@@ -213,7 +246,18 @@
    "* {{audio|en|En-uk-busy.ogg|a=UK}}",
    "* {{audio|en|LL-Q1860 (eng)-Vealhurl-busy.wav|a=Southern England}}"
   ],
-  "tried": {}
+  "tried": {
+   "en-us-busy.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/a263bbe920e1.mp3",
+   "source": "en-us-busy.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-busy.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "women": {
   "ipa": "ˈwɪmɪn",
@@ -243,7 +287,18 @@
    "* {{audio|en|En-uk-a cat.ogg|a=RP|text=a cat}}",
    "* {{audio|en|En-us-cat.ogg|a=GA}}"
   ],
-  "tried": {}
+  "tried": {
+   "En-us-cat.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/642c0f6cbe16.mp3",
+   "source": "En-us-cat.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-cat.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "cut": {
   "ipa": "kʌt",
@@ -259,7 +314,18 @@
    "* {{audio|en|En-us-cut.ogg|a=US}}",
    "* {{audio|en|En-au-cut.ogg|a=AU}}"
   ],
-  "tried": {}
+  "tried": {
+   "En-us-cut.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/52a2bfe8925d.mp3",
+   "source": "En-us-cut.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-cut.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "hot": {
   "ipa": "hɑt",
