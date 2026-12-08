@@ -112,7 +112,9 @@ section.view{padding:6px 0 40px}
 .recstatus{font-size:14px;color:var(--muted);margin-top:8px;min-height:21px;text-align:center;font-variant-numeric:tabular-nums}
 .recstatus.err{color:var(--warn);font-weight:600}
 
-.plays{display:grid;grid-template-columns:1fr 2fr;gap:8px;margin-top:14px}
+.plays{display:grid;grid-template-columns:1fr 2fr;gap:8px;margin-top:14px;align-items:stretch}
+.plays .sources{margin:0;flex-wrap:nowrap}
+.plays .sources .src{flex:1;justify-content:center;border-radius:12px;white-space:nowrap;padding:6px 8px}
 .sources{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;justify-content:center}
 .src{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 12px;font-size:14px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:5px;color:var(--ink)}
 .src svg{width:12px;height:12px}
@@ -128,7 +130,6 @@ section.view{padding:6px 0 40px}
 .pbtn{border:1px solid var(--line);background:var(--bg);border-radius:12px;padding:10px 6px;font-weight:700;font-size:15px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:6px}
 .pbtn svg{width:16px;height:16px;flex-shrink:0}
 .pbtn:disabled{opacity:.4;cursor:default}
-.pbtn.compare{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .pbtn.playing{outline:3px solid var(--accent);outline-offset:1px}
 .listenfirst{display:block;margin:10px auto 0;border:0;background:none;color:var(--muted);font-size:13px;text-decoration:underline;cursor:pointer}
 
@@ -277,10 +278,8 @@ input[type=checkbox]{width:20px;height:20px;accent-color:var(--accent)}
       <div class="plays">
         <button type="button" class="pbtn" id="play-me" disabled>
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Me</button>
-        <button type="button" class="pbtn compare" id="play-compare" disabled>
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 7h10v3l4-4-4-4v3H5v6h2V7zm10 10H7v-3l-4 4 4 4v-3h12v-6h-2v4z"/></svg><span id="cmp-label">Compare</span></button>
+        <div class="sources" id="sources" aria-label="Model recordings"></div>
       </div>
-      <div class="sources" id="sources" aria-label="Model recordings"></div>
       <button type="button" class="listenfirst" id="listen-first">Can't speak right now? Listen to the model first</button>
 
       <div class="score" id="score" hidden aria-live="polite"></div>
@@ -345,10 +344,6 @@ input[type=checkbox]{width:20px;height:20px;accent-color:var(--accent)}
         </select>
       </div>
       <div class="setrow">
-        <label for="autoplay">Auto-compare after recording<small>Plays your recording, then the model</small></label>
-        <input type="checkbox" id="autoplay">
-      </div>
-      <div class="setrow">
         <label for="trim">Trim silence<small>Cuts the quiet part before and after you speak</small></label>
         <input type="checkbox" id="trim">
       </div>
@@ -358,10 +353,6 @@ input[type=checkbox]{width:20px;height:20px;accent-color:var(--accent)}
           <button type="button" id="spd-normal" aria-pressed="true">Normal</button>
           <button type="button" id="spd-slow" aria-pressed="false">Slow</button>
         </div>
-      </div>
-      <div class="setrow">
-        <label>Phone voice<small id="voice-name">Looking for a voice…</small></label>
-        <button type="button" class="btn ghost" id="voice-test" style="padding:6px 14px;font-size:14px">Test</button>
       </div>
     </div>
 
@@ -394,7 +385,7 @@ input[type=checkbox]{width:20px;height:20px;accent-color:var(--accent)}
 
     <div class="panel">
       <h2>Keyboard shortcuts</h2>
-      <p class="status" style="margin:0">R record · M play me · O play the native or Azure model · C compare · 1–5 rate · Enter next</p>
+      <p class="status" style="margin:0">R record · M play me · O play the US speaker (or Azure) · 1–5 rate · Enter next</p>
     </div>
 
     <p class="foot">
@@ -411,7 +402,7 @@ input[type=checkbox]{width:20px;height:20px;accent-color:var(--accent)}
    The word is the card's id: fixing a typo resets that card.
    (Inside the app a card is { id, group, de: the word, en: the note }: the field names come from Sprechtrainer.)
    tools/build_cards.py reads this list to fetch the IPA and the recordings. */
-const APP_VERSION = "0.1";
+const APP_VERSION = "0.2";
 
 const VOCAB_RAW = `Vowels: ee vs i|ship|Short, relaxed i, a little toward e. Not "sheep".
 Vowels: ee vs i|sheep|Long, tense ee: smile and hold it.
@@ -986,9 +977,8 @@ function preloadModel(text){
   if (n.us) prefetchAudio("audio/" + n.us.file);
 }
 function playModelFile(file){ return playFileOn(modelEl, "audio/" + file); }
-function speakModel(text){
-  if (modelFiles[text]) return playModelFile(modelFiles[text]);
-  return speakDevice(text);
+function speakModel(text){   // recorded Azure voice only; the phone's voice is never used
+  return modelFiles[text] ? playModelFile(modelFiles[text]) : Promise.resolve();
 }
 /* The phone's own English voice (Web Speech API), used for comparison and as a fallback. */
 function speakDevice(text){
@@ -1054,7 +1044,6 @@ async function startRecording(){
       if (silent) setRecStatus(`${take}That sounded silent. Check your mic, or tap to try again.`, true);
       else setRecStatus(`${take}${trimmed ? "Silence trimmed. " : ""}Tap the mic to try again.`);
       unlockPlays();
-      if (store.settings.autoplay) runSeq(["me", autoSource(cur.card)]);
       if (scoringOn() && pcm && !silent) scoreTake(pcm, sr, forCard);
     });
   };
@@ -1250,24 +1239,22 @@ function playMe(){
 }
 const wait = ms => new Promise(r => setTimeout(r, ms));
 /* ---- Model sources: native US speaker (Wiktionary), Azure, Phone ---- */
-const SOURCE_LABEL = { us: "US speaker", azure: "Azure", phone: "Phone" };
+const SOURCE_LABEL = { us: "US speaker", azure: "Azure" };   // only recordings: no phone voice
 function sourcesFor(card){
   const n = nativeCards[card.de] || {}, list = [];
   for (const id of ["us"]) if (n[id]) list.push(id);
   if (modelFiles[card.de]) list.push("azure");
-  if (synth) list.push("phone");
   return list;
 }
 /* What plays by itself after a recording: the native US speaker; Azure only if there is no native one. */
 function autoSource(card){
   const n = nativeCards[card.de] || {};
-  return ["us"].find(id => n[id]) || (modelFiles[card.de] ? "azure" : "phone");
+  return ["us"].find(id => n[id]) || "azure";
 }
 function playSource(id, card){
   const n = nativeCards[card.de] || {};
   if (n[id]) return playFileOn(nativeEl, "audio/" + n[id].file);
-  if (id === "azure") return speakModel(card.de);
-  return speakDevice(card.de);
+  return speakModel(card.de);
 }
 function playFileOn(el, url){
   prefetchAudio(url);                       // for next time, if it wasn't downloaded yet
@@ -1295,7 +1282,7 @@ function renderSources(){
     const n = (nativeCards[cur.card.de] || {})[id];
     b.innerHTML = `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>${SOURCE_LABEL[id]}` +
                   (n && nativeCards[cur.card.de].word !== cur.card.de ? ` <small>${nativeCards[cur.card.de].word}</small>` : "");
-    b.title = n ? `Native speaker (${n.artist}, ${n.license}), word only` : id === "azure" ? "Azure neural voice" : "Your phone's built-in voice";
+    b.title = n ? `Native speaker (${n.artist}, ${n.license}), word only` : "Azure neural voice";
     if (id === "azure" && azureWeak[cur.card.de] && autoSource(cur.card) !== "azure"){
       b.innerHTML += ` <small style="color:var(--warn)">doubtful</small>`;
       b.title = "Azure's voice scored low on this card, while the native speaker scored high: trust the native recording";
@@ -1308,7 +1295,6 @@ function renderSources(){
 function markLast(){
   const last = cur && (cur.last || autoSource(cur.card));
   document.querySelectorAll("#sources .src").forEach(b => b.classList.toggle("last", b.dataset.src === last));
-  document.getElementById("cmp-label").textContent = cur ? `Compare with ${SOURCE_LABEL[last]}` : "Compare";
 }
 async function runSeq(steps){
   stopPlayback();
@@ -1326,10 +1312,6 @@ async function runSeq(steps){
   }
 }
 /* Compare: the sample heard last (or the one that plays by default), then me, then that sample again. */
-function compareSteps(){
-  const src = cur.last || autoSource(cur.card);
-  return [src, "me", src];
-}
 
 /* ==================== SESSION ==================== */
 let today = dayNum(Date.now());
@@ -1383,7 +1365,7 @@ function showNext(){
   document.getElementById("meaning").textContent = "";
   recBtn.setAttribute("aria-label", "Record your pronunciation");
   setRecStatus("Read it aloud, then tap to record");
-  [playMeBtn, playCompareBtn].forEach(b => b.disabled = true);
+  playMeBtn.disabled = true;
   renderSources();
   document.getElementById("listen-first").hidden = false;
   rateBtns.forEach(b => b.setAttribute("aria-pressed", "false"));
@@ -1468,7 +1450,6 @@ function unlockPlays(){
   revealArticle();
   document.querySelectorAll("#sources .src").forEach(b => b.disabled = false);
   playMeBtn.disabled = !myAudio;
-  playCompareBtn.disabled = !myAudio;
   document.getElementById("listen-first").hidden = true;
 }
 const RUBRIC = {
@@ -1651,7 +1632,6 @@ function renderWords(){
 /* ==================== SETTINGS ==================== */
 function applySettings(){
   document.getElementById("new-per-day").value = String(store.settings.newPerDay);
-  document.getElementById("autoplay").checked = !!store.settings.autoplay;
   document.getElementById("trim").checked = !!store.settings.trim;
   document.getElementById("score-on").checked = !!store.settings.score;
   document.getElementById("score-url").value = store.settings.scoreUrl || "";
@@ -1663,7 +1643,6 @@ function applySettings(){
 /* ==================== WIRING ==================== */
 const recBtn = document.getElementById("rec");
 const playMeBtn = document.getElementById("play-me");
-const playCompareBtn = document.getElementById("play-compare");
 const nextBtn = document.getElementById("next");
 const rateBtns = [...document.querySelectorAll(".rate")];
 function setRecStatus(t, err){
@@ -1673,7 +1652,6 @@ function setRecStatus(t, err){
 
 recBtn.onclick = () => { if (mediaRec && mediaRec.state === "recording") stopRecording(); else startRecording(); };
 playMeBtn.onclick = () => runSeq(["me"]);
-playCompareBtn.onclick = () => runSeq(compareSteps());
 document.getElementById("listen-first").onclick = () => { unlockPlays(); runSeq([autoSource(cur.card)]); };
 rateBtns.forEach(b => b.onclick = () => rate(+b.dataset.r));
 nextBtn.onclick = commit;
@@ -1686,7 +1664,6 @@ document.getElementById("new-per-day").onchange = e => {
   store.settings.newPerDay = +e.target.value; save();
   if (cur && cur.rating === 0 && !cur.recorded) startSession();
 };
-document.getElementById("autoplay").onchange = e => { store.settings.autoplay = e.target.checked; save(); };
 document.getElementById("trim").onchange = e => { store.settings.trim = e.target.checked; save(); };
 document.getElementById("score-on").onchange = e => { store.settings.score = e.target.checked; save(); };
 document.getElementById("score-url").onchange = e => { store.settings.scoreUrl = e.target.value.trim(); save(); };
@@ -1711,7 +1688,6 @@ document.getElementById("score-test").onclick = async () => {
 };
 document.getElementById("spd-normal").onclick = () => { store.settings.slow = false; save(); applySettings(); };
 document.getElementById("spd-slow").onclick = () => { store.settings.slow = true; save(); applySettings(); };
-document.getElementById("voice-test").onclick = () => speakModel("Wie geht's?");
 const resetBtn = document.getElementById("reset");
 let resetArmed = false;
 resetBtn.onclick = () => {
@@ -1733,7 +1709,6 @@ document.addEventListener("keydown", e => {
   if (k === "r"){ e.preventDefault(); recBtn.click(); }
   else if (k === "m" && !playMeBtn.disabled) playMeBtn.click();
   else if (k === "o" && document.querySelector("#sources .src:not(:disabled)")) runSeq([cur.last || autoSource(cur.card)]);
-  else if (k === "c" && !playCompareBtn.disabled) playCompareBtn.click();
   else if (/^[1-5]$/.test(k)) rate(+k);
   else if (k === "enter" && !nextBtn.disabled && e.target === document.body){ e.preventDefault(); commit(); }
 });
