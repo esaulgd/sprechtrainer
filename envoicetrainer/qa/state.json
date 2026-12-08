@@ -1862,7 +1862,18 @@
    "** {{audio|en|En-us-believe.ogg|a=GA}}",
    "** {{audio|en|en-us-believe in.ogg|a=Mid-Atlantic US|text=believe in}}"
   ],
-  "tried": {}
+  "tried": {
+   "En-us-believe.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/66965e76d0d4.mp3",
+   "source": "En-us-believe.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-believe.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "nervous": {
   "ipa": "ˈnɝvəs",
@@ -1877,7 +1888,19 @@
    "** {{IPA|en|/ˈnøːvəs/|a=Wales}}",
    "** {{IPA|en|/ˈneːvəs/|a=Scouse,fair-fur}}",
    "** {{IPA|en|/ˈnɛːvəs/|a=Humberside,Teesside,fair-fur}}"
-  ]
+  ],
+  "tried": {
+   "en-us-nervous.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/115faa264ef6.mp3",
+   "source": "en-us-nervous.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-nervous.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "visit": {
   "ipa": "ˈvɪzɪt",
@@ -1888,7 +1911,19 @@
   "pron": [
    "* {{IPA|en|/ˈvɪzɪt/}}",
    "* {{audio|en|en-us-visit.ogg|a=US}}"
-  ]
+  ],
+  "tried": {
+   "en-us-visit.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/51957971cfed.mp3",
+   "source": "en-us-visit.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-visit.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "obvious": {
   "ipa": "ˈɑb.vi.əs",
@@ -1900,7 +1935,19 @@
    "* {{IPA|en|/ˈɑb.vi.əs/|/ˈɑ.vi.əs/|q2=fast speech|a=GenAm}}",
    "* {{IPA|en|/ˈɒ.vɪəs/|/ˈɒb.vɪəs/|/ˈɒv.jəs/|q3=fast speech|a=RP}}",
    "* {{audio|en|en-us-obvious.ogg|a=US}}"
-  ]
+  ],
+  "tried": {
+   "en-us-obvious.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/d5bab977b433.mp3",
+   "source": "en-us-obvious.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-obvious.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "zero": {
   "ipa": "ˈzɪɹoʊ",
@@ -1915,7 +1962,19 @@
    "** {{audio|en|En-us-zero.ogg|a=GA}}",
    "* {{IPA|en|/ˈzɪə.ɹəʉ/|a=AU}}",
    "** {{audio|en|En-au-zero.ogg|a=AU}}"
-  ]
+  ],
+  "tried": {
+   "En-us-zero.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/d1948c8633b3.mp3",
+   "source": "En-us-zero.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-zero.ogg",
+   "artist": "No machine-readable author provided. TheDaveRoss assumed (based on copyright claims).",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "easy": {
   "ipa": "ˈiːzi",
@@ -1929,7 +1988,19 @@
    "** {{audio|en|LL-Q1860 (eng)-Vealhurl-easy.wav|a=Southern England}}",
    "** {{audio|en|En-us-easy.ogg|a=GA}}",
    "** {{IPA|en|/ˈi.ze/|/ˈiː.ze/|a=Scotland,NI}}"
-  ]
+  ],
+  "tried": {
+   "En-us-easy.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/4c01d114b764.mp3",
+   "source": "En-us-easy.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-easy.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "music": {
   "ipa": "ˈmju.zɪk",
@@ -1944,7 +2015,19 @@
    "* {{IPA|en|/ˈmju.zɪk/|a=GA}}",
    "** {{audio|en|En-us-music.ogg|a=GA}}",
    "* {{IPA|en|/ˈmjʉːzɪk/|a=AU}}"
-  ]
+  ],
+  "tried": {
+   "En-us-music.ogg": "ok: 98"
+  },
+  "native": {
+   "file": "native/8e2e6a1c79fa.mp3",
+   "source": "En-us-music.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-music.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 98
+  },
+  "native_done": true
  },
  "president": {
   "ipa": "ˈpɹɛz.ɪ.dənt",
@@ -1958,7 +2041,8 @@
    "** {{audio|en|en-us-president.ogg|a=US}}",
    "* {{IPA|en|/ˈpɹez.ɪ.dənt/|a=AU}}",
    "* {{IPA|en|/ˈpɹe̝z.ɘ.dɘnt/|a=NZ}}"
-  ]
+  ],
+  "tried": {}
  },
  "lose": {
   "ipa": "luz",

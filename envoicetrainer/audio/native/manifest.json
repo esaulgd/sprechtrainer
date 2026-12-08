@@ -737,6 +737,83 @@
     "license": "CC BY-SA 3.0",
     "score": 98
    }
+  },
+  "believe": {
+   "word": "believe",
+   "us": {
+    "file": "native/66965e76d0d4.mp3",
+    "source": "En-us-believe.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-believe.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "nervous": {
+   "word": "nervous",
+   "us": {
+    "file": "native/115faa264ef6.mp3",
+    "source": "en-us-nervous.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-nervous.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "visit": {
+   "word": "visit",
+   "us": {
+    "file": "native/51957971cfed.mp3",
+    "source": "en-us-visit.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-visit.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "obvious": {
+   "word": "obvious",
+   "us": {
+    "file": "native/d5bab977b433.mp3",
+    "source": "en-us-obvious.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-obvious.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "zero": {
+   "word": "zero",
+   "us": {
+    "file": "native/d1948c8633b3.mp3",
+    "source": "En-us-zero.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-zero.ogg",
+    "artist": "No machine-readable author provided. TheDaveRoss assumed (based on copyright claims).",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "easy": {
+   "word": "easy",
+   "us": {
+    "file": "native/4c01d114b764.mp3",
+    "source": "En-us-easy.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-easy.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "music": {
+   "word": "music",
+   "us": {
+    "file": "native/8e2e6a1c79fa.mp3",
+    "source": "En-us-music.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-music.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 98
+   }
   }
  }
 }

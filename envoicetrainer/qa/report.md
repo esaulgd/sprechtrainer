@@ -1,6 +1,6 @@
 # EnVoice Trainer card data
 
-157 cards. IPA for 157. 67 have a native US recording, 20 have none (Azure only), 70 still pending.
+157 cards. IPA for 157. 74 have a native US recording, 20 have none (Azure only), 63 still pending.
 
 | Card | IPA | Native |
 |---|---|---|
@@ -80,13 +80,13 @@
 | vote | voʊt | 99 |
 | voice | vɔɪs | 100 |
 | never | ˈnɛv.ɚ | 98 |
-| believe | bɪˈliv | pending |
-| nervous | ˈnɝvəs | pending |
-| visit | ˈvɪzɪt | pending |
-| obvious | ˈɑb.vi.əs | pending |
-| zero | ˈzɪɹoʊ | pending |
-| easy | ˈiːzi | pending |
-| music | ˈmju.zɪk | pending |
+| believe | bɪˈliv | 100 |
+| nervous | ˈnɝvəs | 100 |
+| visit | ˈvɪzɪt | 100 |
+| obvious | ˈɑb.vi.əs | 100 |
+| zero | ˈzɪɹoʊ | 100 |
+| easy | ˈiːzi | 100 |
+| music | ˈmju.zɪk | 98 |
 | president | ˈpɹɛz.ɪ.dənt | pending |
 | lose | luz | pending |
 | loose | lus | pending |
