@@ -880,6 +880,72 @@
     "license": "CC BY-SA 3.0",
     "score": 100
    }
+  },
+  "behind": {
+   "word": "behind",
+   "us": {
+    "file": "native/5e177a59e2a1.mp3",
+    "source": "en-us-behind.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-behind.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "who": {
+   "word": "who",
+   "us": {
+    "file": "native/d6b3e868e7d3.mp3",
+    "source": "En-us-who.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-who.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "whole": {
+   "word": "whole",
+   "us": {
+    "file": "native/754197f4e021.mp3",
+    "source": "En-us-whole.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-whole.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "hungry": {
+   "word": "hungry",
+   "us": {
+    "file": "native/1018d3b50a19.mp3",
+    "source": "en-us-hungry.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-hungry.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 99
+   }
+  },
+  "hour": {
+   "word": "hour",
+   "us": {
+    "file": "native/b0e35edad807.mp3",
+    "source": "En-us-hour.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-hour.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 98
+   }
+  },
+  "honest": {
+   "word": "honest",
+   "us": {
+    "file": "native/0fcf2826b681.mp3",
+    "source": "En-us-honest.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-honest.ogg",
+    "artist": "Dvortygirl",
+    "license": "Public domain",
+    "score": 100
+   }
   }
  }
 }

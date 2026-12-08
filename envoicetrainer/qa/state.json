@@ -2201,7 +2201,18 @@
    "** {{IPA|en|/ˈbiˌhaɪnd/|/biˈhaɪnd/|/bɪˈhaɪnd/|/bəˈhaɪnd/|a=GA}}",
    "** {{audio|en|en-us-behind.ogg|a=US}}"
   ],
-  "tried": {}
+  "tried": {
+   "en-us-behind.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/5e177a59e2a1.mp3",
+   "source": "en-us-behind.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-behind.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "who": {
   "ipa": "hu",
@@ -2216,7 +2227,19 @@
    "** {{audio|en|En-uk-who.ogg|a=London}}",
    "* {{IPA|en|/hu/|a=GA,CA}}",
    "** {{audio|en|En-us-who.ogg|a=California}}"
-  ]
+  ],
+  "tried": {
+   "En-us-who.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/d6b3e868e7d3.mp3",
+   "source": "En-us-who.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-who.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "whole": {
   "ipa": "hoʊl",
@@ -2230,7 +2253,19 @@
    "* {{IPA|en|/hoʊl/|[hoʊ̯ɫ]|[hoːɫ]|[-ɫ̩]|a=GA,CA}}",
    "* {{audio|en|En-us-whole.ogg|a=GA}}",
    "* {{IPA|en|/hɔːl/|/hwɔːl/|a=Early Modern|q2=rare}}<ref name=\"Dobson\"/>"
-  ]
+  ],
+  "tried": {
+   "En-us-whole.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/754197f4e021.mp3",
+   "source": "En-us-whole.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-whole.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "hungry": {
   "ipa": "ˈhʌŋ.ɡɹi",
@@ -2244,7 +2279,19 @@
    "* {{IPA|en|/ˈhʊŋɡɹi/|a=Northern England}}",
    "* {{IPA|en|/ˈhʌŋɡɾe/|a=Scotland}}",
    "* {{IPA|en|/ˈhʌŋɡɾi/|a=Wales}}"
-  ]
+  ],
+  "tried": {
+   "en-us-hungry.ogg": "ok: 99"
+  },
+  "native": {
+   "file": "native/1018d3b50a19.mp3",
+   "source": "en-us-hungry.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-hungry.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 99
+  },
+  "native_done": true
  },
  "hotel": {
   "ipa": "hoʊˈtɛl",
@@ -2274,7 +2321,19 @@
    "** {{IPA|en|/uːɐ/|a=Northumbrian}}",
    "* {{enPR|owr|a=Canada,US}}, {{IPA|en|/aʊɚ/}}",
    "** {{audio|en|LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-hour.wav|a=GA}}"
-  ]
+  ],
+  "tried": {
+   "En-us-hour.ogg": "ok: 98"
+  },
+  "native": {
+   "file": "native/b0e35edad807.mp3",
+   "source": "En-us-hour.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-hour.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 98
+  },
+  "native_done": true
  },
  "honest": {
   "ipa": "ˈɑ.nɪst",
@@ -2289,7 +2348,19 @@
    "** {{audio|en|En-us-honest.ogg|a=US}}",
    "* {{IPA|en|/ˈɒn.ɪst/|a=CA,dialects of the US}}",
    "* {{IPA|en|/ˈɔn.ɪst/|/ˈɔn.əst/|a=AU}}"
-  ]
+  ],
+  "tried": {
+   "En-us-honest.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/0fcf2826b681.mp3",
+   "source": "En-us-honest.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-honest.ogg",
+   "artist": "Dvortygirl",
+   "license": "Public domain",
+   "score": 100
+  },
+  "native_done": true
  },
  "walked": {
   "ipa": "wɔkt",
@@ -2303,7 +2374,8 @@
    "* {{IPA|en|/wɔkt/|a=GA}}",
    "* {{IPA|en|/wɑkt/|a=cot-caught}}",
    "* {{audio|en|en-us-walked.ogg|a=US}}"
-  ]
+  ],
+  "tried": {}
  },
  "wanted": {
   "ipa": "ˈwɑn.tɪd",

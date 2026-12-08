@@ -1,6 +1,6 @@
 # EnVoice Trainer card data
 
-157 cards. IPA for 157. 80 have a native US recording, 20 have none (Azure only), 57 still pending.
+157 cards. IPA for 157. 86 have a native US recording, 20 have none (Azure only), 51 still pending.
 
 | Card | IPA | Native |
 |---|---|---|
@@ -93,13 +93,13 @@
 | cousin | ˈkʌzn | 89 |
 | is | ɪz | 100 |
 | hold | hoʊld | 100 |
-| behind | ˈbiˌhaɪnd | pending |
-| who | hu | pending |
-| whole | hoʊl | pending |
-| hungry | ˈhʌŋ.ɡɹi | pending |
+| behind | ˈbiˌhaɪnd | 100 |
+| who | hu | 100 |
+| whole | hoʊl | 100 |
+| hungry | ˈhʌŋ.ɡɹi | 99 |
 | hotel | hoʊˈtɛl | none on Wiktionary |
-| hour | aʊɚ | pending |
-| honest | ˈɑ.nɪst | pending |
+| hour | aʊɚ | 98 |
+| honest | ˈɑ.nɪst | 100 |
 | walked | wɔkt | pending |
 | wanted | ˈwɑn.tɪd | pending |
 | called | kɔld | pending |
