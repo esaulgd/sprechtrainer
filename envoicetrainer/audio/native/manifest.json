@@ -1474,6 +1474,39 @@
     "license": "CC BY-SA 3.0",
     "score": 100
    }
+  },
+  "pronunciation": {
+   "word": "pronunciation",
+   "us": {
+    "file": "native/a3e837fe9567.mp3",
+    "source": "En-us-pronunciation.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-pronunciation.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 98
+   }
+  },
+  "queue": {
+   "word": "queue",
+   "us": {
+    "file": "native/254ca1b42df9.mp3",
+    "source": "en-us-queue.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-queue.ogg",
+    "artist": "EncycloPetey",
+    "license": "CC BY-SA 3.0",
+    "score": 98
+   }
+  },
+  "epitome": {
+   "word": "epitome",
+   "us": {
+    "file": "native/c4154852deda.mp3",
+    "source": "En-us-epitome.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-epitome.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 95
+   }
   }
  }
 }

@@ -1,6 +1,6 @@
 # EnVoice Trainer card data
 
-157 cards. IPA for 157. 134 have a native US recording, 20 have none (Azure only), 3 still pending.
+157 cards. IPA for 157. 137 have a native US recording, 20 have none (Azure only), 0 still pending.
 
 | Card | IPA | Native |
 |---|---|---|
@@ -157,7 +157,7 @@
 | hierarchy | ˈhaɪ.ə.ɹɑː.ki | 99 |
 | recipe | ˈɹɛs.ɪ.pi | 99 |
 | February | ˈfɛb.ɹuˌɛɹi | 100 |
-| pronunciation | pɹəˌnʌn.siˈeɪ.ʃən | pending |
-| queue | kju | pending |
+| pronunciation | pɹəˌnʌn.siˈeɪ.ʃən | 98 |
+| queue | kju | 98 |
 | jewelry | ˈd͡ʒuːlɹi | none on Wiktionary |
-| epitome | ɪˈpɪt.ə.mi | pending |
+| epitome | ɪˈpɪt.ə.mi | 95 |

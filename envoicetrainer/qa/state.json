@@ -3713,7 +3713,18 @@
    "* {{enPR|prə-noun'-sē-ā′-shən}} {{IPA|en|/pɹəˌnaʊn.siˈeɪ.ʃən/}} {{q|common but proscribed, corresponding to the misspelling {{m|en|pronounciation}}}}",
    "* {{i|obsolete}} {{enPR|prə-nŭn'-shē-ā′-shən}}, {{IPA|en|/pɹəˌnʌn.ʃiˈeɪ.ʃən/|/pɹəˌnʌn.ʃiˈeɪ.ʃʌn/}}<ref>{{R:Jespersen:1909-1949|I|12.24|343}}</ref>"
   ],
-  "tried": {}
+  "tried": {
+   "En-us-pronunciation.ogg": "ok: 98"
+  },
+  "native": {
+   "file": "native/a3e837fe9567.mp3",
+   "source": "En-us-pronunciation.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-pronunciation.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 98
+  },
+  "native_done": true
  },
  "queue": {
   "ipa": "kju",
@@ -3728,7 +3739,19 @@
    "** {{audio|en|en-us-queue.ogg|a=California}}",
    "* {{IPA|en|/kjʉw/|a=AU!Australia,NZ}}",
    "** {{audio|en|en-au-queue.ogg|a=AU}}"
-  ]
+  ],
+  "tried": {
+   "en-us-queue.ogg": "ok: 98"
+  },
+  "native": {
+   "file": "native/254ca1b42df9.mp3",
+   "source": "en-us-queue.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-queue.ogg",
+   "artist": "EncycloPetey",
+   "license": "CC BY-SA 3.0",
+   "score": 98
+  },
+  "native_done": true
  },
  "jewelry": {
   "ipa": "ˈd͡ʒuːlɹi",
@@ -3752,6 +3775,18 @@
    "** {{audio|en|en-us-epitome-2.ogg|a=US}}",
    "* {{IPA|en|/ɪˈpɪt.ə.mi/|[ɪˈpɪɾ.ə.mi]|/əˈpɪt.ə.mi/|[əˈpɪɾ.ə.mi]|a=AU}}",
    "** {{audio|en|en-au-epitome.ogg|a=Queensland}}"
-  ]
+  ],
+  "tried": {
+   "En-us-epitome.ogg": "ok: 95"
+  },
+  "native": {
+   "file": "native/c4154852deda.mp3",
+   "source": "En-us-epitome.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-epitome.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 95
+  },
+  "native_done": true
  }
 }
