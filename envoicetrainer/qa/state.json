@@ -3199,7 +3199,18 @@
    "*** {{IPA|en|/ˈwa.tə/|a=Yorkshire}}",
    "** {{IPA|en|/ˈwɔ.tɚ/|[ˈwɔ.ɾɚ]|a=non-cot-caught}}"
   ],
-  "tried": {}
+  "tried": {
+   "En-us-water.ogg": "ok: 96"
+  },
+  "native": {
+   "file": "native/b78d456a74b0.mp3",
+   "source": "En-us-water.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-water.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 96
+  },
+  "native_done": true
  },
  "better": {
   "ipa": "ˈbɛɾ.ɚ",
@@ -3214,7 +3225,19 @@
    "** {{IPA|en|[ˈbeɾ.ɐ]|a=NZ}}",
    "** {{IPA|en|[ˈbɛʔ.ə]|a=UK,t-glottalisation}}",
    "** {{IPA|en|[ˈbɛʔ.ɐ]|a=Dublin}}"
-  ]
+  ],
+  "tried": {
+   "en-us-better.ogg": "ok: 97"
+  },
+  "native": {
+   "file": "native/4bc9a48e392c.mp3",
+   "source": "en-us-better.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-better.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 97
+  },
+  "native_done": true
  },
  "little": {
   "ipa": "ˈlɪ.tl̩",
@@ -3230,7 +3253,19 @@
    "** {{audio|en|en-us-little.ogg|a=US|IPA=[ˈɫɪ.ɾɫ̩]}}",
    "* {{IPA|en|[ˈlɪ.ɾɫ̩]|a=AU}}",
    "* {{IPA|en|/ˈlɘ.tl̩/|a=NZ}}"
-  ]
+  ],
+  "tried": {
+   "en-us-little.ogg": "ok: 95"
+  },
+  "native": {
+   "file": "native/91555b21d727.mp3",
+   "source": "en-us-little.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-little.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 95
+  },
+  "native_done": true
  },
  "city": {
   "ipa": "ˈsɪt.i/ [ˈsɪɾ.i",
@@ -3245,7 +3280,19 @@
    "*** {{audio|en|En-uk-city.ogg|a=UK}}",
    "** {{IPA|en|/sɪtɪ/|a=Northern England,Conservative RP}}",
    "** {{IPA|en|/ˈsɪt.i/ [ˈsɪɾ.i]|a=US}}"
-  ]
+  ],
+  "tried": {
+   "en-us-city.ogg": "ok: 93"
+  },
+  "native": {
+   "file": "native/0ed56c8a098f.mp3",
+   "source": "en-us-city.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-city.ogg",
+   "artist": "unknown",
+   "license": "Public domain",
+   "score": 93
+  },
+  "native_done": true
  },
  "party": {
   "ipa": "ˈpɑɹti",
@@ -3260,7 +3307,19 @@
    "** {{audio|en|en-us-party.ogg|a=California}}",
    "** {{audio|en|en-ca-party.ogg|a=Quebec}}",
    "* {{IPA|en|/ˈpɐːti/|[ˈpʰɐːɾi]|a=AU,NZ}}"
-  ]
+  ],
+  "tried": {
+   "en-us-party.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/8b29e856ef25.mp3",
+   "source": "en-us-party.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-party.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "button": {
   "ipa": "ˈbʌt.ən",
@@ -3275,7 +3334,19 @@
    "* {{IPA|en|/ˈbɐt.ən/|[ˈbɐtʰ.ən]|a=AU,NZ,ZA}}",
    "* {{IPA|en|/ˈbʊt.ən/|a=Northern England}}",
    "* {{IPA|en|/ˈbɐt.on/|a=Philippines}}"
-  ]
+  ],
+  "tried": {
+   "En-us-button.ogg": "ok: 98"
+  },
+  "native": {
+   "file": "native/a78bad5568eb.mp3",
+   "source": "En-us-button.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-button.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 98
+  },
+  "native_done": true
  },
  "red": {
   "ipa": "ɹɛd",
@@ -3289,7 +3360,8 @@
    "** {{audio|en|en-us-red.ogg|a=US}}",
    "* {{IPA|en|/ɹed/|a=AU,NZ}}",
    "* {{IPA|en|/ɾɛd/|a=Scotland,Wales}}"
-  ]
+  ],
+  "tried": {}
  },
  "girl": {
   "ipa": "ˈɡɜɹl",

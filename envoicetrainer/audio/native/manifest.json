@@ -1276,6 +1276,72 @@
     "license": "CC BY-SA 3.0",
     "score": 100
    }
+  },
+  "water": {
+   "word": "water",
+   "us": {
+    "file": "native/b78d456a74b0.mp3",
+    "source": "En-us-water.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-water.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 96
+   }
+  },
+  "better": {
+   "word": "better",
+   "us": {
+    "file": "native/4bc9a48e392c.mp3",
+    "source": "en-us-better.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-better.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 97
+   }
+  },
+  "little": {
+   "word": "little",
+   "us": {
+    "file": "native/91555b21d727.mp3",
+    "source": "en-us-little.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-little.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 95
+   }
+  },
+  "city": {
+   "word": "city",
+   "us": {
+    "file": "native/0ed56c8a098f.mp3",
+    "source": "en-us-city.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-city.ogg",
+    "artist": "unknown",
+    "license": "Public domain",
+    "score": 93
+   }
+  },
+  "party": {
+   "word": "party",
+   "us": {
+    "file": "native/8b29e856ef25.mp3",
+    "source": "en-us-party.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-party.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "button": {
+   "word": "button",
+   "us": {
+    "file": "native/a78bad5568eb.mp3",
+    "source": "En-us-button.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-button.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 98
+   }
   }
  }
 }
