@@ -93,19 +93,39 @@ def clean_ipa(s):
     s = s.replace("ɡ", "ɡ").replace("'", "ˈ")
     return re.sub(r"\s+", " ", s).strip()
 
+def labels_of(text):
+    return {x.strip().lower() for x in re.split(r"[,;]", text or "") if x.strip()}
+
+def ipa_items(line):
+    """(IPA, accent labels) for every pronunciation on a line. Wiktionary marks accents with
+    {{a|GA}} before the template, a=GA / a2=GA inside it, or <a:GA> after an item."""
+    line_labs = set(accents(line))
+    for args in template_args(line, "IPA"):
+        named = {k: v for k, v in (a.split("=", 1) for a in args if "=" in a and "<" not in a.split("=", 1)[0])}
+        tmpl_labs = labels_of(named.get("a", "")) | labels_of(named.get("aa", ""))
+        vals = [a for a in args if a and a != "en" and not re.match(r"^[a-z]+\d*=", a)]
+        for i, v in enumerate(vals, 1):
+            inline = labels_of(" ".join(re.findall(r"<(?:a|aa):([^>]*)>", v)))
+            ipa = re.sub(r"<[^>]*>", "", v).strip()
+            if not ipa.startswith(("/", "[")): continue
+            labs = inline | labels_of(named.get(f"a{i}", "")) | tmpl_labs | line_labs
+            yield ipa, labs
+
 def us_ipa(section):
-    """First phonemic IPA on a General American / US line; else on an unlabelled line."""
+    """First phonemic IPA marked General American / US; else the first with no accent mark."""
     unlabelled = None
     for line in section.splitlines():
         if "{{IPA|" not in line: continue
-        labs = accents(line)
-        for args in template_args(line, "IPA"):
-            vals = [a for a in args if a and "=" not in a and a != "en"]
-            phon = [a for a in vals if a.startswith("/")] or [a for a in vals if a.startswith("[")]
-            if not phon: continue
-            if any(l in US_LABELS for l in labs): return clean_ipa(phon[0])
-            if not labs and unlabelled is None: unlabelled = clean_ipa(phon[0])
+        items = list(ipa_items(line))
+        for phonemic in (True, False):
+            for ipa, labs in items:
+                if ipa.startswith("/") != phonemic: continue
+                if labs & US_LABELS: return clean_ipa(ipa)
+                if not labs and unlabelled is None and phonemic: unlabelled = clean_ipa(ipa)
     return unlabelled
+
+def pron_lines(section):
+    return [l.strip()[:220] for l in section.splitlines() if "{{IPA|" in l or "{{audio|" in l][:6]
 
 def us_audio(section, word):
     """Commons file names of US recordings of exactly this word."""
@@ -124,7 +144,7 @@ def us_audio(section, word):
             base = re.sub(r"(?i)^(en-us-|LL-Q1860 \(eng\)-[^-]+-)", "", base)
             base = re.sub(r"\d+$", "", base).strip().replace("_", " ")
             if base.casefold() == word.casefold() and f not in files: files.append(f)
-    return files
+    return sorted(files, key=lambda f: 0 if f.lower().startswith("en-us-") else 1)
 
 # ---------- Azure ----------
 def synth(text, key, region):
@@ -262,6 +282,7 @@ def main():
             sec = english_section(pages.get(w))
             state[w]["ipa"] = us_ipa(sec)
             state[w]["cands"] = us_audio(sec, w)
+            state[w]["pron"] = pron_lines(sec)       # raw Wiktionary lines, to check the choice
     print(f"IPA for {sum(1 for w in words if state[w]['ipa'])} of {len(words)} cards", flush=True)
 
     # 2. Azure voice for every card
