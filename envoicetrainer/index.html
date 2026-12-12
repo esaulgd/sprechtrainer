@@ -227,6 +227,39 @@ input[type=checkbox]{width:20px;height:20px;accent-color:var(--accent)}
 @media (prefers-reduced-motion: reduce){
   *{transition:none!important;animation:none!important}
 }
+/* v0.4: compact study card, so a card fits one phone screen */
+.titlebar{padding-top:8px}
+nav.tabs{margin-top:2px}
+nav.tabs button{padding:6px 4px 8px}
+section.view{padding-top:2px}
+.card{padding:10px 14px 12px;margin-top:6px}
+.prompt{margin:4px 0 0}
+.ipa{margin:0;font-size:28px;line-height:1.25}
+.phtip{margin:2px 0 0}
+.meaning{margin:2px 0 0;min-height:22px;font-size:15px;line-height:1.35}
+.recrow{display:grid;grid-template-columns:64px 1fr;align-items:center;gap:12px;margin-top:8px}
+.rec{width:64px;height:64px}
+.rec svg{width:28px;height:28px}
+.recstatus{margin:0;text-align:left;min-height:0}
+.plays{margin-top:8px}
+.pbtn,.plays .sources .src{min-height:42px}
+.listenfirst{margin-top:6px}
+.score{margin-top:8px;padding:8px 12px}
+.shead{gap:10px;align-items:flex-start}
+.sbody{flex:1;min-width:0}
+.sbig{font-size:22px;min-width:48px;height:48px}
+.sstats{gap:2px 10px;font-size:12px;line-height:1.3}
+.sstats b{font-size:14px;margin-right:3px}
+.score .words{margin-top:4px;gap:4px}
+.wchip{padding:2px 8px;font-size:15px}
+.soundtips{margin-top:6px}
+.soundtips li{margin:1px 0}
+.rubric{margin:10px 0 6px;font-size:14px;line-height:1.35;min-height:19px;font-weight:600}
+.nsched{font-weight:600;font-size:14px;opacity:.75}
+#view-study{padding-bottom:8px}
+.rate{padding:6px 2px 5px}
+.rate b{font-size:20px}
+.next{margin-top:8px;padding:10px}
 #notice{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translateX(-50%);
   max-width:min(92vw,420px);background:var(--accent);color:#fff;padding:10px 16px;border-radius:12px;
   font-weight:600;text-align:center;box-shadow:0 4px 16px rgba(0,0,0,.25);z-index:50}
@@ -270,7 +303,7 @@ input[type=checkbox]{width:20px;height:20px;accent-color:var(--accent)}
       <p class="prompt" id="prompt" lang="en"></p>
       <p class="ipa" id="ipa" hidden></p>
       <p class="phtip" id="phtip" hidden></p>
-      <p class="meaning" id="meaning" style="margin-top:6px"></p>
+      <p class="meaning" id="meaning"></p>
             <div class="recrow">
         <button type="button" class="rec" id="rec" aria-label="Record your pronunciation">
           <svg class="mic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-3.08A7 7 0 0 0 19 11h-2z"/></svg>
@@ -288,7 +321,7 @@ input[type=checkbox]{width:20px;height:20px;accent-color:var(--accent)}
 
       <div class="score" id="score" hidden aria-live="polite"></div>
 
-      <p class="ratehead">How close was your pronunciation?</p>
+      <p class="rubric" id="rubric">How close was your pronunciation?</p>
       <div class="rates" id="rates">
         <button type="button" class="rate" data-r="1" aria-pressed="false"><b>1</b><span>Couldn't</span></button>
         <button type="button" class="rate" data-r="2" aria-pressed="false"><b>2</b><span>Poor</span></button>
@@ -296,7 +329,6 @@ input[type=checkbox]{width:20px;height:20px;accent-color:var(--accent)}
         <button type="button" class="rate" data-r="4" aria-pressed="false"><b>4</b><span>Good</span></button>
         <button type="button" class="rate" data-r="5" aria-pressed="false"><b>5</b><span>Native</span></button>
       </div>
-      <p class="rubric" id="rubric"></p>
 
       <div class="after" id="after" hidden>
         <ul class="hints" id="hints"></ul>
@@ -346,6 +378,10 @@ input[type=checkbox]{width:20px;height:20px;accent-color:var(--accent)}
         <select id="new-per-day">
           <option value="5">5</option><option value="10">10</option><option value="15">15</option><option value="20">20</option><option value="30">30</option>
         </select>
+      </div>
+      <div class="setrow">
+        <label for="autoplay">Auto-compare after recording<small>Plays your recording, then the US speaker (or Azure)</small></label>
+        <input type="checkbox" id="autoplay">
       </div>
       <div class="setrow">
         <label for="trim">Trim silence<small>Cuts the quiet part before and after you speak</small></label>
@@ -406,7 +442,7 @@ input[type=checkbox]{width:20px;height:20px;accent-color:var(--accent)}
    The word is the card's id: fixing a typo resets that card.
    (Inside the app a card is { id, group, de: the word, en: the note }: the field names come from Sprechtrainer.)
    tools/build_cards.py reads this list to fetch the IPA and the recordings. */
-const APP_VERSION = "0.3";
+const APP_VERSION = "0.4";
 
 const VOCAB_RAW = `Vowels: ee vs i|ship|Short, relaxed i, a little toward e. Not "sheep".
 Vowels: ee vs i|sheep|Long, tense ee: smile and hold it.
@@ -1046,8 +1082,9 @@ async function startRecording(){
       cur.recorded = (cur.recorded || 0) + 1;
       const take = cur.recorded > 1 ? `Take ${cur.recorded}. ` : "";
       if (silent) setRecStatus(`${take}That sounded silent. Check your mic, or tap to try again.`, true);
-      else setRecStatus(`${take}${trimmed ? "Silence trimmed. " : ""}Tap the mic to try again.`);
+      else setRecStatus(`${take}Tap the mic to try again.`);
       unlockPlays();
+      if (store.settings.autoplay && !silent) runSeq(["me", autoSource(cur.card)]);
       if (scoringOn() && pcm && !silent) scoreTake(pcm, sr, forCard);
     });
   };
@@ -1181,13 +1218,14 @@ function renderScore(r){
   const stat = (l, v) => v === null ? "" : `<span><b>${v}</b>${l}</span>`;
   panel.innerHTML = `
     <div class="shead">
-      <span class="sbig ${scoreClass(r.overall)}">${r.overall ?? "–"}</span>
-      <span class="sstats">${stat("accuracy", r.accuracy)}${stat("fluency", r.fluency)}${stat("complete", r.completeness)}</span>
+      <span class="sbig ${scoreClass(r.overall)}" title="Overall score. The dot above a rating button is the suggested rating; your rating decides.">${r.overall ?? "–"}</span>
+      <div class="sbody">
+        <span class="sstats">${stat("accuracy", r.accuracy)}${stat("fluency", r.fluency)}${stat("complete", r.completeness)}</span>
+        <div class="words" title="Bars = each sound in order">${words}</div>
+      </div>
     </div>
-    <div class="words">${words}</div>
     ${doubtful.length ? `<p class="scorewarn">* Azure's score is doubtful here: even its own model voice only gets ${doubtful.map(w => `${w.word} ${base[normWord(w.word)]}`).join(", ")}. Trust your ear, and treat the suggested rating as too low.</p>` : ""}
-    ${soundTips(r)}
-    <p class="snote">Bars = each sound in order. Suggested rating: <b>${sug || "–"}</b> (marked below). Your rating decides.</p>`;
+    ${soundTips(r)}`;
 }
 /* The weakest sounds, and what Azure heard instead: "In very, [v] sounded like [b]". */
 function soundTips(r){
@@ -1199,7 +1237,7 @@ function soundTips(r){
   if (!tips.length) return "";
   tips.sort((a, b) => a.score - b.score);
   const name = sym => { const i = ipaInfo(sym); return i && i.name !== sym ? ` (${i.name})` : ""; };
-  const items = tips.slice(0, 3).map(t => t.heard && !t.same
+  const items = tips.slice(0, 2).map(t => t.heard && !t.same
     ? `<li>In <b>${t.w}</b>, <span class="ipa-s">[${t.sym}]</span>${name(t.sym)} sounded like <span class="ipa-s">[${t.heard}]</span>${name(t.heard)}.</li>`
     : `<li>In <b>${t.w}</b>, <span class="ipa-s">[${t.sym}]</span>${name(t.sym)} was unclear.</li>`);
   return `<ul class="soundtips">${items.join("")}</ul>`;
@@ -1374,12 +1412,13 @@ function showNext(){
   renderSources();
   document.getElementById("listen-first").hidden = false;
   rateBtns.forEach(b => b.setAttribute("aria-pressed", "false"));
-  document.getElementById("rubric").textContent = "";
+  document.getElementById("rubric").textContent = "How close was your pronunciation?";
   document.getElementById("after").hidden = true;
   scoreSeq++;
   const sp = document.getElementById("score"); sp.hidden = true; sp.innerHTML = "";
   rateBtns.forEach(b => b.classList.remove("suggested"));
   nextBtn.disabled = true;
+  nextBtn.textContent = "Next";
 }
 function revealArticle(){
   const slot = document.getElementById("artslot");
@@ -1475,13 +1514,14 @@ function rate(r){
   if (!cur) return;
   cur.rating = r;
   rateBtns.forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.r === r)));
+  const preview = schedule(store.cards[cur.card.id], r, today, cur.item.failed);
   document.getElementById("rubric").textContent = RUBRIC[r];
+  const iv = preview.again ? 0 : preview.state.iv;
+  nextBtn.innerHTML = `Next <span class="nsched">· this card comes back ${iv <= 0 ? "later today" : fmtInterval(iv)}</span>`;
   document.getElementById("meaning").textContent = cur.card.en;
   const hints = findHints(cur.card.de);
   document.getElementById("hints").innerHTML = hints.map(h => `<li><span>${h}</span></li>`).join("");
-  const preview = schedule(store.cards[cur.card.id], r, today, cur.item.failed);
-  document.getElementById("sched").textContent = `Next time: ${fmtInterval(preview.again ? 0 : preview.state.iv)}`;
-  document.getElementById("after").hidden = false;
+  document.getElementById("after").hidden = !hints.length;
   if (playMeBtn.disabled && !document.querySelector("#sources .src:not(:disabled)")) unlockPlays();
   nextBtn.disabled = false;
 }
@@ -1637,6 +1677,7 @@ function renderWords(){
 /* ==================== SETTINGS ==================== */
 function applySettings(){
   document.getElementById("new-per-day").value = String(store.settings.newPerDay);
+  document.getElementById("autoplay").checked = !!store.settings.autoplay;
   document.getElementById("trim").checked = !!store.settings.trim;
   document.getElementById("score-on").checked = !!store.settings.score;
   document.getElementById("score-url").value = store.settings.scoreUrl || "";
@@ -1669,6 +1710,7 @@ document.getElementById("new-per-day").onchange = e => {
   store.settings.newPerDay = +e.target.value; save();
   if (cur && cur.rating === 0 && !cur.recorded) startSession();
 };
+document.getElementById("autoplay").onchange = e => { store.settings.autoplay = e.target.checked; save(); };
 document.getElementById("trim").onchange = e => { store.settings.trim = e.target.checked; save(); };
 document.getElementById("score-on").onchange = e => { store.settings.score = e.target.checked; save(); };
 document.getElementById("score-url").onchange = e => { store.settings.scoreUrl = e.target.value.trim(); save(); };
