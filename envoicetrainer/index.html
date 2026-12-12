@@ -309,7 +309,7 @@ section.view{padding-top:2px}
           <svg class="mic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-3.08A7 7 0 0 0 19 11h-2z"/></svg>
           <svg class="stop" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>
         </button>
-        <div class="recstatus" id="recstatus" aria-live="polite">Read it aloud, then tap to record</div>
+        <div class="recstatus" id="recstatus" aria-live="polite">Tap the mic and say the word</div>
       </div>
 
       <div class="plays">
@@ -442,7 +442,7 @@ section.view{padding-top:2px}
    The word is the card's id: fixing a typo resets that card.
    (Inside the app a card is { id, group, de: the word, en: the note }: the field names come from Sprechtrainer.)
    tools/build_cards.py reads this list to fetch the IPA and the recordings. */
-const APP_VERSION = "0.4";
+const APP_VERSION = "0.5";
 
 const VOCAB_RAW = `Vowels: ee vs i|ship|Short, relaxed i, a little toward e. Not "sheep".
 Vowels: ee vs i|sheep|Long, tense ee: smile and hold it.
@@ -1407,7 +1407,7 @@ function showNext(){
   p.classList.toggle("long", card.de.length > 18);
   document.getElementById("meaning").textContent = "";
   recBtn.setAttribute("aria-label", "Record your pronunciation");
-  setRecStatus("Read it aloud, then tap to record");
+  setRecStatus("Tap the mic and say the word");
   playMeBtn.disabled = true;
   renderSources();
   document.getElementById("listen-first").hidden = false;
