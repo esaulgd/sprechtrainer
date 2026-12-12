@@ -227,9 +227,13 @@ input[type=checkbox]{width:20px;height:20px;accent-color:var(--accent)}
 @media (prefers-reduced-motion: reduce){
   *{transition:none!important;animation:none!important}
 }
+#notice{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translateX(-50%);
+  max-width:min(92vw,420px);background:var(--accent);color:#fff;padding:10px 16px;border-radius:12px;
+  font-weight:600;text-align:center;box-shadow:0 4px 16px rgba(0,0,0,.25);z-index:50}
 </style>
 </head>
 <body>
+<div id="notice" role="status" hidden></div>
 <header class="top">
   <div class="wrap">
     <div class="titlebar">
@@ -402,7 +406,7 @@ input[type=checkbox]{width:20px;height:20px;accent-color:var(--accent)}
    The word is the card's id: fixing a typo resets that card.
    (Inside the app a card is { id, group, de: the word, en: the note }: the field names come from Sprechtrainer.)
    tools/build_cards.py reads this list to fetch the IPA and the recordings. */
-const APP_VERSION = "0.2";
+const APP_VERSION = "0.3";
 
 const VOCAB_RAW = `Vowels: ee vs i|ship|Short, relaxed i, a little toward e. Not "sheep".
 Vowels: ee vs i|sheep|Long, tense ee: smile and hold it.
@@ -1140,7 +1144,8 @@ async function scoreTake(pcm, sr, forCard){
     const wav = encodeWav(await to16k(pcm, sr), 16000);
     const { status, body } = await callScorer(forCard.card.de, wav);
     if (id !== scoreSeq || cur !== forCard) return;
-    if (status === 401) throw new Error("The scoring passphrase is wrong. Check it in Settings.");
+    if (status === 401) throw new Error(body && body.error === "passphrase expired" ?
+      "The scoring passphrase has expired. Ask for a new setup link." : "The scoring passphrase is wrong. Check it in Settings.");
     if (status !== 200) throw new Error((body && body.error) ? `Scoring failed: ${body.error}.` : `Scoring failed (error ${status}).`);
     result = parseAssessment(body);
   }catch(e){
@@ -1680,7 +1685,8 @@ document.getElementById("score-test").onclick = async () => {
     const quiet = new Float32Array(8000).map(() => (Math.random() - 0.5) * 0.0005);
     const { status, body } = await callScorer("hello", encodeWav(quiet, 16000));
     if (status === 200 && body && body.RecognitionStatus) msg.innerHTML = `<span style="color:var(--good);font-weight:700">Connected.</span> Scoring is ready.`;
-    else if (status === 401) msg.textContent = "The server answered, but the passphrase is wrong.";
+    else if (status === 401) msg.textContent = body && body.error === "passphrase expired" ?
+      "The server answered, but this passphrase has expired." : "The server answered, but the passphrase is wrong.";
     else msg.textContent = `The server answered with error ${status}${body && body.error ? `: ${body.error}` : ""}.`;
   }catch(e){
     msg.textContent = e.name === "AbortError" ? "The server took too long to answer." : "Couldn't reach the server. Check the address.";
@@ -1765,9 +1771,36 @@ async function checkForUpdate(){
 document.getElementById("update-btn").onclick = () => location.reload();
 document.addEventListener("visibilitychange", () => { if (!document.hidden) checkForUpdate(); });
 
+/* ==================== SETUP LINK ====================
+   A link like …/envoicetrainer/?setup=<base64url of {"u": server address, "p": passphrase}>
+   sets up scoring on its own. It is read on every launch, so a Home Screen app opened
+   from that link stays set up even when the phone keeps its storage apart from the browser. */
+function applySetupLink(){
+  let code = null;
+  try{ code = new URLSearchParams(location.search).get("setup"); }catch(e){}
+  if (!code) return false;
+  try{
+    const b64 = code.replace(/-/g, "+").replace(/_/g, "/");
+    const bin = atob(b64 + "===".slice((b64.length + 3) % 4));
+    const cfg = JSON.parse(new TextDecoder().decode(Uint8Array.from(bin, c => c.charCodeAt(0))));
+    if (!cfg || typeof cfg.u !== "string" || typeof cfg.p !== "string" || !/^https:\/\//.test(cfg.u)) return false;
+    const fresh = store.settings.scoreUrl !== cfg.u || store.settings.scorePass !== cfg.p;
+    store.settings.scoreUrl = cfg.u; store.settings.scorePass = cfg.p;
+    if (fresh) store.settings.score = true;
+    save();
+    return fresh;
+  }catch(e){ return false; }
+}
+function notice(text){
+  const el = document.getElementById("notice");
+  el.textContent = text; el.hidden = false;
+  clearTimeout(notice.t); notice.t = setTimeout(() => { el.hidden = true; }, 5000);
+}
+
 document.getElementById("ver").textContent = "v" + APP_VERSION;
 document.getElementById("ver-foot").textContent = APP_VERSION;
 load();
+const setupDone = applySetupLink();
 applySettings();
 checkForUpdate();
 loadModelAudio();
@@ -1775,6 +1808,7 @@ updateBanner();
 startSession();
 show(location.hash.slice(1));
 if (hasProgress()) askPersist();
+if (setupDone) notice("Scoring is set up. Record a word to see your score.");
 </script>
 </body>
 </html>

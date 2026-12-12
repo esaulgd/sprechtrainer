@@ -5,6 +5,8 @@
 //   SPEECH_KEY     Azure Speech resource key       (secret)
 //   SPEECH_REGION  e.g. japaneast
 //   PASSPHRASE     any phrase; the app sends it in the x-passphrase header
+// Extra passphrases (EXTRA_PASSES below) work too until they expire. Only their SHA-256 hashes
+// are kept here, since this repo is public. Delete a line to revoke that passphrase.
 // CORS (Function App → API → CORS): allow https://esaulgd.github.io
 //
 // Request:  POST /api/assess?text=<reference text>[&lang=en-US]   body: 16 kHz mono 16-bit WAV
@@ -13,16 +15,38 @@
 //           names each phoneme in IPA and lists the sounds Azure heard instead (NBestPhonemes).
 
 const { app } = require("@azure/functions");
+const crypto = require("crypto");
 
 const MAX_BYTES = 1_200_000;   // ~37 s of 16 kHz audio; Azure scores at most 30 s
 const MAX_TEXT = 300;
 const LANGS = ["de-DE", "en-US"];
 
+const EXTRA_PASSES = [
+  // EnVoice Trainer setup link, made 2026-12-12
+  { sha256: "172c59a70de95eb05b68feea94ab2024f1c5d5d870da506f8bbe858a945e4a64", expires: "2027-12-12T23:59:59+09:00" },
+];
+
+const sameText = (a, b) => {
+  const x = Buffer.from(String(a)), y = Buffer.from(String(b));
+  return x.length === y.length && crypto.timingSafeEqual(x, y);
+};
+// "ok", "expired" or "wrong"
+function checkPass(given, now = Date.now()){
+  if (!given) return "wrong";
+  const main = process.env.PASSPHRASE || "";
+  if (main && sameText(given, main)) return "ok";
+  const hash = crypto.createHash("sha256").update(given, "utf8").digest("hex");
+  const extra = EXTRA_PASSES.find(p => sameText(hash, p.sha256));
+  if (!extra) return "wrong";
+  return now < Date.parse(extra.expires) ? "ok" : "expired";
+}
+
 async function handler(request, context) {
     const json = (status, obj) => ({ status, jsonBody: obj });
 
-    const pass = process.env.PASSPHRASE || "";
-    if (!pass || request.headers.get("x-passphrase") !== pass) return json(401, { error: "wrong passphrase" });
+    const passState = checkPass(request.headers.get("x-passphrase") || "");
+    if (passState === "expired") return json(401, { error: "passphrase expired" });
+    if (passState !== "ok") return json(401, { error: "wrong passphrase" });
 
     const key = process.env.SPEECH_KEY, region = process.env.SPEECH_REGION || "japaneast";
     if (!key) return json(500, { error: "SPEECH_KEY is not set" });
@@ -68,4 +92,4 @@ async function handler(request, context) {
 }
 
 app.http("assess", { methods: ["POST"], authLevel: "anonymous", handler });
-module.exports = { handler };
+module.exports = { handler, checkPass };

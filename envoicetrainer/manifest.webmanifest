@@ -2,7 +2,6 @@
   "name": "EnVoice Trainer",
   "short_name": "EnVoice",
   "description": "American English pronunciation practice for Spanish speakers, with spaced repetition",
-  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#f2f3f5",
