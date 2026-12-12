@@ -308,6 +308,9 @@ def main():
             state[w]["ipa"] = MANUAL_IPA_ONLY.get(w) or us_ipa(sec)
             state[w]["cands"] = us_audio(sec, w, sense)
             state[w]["pron"] = pron_lines(sec)       # raw Wiktionary lines, to check the choice
+        for w in words:                              # new candidates found: try them
+            if not state[w].get("native") and any(f not in state[w].get("tried", {}) for f in state[w].get("cands", [])):
+                state[w].pop("native_done", None)
     print(f"IPA for {sum(1 for w in words if state[w]['ipa'])} of {len(words)} cards", flush=True)
 
     # 2. Azure voice for every card
