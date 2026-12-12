@@ -1,6 +1,6 @@
 # EnVoice Trainer card data
 
-157 cards. IPA for 157. 150 have a native recording (143 US, 1 CA, 6 UK), 2 have none (Azure only), 5 still pending.
+157 cards. IPA for 157. 155 have a native recording (143 US, 3 CA, 9 UK), 2 have none (Azure only), 0 still pending.
 
 | Card | IPA | Native |
 |---|---|---|
@@ -128,14 +128,14 @@
 | photographer | fəˈtɑ.ɡɹə.fɚ | 98 |
 | a record | ə ˈɹɛkɚd | 100 |
 | to record | tə ɹɪˈkɔɹd | 100 |
-| a present | ə ˈpɹɛzənt | pending |
+| a present | ə ˈpɹɛzənt | 100 |
 | to present | tə pɹɪˈzɛnt | 98 |
 | economy | iˈkɑ.nə.mi | 97 |
 | economic | ˌɛkəˈnɑmɪk | 100 |
 | determine | dɪˈtɝmɪn | 100 |
 | analysis | əˈnælɪsɪs | 99 |
 | Canada | ˈkænədə | 100 |
-| Canadian | kəˈneɪ.di.ən | pending |
+| Canadian | kəˈneɪ.di.ən | 98 |
 | water | ˈwɔ.tɚ | 96 |
 | better | ˈbɛɾ.ɚ | 97 |
 | little | ˈlɪ.tl̩ | 95 |
@@ -145,15 +145,15 @@
 | red | ɹɛd | 100 |
 | girl | ˈɡɜɹl | 100 |
 | mirror | ˈmiɹɚ | 99 |
-| rural | ˈɹʊɹəl | pending |
-| squirrel | ˈskwɝl | pending |
+| rural | ˈɹʊɹəl | 88 |
+| squirrel | ˈskwɝl | 99 |
 | colonel | ˈkɝnəl | 94 |
 | specifically | spɪˈsɪf.ɪ.kli | 98 |
 | particularly | pɚˈtɪkjəlɚli | 100 |
 | entrepreneur | ˌɑn.tɹə.pɹəˈnɝ | 99 |
 | thoroughly | ˈθʌɹ.ə.li | 99 |
 | anonymous | əˈnɑ.nə.məs | 99 |
-| phenomenon | fəˈnɑ.məˌnɑn | pending |
+| phenomenon | fəˈnɑ.məˌnɑn | 99 |
 | hierarchy | ˈhaɪ.ə.ɹɑː.ki | 99 |
 | recipe | ˈɹɛs.ɪ.pi | 99 |
 | February | ˈfɛb.ɹuˌɛɹi | 100 |

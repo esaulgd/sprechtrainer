@@ -4482,7 +4482,19 @@
     "say": null
    }
   },
-  "tried": {}
+  "tried": {
+   "LL-Q1860 (eng)-Vealhurl-present.wav": "ok: 100"
+  },
+  "native": {
+   "file": "native/ac215d4523d4.mp3",
+   "source": "LL-Q1860 (eng)-Vealhurl-present.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Vealhurl-present.wav",
+   "artist": "Speaker: Vealhurl\nRecorder: Vealhurl",
+   "license": "CC BY-SA 4.0",
+   "score": 100,
+   "accent": "uk"
+  },
+  "native_done": true
  },
  "to present": {
   "ipa": "tə pɹɪˈzɛnt",
@@ -4755,7 +4767,20 @@
     "accent": "ca",
     "say": null
    }
-  }
+  },
+  "tried": {
+   "en-ca-Canadian.oga": "ok: 98"
+  },
+  "native": {
+   "file": "native/fc8b1117fbab.mp3",
+   "source": "en-ca-Canadian.oga",
+   "page": "https://commons.wikimedia.org/wiki/File:En-ca-Canadian.oga",
+   "artist": "K6ka",
+   "license": "CC0",
+   "score": 98,
+   "accent": "ca"
+  },
+  "native_done": true
  },
  "water": {
   "ipa": "ˈwɔ.tɚ",
@@ -5142,7 +5167,20 @@
     "accent": "uk",
     "say": null
    }
-  }
+  },
+  "tried": {
+   "LL-Q1860 (eng)-Back ache-Rural.wav": "ok: 88"
+  },
+  "native": {
+   "file": "native/322aee9f57bf.mp3",
+   "source": "LL-Q1860 (eng)-Back ache-Rural.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Back_ache-Rural.wav",
+   "artist": "Speaker: Back ache\nRecorder: Back ache",
+   "license": "CC BY-SA 4.0",
+   "score": 88,
+   "accent": "uk"
+  },
+  "native_done": true
  },
  "squirrel": {
   "ipa": "ˈskwɝl",
@@ -5170,7 +5208,20 @@
     "accent": "uk",
     "say": null
    }
-  }
+  },
+  "tried": {
+   "En-ca-squirrel.ogg": "ok: 99"
+  },
+  "native": {
+   "file": "native/86f621c9029d.mp3",
+   "source": "En-ca-squirrel.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-ca-squirrel.ogg",
+   "artist": "No machine-readable author provided. Tawker assumed (based on copyright claims).",
+   "license": "CC BY 2.5",
+   "score": 99,
+   "accent": "ca"
+  },
+  "native_done": true
  },
  "colonel": {
   "ipa": "ˈkɝnəl",
@@ -5399,7 +5450,20 @@
     "accent": "uk",
     "say": null
    }
-  }
+  },
+  "tried": {
+   "en-uk-phenomenon.ogg": "ok: 99"
+  },
+  "native": {
+   "file": "native/18efd9c9821d.mp3",
+   "source": "en-uk-phenomenon.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-uk-phenomenon.ogg",
+   "artist": "No machine-readable author provided. Baryonic Being~commonswiki assumed (based on copyright claims).",
+   "license": "Public domain",
+   "score": 99,
+   "accent": "uk"
+  },
+  "native_done": true
  },
  "hierarchy": {
   "ipa": "ˈhaɪ.ə.ɹɑː.ki",
