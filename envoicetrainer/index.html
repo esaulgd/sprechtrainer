@@ -15,175 +15,195 @@
 <link rel="icon" href="icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  /* Layout: one phone-width column; sticky header with counters and tabs; study card with record → compare → rate → next */
-  --bg:#f2f3f5;
+  /* Layout: one phone-width column. The study card is built from fixed-size zones, so nothing moves
+     when words, notes or messages are longer or shorter. */
+  --bg:#f4f5f7;
   --surface:#ffffff;
-  --ink:#16191e;
-  --muted:#5a626d;
-  --line:#dcdfe4;
+  --ink:#1a1f27;
+  --muted:#626b77;
+  --line:#e2e5ea;
   --accent:#1f5fbf;
-  --accent-soft:#e3ecfa;
+  --accent-soft:#e8effb;
   --good:#1c7547; --good-soft:#e3f3ea;
   --warn:#b45309; --warn-soft:#fdf0e1;
-  --r1:#c42640; --r2:#d9622b; --r3:#b8920f; --r4:#4f9a3c; --r5:#1c7547;
-  --display:"Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
-  --body:"Source Sans 3", "Helvetica Neue", Arial, sans-serif;
+  --r1:#c42640; --r2:#d9622b; --r3:#b8860b; --r4:#4f9a3c; --r5:#1c7547;
+  --s-hi:#1c7547; --s-mid:#c27a00; --s-lo:#c42640;
+  --display:"Source Sans 3", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --body:"Source Sans 3", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --ipafont:"Source Sans 3","Doulos SIL","Charis SIL","Noto Sans","Segoe UI",sans-serif;
+  --radius:12px;
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
-    --bg:#121417; --surface:#1b1e23; --ink:#eceef1; --muted:#9aa2ad; --line:#2d3239;
+    --bg:#111317; --surface:#1a1d22; --ink:#eceef1; --muted:#9aa2ad; --line:#2a2f36;
     --accent:#6ea8ff; --accent-soft:#1b2a42; --good:#4cc488; --good-soft:#163024;
     --warn:#f2a54a; --warn-soft:#3a2914;
     --r1:#ff6b80; --r2:#ff9a5c; --r3:#e8c547; --r4:#8fd473; --r5:#4cc488;
+    --s-hi:#4cc488; --s-mid:#f0b43c; --s-lo:#ff6b80;
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"]{
-  --bg:#121417; --surface:#1b1e23; --ink:#eceef1; --muted:#9aa2ad; --line:#2d3239;
+  --bg:#111317; --surface:#1a1d22; --ink:#eceef1; --muted:#9aa2ad; --line:#2a2f36;
   --accent:#6ea8ff; --accent-soft:#1b2a42; --good:#4cc488; --good-soft:#163024;
   --warn:#f2a54a; --warn-soft:#3a2914;
   --r1:#ff6b80; --r2:#ff9a5c; --r3:#e8c547; --r4:#8fd473; --r5:#4cc488;
+  --s-hi:#4cc488; --s-mid:#f0b43c; --s-lo:#ff6b80;
   color-scheme: dark;
 }
 *{box-sizing:border-box}
 html,body{margin:0}
-body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.5;-webkit-font-smoothing:antialiased;padding-bottom:env(safe-area-inset-bottom)}
-button{font:inherit;color:inherit}
-button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
-.wrap{max-width:640px;margin:0 auto;padding:0 max(16px, env(safe-area-inset-left))}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.45;-webkit-font-smoothing:antialiased;padding-bottom:env(safe-area-inset-bottom)}
+button{font:inherit;color:inherit;-webkit-tap-highlight-color:transparent}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{max-width:560px;margin:0 auto;padding:0 max(14px, env(safe-area-inset-left))}
 [hidden]{display:none!important}
 
-header.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
-.titlebar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px}
-h1{font-family:var(--display);font-weight:800;font-size:21px;letter-spacing:-.01em;margin:0}
-h1 span{color:var(--accent)}
-h1 .ver{font-family:var(--body);font-weight:600;font-size:12px;color:var(--muted);letter-spacing:0;vertical-align:.35em}
-.counts{display:flex;gap:12px;font-size:14px;font-weight:700;font-variant-numeric:tabular-nums}
+/* header */
+header.top{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
+.titlebar{display:flex;align-items:center;justify-content:space-between;gap:12px;height:44px}
+h1{font-weight:700;font-size:19px;letter-spacing:-.01em;margin:0;white-space:nowrap}
+h1 span{color:var(--muted);font-weight:400;margin-left:3px}
+h1 .ver{font-weight:600;font-size:11px;color:var(--muted);vertical-align:.3em;margin-left:4px}
+.counts{display:flex;gap:6px;font-size:13px;font-weight:700;font-variant-numeric:tabular-nums}
+.counts > span{display:inline-flex;align-items:baseline;gap:3px;padding:2px 8px;border-radius:999px;background:var(--bg)}
 .counts .c-due{color:var(--good)} .counts .c-new{color:var(--ink)} .counts .c-again{color:var(--accent)}
-.counts small{font-weight:600;color:var(--muted);margin-left:2px}
-nav.tabs{display:flex;gap:4px;margin-top:6px}
-nav.tabs button{flex:1;border:0;background:none;padding:8px 4px 10px;font-weight:700;font-size:15px;color:var(--muted);cursor:pointer;border-bottom:3px solid transparent}
-nav.tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent)}
+.counts small{font-weight:600;color:var(--muted);font-size:11px}
+nav.tabs{display:flex}
+nav.tabs button{flex:1;border:0;background:none;height:38px;font-weight:600;font-size:14px;color:var(--muted);cursor:pointer;border-bottom:2px solid transparent}
+nav.tabs button[aria-selected="true"]{color:var(--accent);border-bottom-color:var(--accent)}
 
-section.view{padding:6px 0 40px}
-.banner{margin:12px 0 0;padding:10px 12px;border-radius:10px;font-size:15px;background:var(--warn-soft);border-left:4px solid var(--warn);display:flex;align-items:center;justify-content:space-between;gap:10px}
-.banner button{border:0;background:var(--ink);color:var(--bg);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:700;cursor:pointer;white-space:nowrap}
+section.view{padding:10px 0 32px}
+#view-study{padding-bottom:6px}
+.banner{margin:0 0 10px;padding:9px 12px;border-radius:var(--radius);font-size:14px;background:var(--warn-soft);border:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:10px}
+.banner button{border:0;background:var(--ink);color:var(--bg);border-radius:8px;padding:6px 12px;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap}
 
-/* study card */
-.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px 16px 18px;margin-top:14px}
-.meta{display:flex;justify-content:space-between;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+/* ---------- study card: fixed zones ---------- */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px 14px 12px;box-shadow:0 1px 2px rgba(16,24,40,.04)}
+.meta{display:flex;justify-content:space-between;align-items:center;height:18px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);white-space:nowrap;overflow:hidden}
 .meta .badge{color:var(--accent)}
-.prompt{font-family:var(--display);font-weight:800;font-size:38px;line-height:1.15;text-align:center;margin:22px 0 6px;text-wrap:balance;word-break:break-word}
-.prompt.long{font-size:28px}
-.artslot{display:inline-block;min-width:1.9em;padding:0 .18em;border-radius:10px;background:var(--line);color:var(--muted);font-size:.8em;vertical-align:.08em;text-align:center}
+.flag{margin-left:8px;color:var(--warn);text-transform:none;letter-spacing:0}
+.head{position:relative;margin-top:4px}
+.prompt{font-weight:700;font-size:34px;height:46px;line-height:46px;text-align:center;margin:0;white-space:nowrap;overflow:hidden;letter-spacing:-.01em}
+.artslot{display:inline-block;min-width:1.9em;padding:0 .18em;border-radius:8px;background:var(--line);color:var(--muted);font-size:.8em;text-align:center}
 .artslot.shown{background:var(--accent-soft);color:var(--accent)}
-.ipa{text-align:center;margin:6px 0 0;font-size:30px;line-height:1.5;word-break:break-word;font-family:"Doulos SIL","Charis SIL","Noto Sans","Segoe UI",var(--body)}
+.ipaslot{height:40px;display:flex;align-items:center;justify-content:center}
+.ipa{margin:0;font-size:26px;line-height:40px;white-space:nowrap;overflow:hidden;text-align:center;max-width:100%;font-family:var(--ipafont)}
 .ipa .br{color:var(--muted)}
 .ipa .w{white-space:nowrap;display:inline-block}
-.ipa .gap{display:inline-block;width:16px}
-.ipa .approx{color:var(--warn);font-size:20px;margin-right:4px;cursor:help}
-.ph{border:0;background:none;padding:3px 1px;min-width:20px;border-radius:6px;-webkit-tap-highlight-color:transparent;font:inherit;color:var(--ink);cursor:pointer;border-bottom:2px dotted transparent}
-.ph:hover,.ph.on{border-bottom-color:var(--accent);color:var(--accent);background:var(--accent-soft,rgba(178,24,48,.08))}
+.ipa .gap{display:inline-block;width:.45em}
+.ipa .approx{color:var(--warn);font-size:.7em;margin-right:4px;cursor:help}
+.ph{border:0;background:none;padding:0 1px;min-width:.75em;border-radius:6px;font:inherit;color:var(--ink);cursor:pointer;border-bottom:3px solid transparent;line-height:34px}
 .ph.mark{color:var(--muted)}
-.phtip{text-align:center;font-size:15px;margin:4px 0 0;min-height:21px;color:var(--ink)}
-.phtip b{color:var(--accent)}
-.row .ipa-s{font-size:13px;color:var(--muted);font-family:"Doulos SIL","Charis SIL","Noto Sans",var(--body)}
-.snd-group{font-family:var(--display);font-weight:600;font-size:18px;margin:22px 0 8px}
-.snd{display:grid;grid-template-columns:56px 1fr auto;gap:10px;align-items:center;padding:9px 14px;border-top:1px solid var(--line)}
-.snd:first-child{border-top:0}
-.snd .sym{font-size:24px;text-align:center;font-family:"Doulos SIL","Charis SIL","Noto Sans",var(--body)}
-.snd .txt b{display:block;font-size:15px}
-.snd .txt span{font-size:14px;color:var(--muted)}
-.snd .ex{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:5px 11px;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap}
-.meaning{text-align:center;color:var(--muted);margin:0;min-height:26px}
+.ph.s-hi{color:var(--s-hi);border-bottom-color:var(--s-hi)}
+.ph.s-mid{color:var(--s-mid);border-bottom-color:var(--s-mid)}
+.ph.s-lo{color:var(--s-lo);border-bottom-color:var(--s-lo)}
+.ph.on{background:var(--accent-soft)}
+.listenfirst{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--muted);font-size:14px;font-weight:600;cursor:pointer}
+.listenfirst svg{width:12px;height:12px}
+.meaning{text-align:center;color:var(--muted);margin:0;font-size:15px;line-height:20px;height:40px;overflow:hidden;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+/* sound explanation: floats over the note and controls instead of pushing them down */
+.phtip{position:absolute;left:0;right:0;top:88px;z-index:4;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:0 8px 24px rgba(16,24,40,.14);padding:10px 12px;font-size:14px;line-height:1.4;text-align:left}
+.phtip .t{display:flex;align-items:baseline;gap:8px;margin-bottom:2px;padding-right:26px}
+.phtip .t b{font-size:15px}
+.phtip .t .sc{margin-left:auto;font-weight:700;font-variant-numeric:tabular-nums}
+.phtip .heard{margin-top:4px}
+.phtip .x{position:absolute;top:4px;right:6px;border:0;background:none;color:var(--muted);font-size:18px;cursor:pointer;padding:2px 6px}
+.ipa-s{font-family:var(--ipafont)}
+.row .ipa-s{font-size:13px;color:var(--muted)}
 
-.recrow{display:flex;flex-direction:column;align-items:center;margin-top:18px}
-.rec{width:88px;height:88px;border-radius:50%;border:0;background:var(--accent);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px -6px var(--accent);touch-action:manipulation}
-.rec svg{width:34px;height:34px}
+.controls{display:grid;grid-template-columns:64px 1fr;gap:10px;align-items:center;margin-top:8px}
+.rec{width:64px;height:64px;border-radius:50%;border:0;background:var(--accent);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 12px -4px var(--accent);touch-action:manipulation}
+.rec svg{width:28px;height:28px}
 .rec.on{animation:pulse 1.2s ease-in-out infinite}
 .rec .stop{display:none}
 .rec.on .mic{display:none}
 .rec.on .stop{display:block}
-@keyframes pulse{0%,100%{box-shadow:0 0 0 0 var(--accent-soft)}50%{box-shadow:0 0 0 14px var(--accent-soft)}}
-.recstatus{font-size:14px;color:var(--muted);margin-top:8px;min-height:21px;text-align:center;font-variant-numeric:tabular-nums}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 var(--accent-soft)}50%{box-shadow:0 0 0 10px var(--accent-soft)}}
+.plays{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.plays .sources{display:contents}
+.pbtn,.src{height:56px;border:1px solid var(--line);background:var(--bg);border-radius:var(--radius);cursor:pointer;
+  display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:3px;padding:11px 4px 0;
+  font-weight:600;font-size:13px;color:var(--ink);white-space:nowrap;overflow:hidden;min-width:0}
+.pbtn span,.src span{max-width:100%;overflow:hidden;text-overflow:ellipsis}
+.pbtn svg,.src svg{width:14px;height:14px;flex-shrink:0;color:var(--accent)}
+.pbtn:disabled,.src:disabled{opacity:.45;cursor:default}
+.pbtn:disabled svg,.src:disabled svg{color:var(--muted)}
+.src small{display:none}
+.src .doubt{display:block;font-size:10px;color:var(--warn);font-weight:700;line-height:1}
+.src.last{border-color:var(--accent);background:var(--accent-soft)}
+.pbtn.playing,.src.playing{box-shadow:inset 0 0 0 2px var(--accent)}
+.src.none{border-style:dashed;background:none}
+.recstatus{font-size:13px;color:var(--muted);margin:6px 0 0;height:18px;line-height:18px;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-variant-numeric:tabular-nums}
 .recstatus.err{color:var(--warn);font-weight:600}
 
-.plays{display:grid;grid-template-columns:1fr 2fr;gap:8px;margin-top:14px;align-items:stretch}
-.plays .sources{margin:0;flex-wrap:nowrap}
-.plays .sources .src{flex:1;justify-content:center;border-radius:12px;white-space:nowrap;padding:6px 8px}
-.sources{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;justify-content:center}
-.src{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 12px;font-size:14px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:5px;color:var(--ink)}
-.src svg{width:12px;height:12px}
-.src small{font-weight:600;color:var(--muted);font-size:11px}
-.src:disabled{opacity:.4;cursor:default}
-.src.last{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
-.src.playing{outline:3px solid var(--accent);outline-offset:1px}
+/* score: always the same box, whatever it says */
+.score{margin-top:10px;height:140px;border:1px solid var(--line);border-radius:var(--radius);padding:10px 12px;background:var(--bg);overflow:hidden;display:flex;flex-direction:column}
+.scoremsg{margin:auto 0;font-size:14px;color:var(--muted);text-align:center;line-height:1.4;
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.scoremsg.err{color:var(--warn);font-weight:600}
+.shead{display:flex;align-items:center;gap:12px;height:44px;flex-shrink:0}
+.sbig{font-weight:700;font-size:20px;line-height:1;width:44px;height:44px;flex-shrink:0;border-radius:50%;display:flex;align-items:center;justify-content:center;border:3px solid var(--line);font-variant-numeric:tabular-nums}
+.sbig.hi{border-color:var(--s-hi);color:var(--s-hi)} .sbig.mid{border-color:var(--s-mid);color:var(--s-mid)} .sbig.lo{border-color:var(--s-lo);color:var(--s-lo)}
+.sstats{display:grid;grid-template-columns:repeat(3,1fr);flex:1;min-width:0;font-variant-numeric:tabular-nums}
+.sstats span{display:flex;flex-direction:column;line-height:1.15}
+.sstats b{font-size:16px}
+.sstats small{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;font-weight:600}
+.issue{margin-top:8px;padding-top:8px;border-top:1px solid var(--line);flex:1;min-height:0;font-size:14px;line-height:1.35}
+.issue .il{display:flex;align-items:baseline;gap:8px;white-space:nowrap;overflow:hidden}
+.issue .il .txt{overflow:hidden;text-overflow:ellipsis}
+.issue .pager{margin-left:auto;border:0;background:none;color:var(--accent);font-weight:700;font-size:13px;cursor:pointer;padding:0 0 0 6px;font-variant-numeric:tabular-nums}
+.issue .fix{color:var(--muted);margin-top:1px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.issue.clear .il{color:var(--good);font-weight:600}
+.issue .ipa-s{font-weight:700}
+
+.rubric{text-align:center;font-size:13px;color:var(--muted);font-weight:600;margin:12px 0 6px;height:18px;line-height:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rates{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.rate{position:relative;height:50px;border:1px solid var(--line);background:var(--surface);border-radius:var(--radius);padding:0;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1}
+.rate b{font-size:19px}
+.rate span{font-size:11px;color:var(--muted);font-weight:600}
+.rate[data-r="1"] b{color:var(--r1)} .rate[data-r="2"] b{color:var(--r2)} .rate[data-r="3"] b{color:var(--r3)} .rate[data-r="4"] b{color:var(--r4)} .rate[data-r="5"] b{color:var(--r5)}
+.rate[aria-pressed="true"]{box-shadow:inset 0 0 0 2px currentColor}
+.rate[aria-pressed="true"][data-r="1"]{color:var(--r1);border-color:var(--r1)} .rate[aria-pressed="true"][data-r="2"]{color:var(--r2);border-color:var(--r2)}
+.rate[aria-pressed="true"][data-r="3"]{color:var(--r3);border-color:var(--r3)} .rate[aria-pressed="true"][data-r="4"]{color:var(--r4);border-color:var(--r4)}
+.rate[aria-pressed="true"][data-r="5"]{color:var(--r5);border-color:var(--r5)}
+.rate.suggested::after{content:"";position:absolute;top:4px;right:5px;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.next{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:46px;margin-top:10px;border:0;background:var(--ink);color:var(--bg);border-radius:var(--radius);font-weight:700;font-size:16px;cursor:pointer}
+.next:disabled{opacity:.3;cursor:default}
+.nsched{position:absolute;right:14px;font-size:12px;font-weight:600;opacity:.7;max-width:40%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+.done{text-align:center;padding:30px 8px}
+.done h2{font-size:24px;margin:0 0 6px}
+.done p{color:var(--muted);margin:0 0 18px}
+.btn{border:0;background:var(--ink);color:var(--bg);border-radius:10px;padding:10px 18px;font-weight:700;cursor:pointer}
+.btn.ghost{background:none;color:var(--ink);border:1px solid var(--line)}
+.btnrow{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+
+/* sounds tab */
+.snd-group{font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin:20px 0 8px}
+.snd{display:grid;grid-template-columns:52px 1fr auto;gap:10px;align-items:center;padding:9px 14px;border-top:1px solid var(--line)}
+.snd:first-child{border-top:0}
+.snd .sym{font-size:22px;text-align:center;font-family:var(--ipafont)}
+.snd .txt b{display:block;font-size:15px}
+.snd .txt span{font-size:14px;color:var(--muted)}
+.snd .ex{border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:5px 10px;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap}
+.snd.hl{background:var(--accent-soft)}
 .credits{font-size:13px;color:var(--muted);max-height:260px;overflow:auto;margin:0;padding-left:18px}
 .credits a{color:var(--muted)}
-.flag{display:inline-block;margin-left:8px;color:var(--warn)}
-.wchip .unrel{color:var(--warn);font-weight:800}
-.scorewarn{font-size:13px;color:var(--warn);margin:10px 0 0;font-weight:600}
-.pbtn{border:1px solid var(--line);background:var(--bg);border-radius:12px;padding:10px 6px;font-weight:700;font-size:15px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:6px}
-.pbtn svg{width:16px;height:16px;flex-shrink:0}
-.pbtn:disabled{opacity:.4;cursor:default}
-.pbtn.playing{outline:3px solid var(--accent);outline-offset:1px}
-.listenfirst{display:block;margin:10px auto 0;border:0;background:none;color:var(--muted);font-size:13px;text-decoration:underline;cursor:pointer}
-
-.score{margin-top:16px;border:1px solid var(--line);border-radius:14px;padding:12px;background:var(--bg)}
-.scoremsg{margin:0;font-size:14px;color:var(--muted);text-align:center}
-.scoremsg.err{color:var(--warn);font-weight:600}
-.shead{display:flex;align-items:center;gap:14px}
-.sbig{font-family:var(--display);font-weight:800;font-size:30px;line-height:1;min-width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;border:3px solid var(--line);font-variant-numeric:tabular-nums}
-.sbig.hi{border-color:var(--r5);color:var(--r5)} .sbig.mid{border-color:var(--r3);color:var(--r3)} .sbig.lo{border-color:var(--r1);color:var(--r1)}
-.sstats{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
-.sstats b{color:var(--ink);font-size:16px;margin-right:4px}
-.score .words{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
-.wchip{display:inline-flex;align-items:center;gap:6px;border-radius:10px;padding:4px 9px;background:var(--surface);border:2px solid var(--line);font-size:16px}
-.wchip.hi{border-color:var(--r5)} .wchip.mid{border-color:var(--r3)} .wchip.lo{border-color:var(--r1)}
-.wchip.omit{border-style:dashed;color:var(--muted)} .wchip.omit b{text-decoration:line-through}
-.wsc{font-size:12px;font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums}
-.wtag{font-size:11px;font-weight:700;text-transform:uppercase;color:var(--warn)}
-.phones{display:inline-flex;align-items:flex-end;gap:2px;height:20px}
-.phones i{display:block;width:4px;border-radius:2px;background:var(--line)}
-.phones i.hi{background:var(--r5)} .phones i.mid{background:var(--r3)} .phones i.lo{background:var(--r1)}
-.snote{font-size:12px;color:var(--muted);margin:10px 0 0}
-.rate.suggested{position:relative}
-.rate.suggested::after{content:"";position:absolute;top:-5px;left:50%;width:8px;height:8px;margin-left:-4px;border-radius:50%;background:var(--accent)}
 .field{display:flex;flex-direction:column;gap:4px;padding:8px 0;border-top:1px solid var(--line)}
 .field label{font-weight:600}
 .field input{font:inherit;font-size:15px;border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:var(--bg);color:var(--ink);width:100%}
-.ratehead{font-size:14px;font-weight:700;color:var(--muted);text-align:center;margin:20px 0 8px}
-.rates{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
-.rate{border:2px solid var(--line);background:var(--surface);border-radius:12px;padding:8px 2px 6px;cursor:pointer;display:flex;flex-direction:column;align-items:center;line-height:1.15}
-.rate b{font-family:var(--display);font-size:22px}
-.rate span{font-size:11px;color:var(--muted);font-weight:600}
-.rate[data-r="1"] b{color:var(--r1)} .rate[data-r="2"] b{color:var(--r2)} .rate[data-r="3"] b{color:var(--r3)} .rate[data-r="4"] b{color:var(--r4)} .rate[data-r="5"] b{color:var(--r5)}
-.rate[aria-pressed="true"][data-r="1"]{border-color:var(--r1)} .rate[aria-pressed="true"][data-r="2"]{border-color:var(--r2)} .rate[aria-pressed="true"][data-r="3"]{border-color:var(--r3)} .rate[aria-pressed="true"][data-r="4"]{border-color:var(--r4)} .rate[aria-pressed="true"][data-r="5"]{border-color:var(--r5)}
-.rubric{text-align:center;font-size:14px;color:var(--muted);margin:8px 0 0;min-height:21px}
-
-.after{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}
-.hints{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px;font-size:15px}
-.hints li{display:flex;gap:8px;align-items:baseline}
-.hints li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent);flex-shrink:0;transform:translateY(-2px)}
-.sched{font-size:14px;color:var(--muted);margin:10px 0 0}
-.next{display:block;width:100%;margin-top:14px;border:0;background:var(--ink);color:var(--bg);border-radius:14px;padding:14px;font-weight:700;font-size:17px;cursor:pointer}
-.next:disabled{opacity:.35;cursor:default}
-
-.done{text-align:center;padding:30px 8px}
-.done h2{font-family:var(--display);font-size:28px;margin:0 0 6px}
-.done p{color:var(--muted);margin:0 0 18px}
-.btn{border:0;background:var(--ink);color:var(--bg);border-radius:999px;padding:11px 22px;font-weight:700;cursor:pointer}
-.btn.ghost{background:none;color:var(--ink);border:1px solid var(--line)}
-.btnrow{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
 
 /* words */
 .wsum{display:flex;gap:16px;margin:14px 0 0;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
 .wsum b{color:var(--ink)}
-.group-h{font-family:var(--display);font-weight:600;font-size:18px;margin:22px 0 8px}
+.group-h{font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin:20px 0 8px}
 .rows{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
 .row{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;width:100%;padding:9px 14px;border:0;border-top:1px solid var(--line);background:none;text-align:left;cursor:pointer}
 .row:first-child{border-top:0}
@@ -197,8 +217,8 @@ section.view{padding:6px 0 40px}
 .pill.later{background:var(--bg);color:var(--muted);border:1px solid var(--line)}
 
 /* settings */
-.panel{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;margin-top:14px}
-.panel h2{font-family:var(--display);font-weight:600;font-size:19px;margin:0 0 10px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-top:12px}
+.panel h2{font-weight:700;font-size:17px;margin:0 0 10px}
 .setrow{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 0;border-top:1px solid var(--line)}
 .setrow:first-of-type{border-top:0}
 .setrow label{font-weight:600}
@@ -219,50 +239,17 @@ input[type=checkbox]{width:20px;height:20px;accent-color:var(--accent)}
 .foot{color:var(--muted);font-size:13px;margin-top:22px}
 .foot a{color:var(--muted)}
 
-@media (max-width:400px){
-  .prompt{font-size:32px}
-  .prompt.long{font-size:24px}
+
+@media (max-width:360px){
   .rate span{font-size:10px}
+  .pbtn,.src{font-size:12px}
 }
 @media (prefers-reduced-motion: reduce){
   *{transition:none!important;animation:none!important}
 }
-/* v0.4: compact study card, so a card fits one phone screen */
-.titlebar{padding-top:8px}
-nav.tabs{margin-top:2px}
-nav.tabs button{padding:6px 4px 8px}
-section.view{padding-top:2px}
-.card{padding:10px 14px 12px;margin-top:6px}
-.prompt{margin:4px 0 0}
-.ipa{margin:0;font-size:28px;line-height:1.25}
-.phtip{margin:2px 0 0}
-.meaning{margin:2px 0 0;min-height:22px;font-size:15px;line-height:1.35}
-.recrow{display:grid;grid-template-columns:64px 1fr;align-items:center;gap:12px;margin-top:8px}
-.rec{width:64px;height:64px}
-.rec svg{width:28px;height:28px}
-.recstatus{margin:0;text-align:left;min-height:0}
-.plays{margin-top:8px}
-.pbtn,.plays .sources .src{min-height:42px}
-.listenfirst{margin-top:6px}
-.score{margin-top:8px;padding:8px 12px}
-.shead{gap:10px;align-items:flex-start}
-.sbody{flex:1;min-width:0}
-.sbig{font-size:22px;min-width:48px;height:48px}
-.sstats{gap:2px 10px;font-size:12px;line-height:1.3}
-.sstats b{font-size:14px;margin-right:3px}
-.score .words{margin-top:4px;gap:4px}
-.wchip{padding:2px 8px;font-size:15px}
-.soundtips{margin-top:6px}
-.soundtips li{margin:1px 0}
-.rubric{margin:10px 0 6px;font-size:14px;line-height:1.35;min-height:19px;font-weight:600}
-.nsched{font-weight:600;font-size:14px;opacity:.75}
-#view-study{padding-bottom:8px}
-.rate{padding:6px 2px 5px}
-.rate b{font-size:20px}
-.next{margin-top:8px;padding:10px}
 #notice{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translateX(-50%);
-  max-width:min(92vw,420px);background:var(--accent);color:#fff;padding:10px 16px;border-radius:12px;
-  font-weight:600;text-align:center;box-shadow:0 4px 16px rgba(0,0,0,.25);z-index:50}
+  max-width:min(92vw,420px);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;
+  font-weight:600;font-size:14px;text-align:center;box-shadow:0 4px 16px rgba(0,0,0,.25);z-index:50}
 </style>
 </head>
 <body>
@@ -300,26 +287,31 @@ section.view{padding-top:2px}
 
     <div class="card" id="study-card">
       <div class="meta"><span id="c-group"></span><span class="badge" id="c-badge"></span></div>
-      <p class="prompt" id="prompt" lang="en"></p>
-      <p class="ipa" id="ipa" hidden></p>
-      <p class="phtip" id="phtip" hidden></p>
-      <p class="meaning" id="meaning"></p>
-            <div class="recrow">
+      <div class="head">
+        <p class="prompt" id="prompt" lang="en"></p>
+        <div class="ipaslot">
+          <p class="ipa" id="ipa" hidden></p>
+          <button type="button" class="listenfirst" id="listen-first">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Listen first</button>
+        </div>
+        <p class="meaning" id="meaning"></p>
+        <div class="phtip" id="phtip" hidden></div>
+      </div>
+
+      <div class="controls">
         <button type="button" class="rec" id="rec" aria-label="Record your pronunciation">
           <svg class="mic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-3.08A7 7 0 0 0 19 11h-2z"/></svg>
           <svg class="stop" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>
         </button>
-        <div class="recstatus" id="recstatus" aria-live="polite">Tap the mic and say the word</div>
+        <div class="plays">
+          <button type="button" class="pbtn" id="play-me" disabled>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>Me</span></button>
+          <div class="sources" id="sources" aria-label="Model recordings"></div>
+        </div>
       </div>
+      <p class="recstatus" id="recstatus" aria-live="polite">Tap the mic and say the word</p>
 
-      <div class="plays">
-        <button type="button" class="pbtn" id="play-me" disabled>
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Me</button>
-        <div class="sources" id="sources" aria-label="Model recordings"></div>
-      </div>
-      <button type="button" class="listenfirst" id="listen-first">Can't speak right now? Listen to the model first</button>
-
-      <div class="score" id="score" hidden aria-live="polite"></div>
+      <div class="score" id="score" aria-live="polite"></div>
 
       <p class="rubric" id="rubric">How close was your pronunciation?</p>
       <div class="rates" id="rates">
@@ -329,12 +321,7 @@ section.view{padding-top:2px}
         <button type="button" class="rate" data-r="4" aria-pressed="false"><b>4</b><span>Good</span></button>
         <button type="button" class="rate" data-r="5" aria-pressed="false"><b>5</b><span>Native</span></button>
       </div>
-
-      <div class="after" id="after" hidden>
-        <ul class="hints" id="hints"></ul>
-        <p class="sched" id="sched"></p>
-      </div>
-      <button type="button" class="next" id="next" disabled>Next</button>
+      <button type="button" class="next" id="next" disabled><span>Next</span><small class="nsched" id="nsched"></small></button>
     </div>
 
     <div class="card done" id="done" hidden>
@@ -442,7 +429,7 @@ section.view{padding-top:2px}
    The word is the card's id: fixing a typo resets that card.
    (Inside the app a card is { id, group, de: the word, en: the note }: the field names come from Sprechtrainer.)
    tools/build_cards.py reads this list to fetch the IPA and the recordings. */
-const APP_VERSION = "0.7";
+const APP_VERSION = "0.8";
 
 const VOCAB_RAW = `Vowels: ee vs i|ship|Short, relaxed i, a little toward e. Not "sheep".
 Vowels: ee vs i|sheep|Long, tense ee: smile and hold it.
@@ -854,6 +841,99 @@ function ipaInfo(sym){
   }
   return null;
 }
+/* ---- Azure's sounds mapped onto the card's IPA, so each symbol can be coloured by its score ----
+   Azure lists the sounds it expected, word by word; the card's IPA comes from Wiktionary. The two
+   mostly agree, but not always (ɚ vs ɝ, ɑ vs ɔ, a tap for t), so they are lined up like a diff. */
+const SOUND_CLASSES = [["ɚ","ɝ"],["ɑ","ɔ"],["i","iː"],["u","uː"],["ə","ʌ"],["ɾ","t","d"],["n̩","n"],["l̩","l"],["ʔ","t"]];
+const VOWELS = /^[aeiouæɑɒɔəɚɛɜɝɪʊʌɐ]/;
+function soundCost(a, b){
+  if (a === b) return 0;
+  if (SOUND_CLASSES.some(c => c.includes(a) && c.includes(b))) return 0.3;
+  return VOWELS.test(a) === VOWELS.test(b) ? 1 : 2.5;
+}
+/* card: [key, …] from the IPA; azure: [{key, score, heard}, …]. Returns one Azure sound (or null) per card sound. */
+function alignSounds(card, azure){
+  const n = card.length, m = azure.length, D = [];
+  for (let i = 0; i <= n; i++){ D.push(new Array(m + 1).fill(0)); D[i][0] = i; }
+  for (let j = 0; j <= m; j++) D[0][j] = j;
+  for (let i = 1; i <= n; i++) for (let j = 1; j <= m; j++)
+    D[i][j] = Math.min(D[i-1][j] + 1, D[i][j-1] + 1, D[i-1][j-1] + soundCost(card[i-1], azure[j-1].key));
+  const out = new Array(n).fill(null);
+  let i = n, j = m;
+  while (i > 0 && j > 0){
+    const c = soundCost(card[i-1], azure[j-1].key);
+    if (D[i][j] === D[i-1][j-1] + c){ if (c <= 1) out[i-1] = azure[j-1]; i--; j--; }
+    else if (D[i][j] === D[i-1][j] + 1) i--;
+    else j--;
+  }
+  return out;
+}
+/* ---- How to fix a sound, written for Spanish speakers. "target>heard"; "target>*" for any other sound ---- */
+const FIX = {
+  "v>b": "Your lips touched, making a b. Rest your upper teeth on your lower lip and buzz.",
+  "v>f": "Add your voice: same position as f, but buzz.",
+  "b>v": "Close your lips fully, then open them: a firm b, even between vowels.",
+  "ɪ>i": "Too tense, like Spanish i. Relax and shorten it, a little toward e: ship, not sheep.",
+  "ɪ>iː": "Too tense, like Spanish i. Relax and shorten it, a little toward e: ship, not sheep.",
+  "ɪ>ɛ": "Too open. Close your mouth a little: between Spanish i and e.",
+  "iː>ɪ": "Too short and loose. Smile, tense your lips and hold it longer: sheep, not ship.",
+  "i>ɪ": "Too loose. Smile and tense it, like Spanish i.",
+  "æ>*": "Open your jaw as for a, but keep your tongue forward as for e.",
+  "ʌ>*": "Too much like a Spanish a or o. Keep your jaw half open and relaxed: a short, neutral 'uh'.",
+  "ɑ>ʌ": "Open your jaw more: a long, wide 'ah' like the a in 'padre'.",
+  "ɑ>oʊ": "Don't round your lips: a wide-open 'ah', no o.",
+  "ʊ>u": "Too tight, like Spanish u. Relax your lips and make it shorter: full, not fool.",
+  "ʊ>uː": "Too tight, like Spanish u. Relax your lips and make it shorter: full, not fool.",
+  "uː>ʊ": "Round and tighten your lips, and hold it longer: fool, not full.",
+  "u>ʊ": "Round and tighten your lips, like Spanish u.",
+  "ə>*": "Too strong. Unstressed, it shrinks to a quick, weak 'uh', whatever the spelling.",
+  "ɚ>*": "Not a vowel plus r: curl your tongue back from the start, as one sound (water).",
+  "ɝ>*": "Not a vowel plus r: curl your tongue back from the start, as one sound (bird ≈ 'brd').",
+  "eɪ>ɛ": "Glide: start at e and move toward i, like 'rey'.",
+  "oʊ>ɔ": "Glide: start at o and close toward u, like 'ou'.",
+  "oʊ>ɑ": "Round your lips and glide from o toward u, like 'ou'.",
+  "aɪ>ɑ": "Glide to the end: a → i, like 'hay'.",
+  "aʊ>ɑ": "Glide to the end: a → u, like 'causa'.",
+  "ʃ>t͡ʃ": "There's a t-stop at the start (ch). Keep the air flowing from the start, with no stop: shh.",
+  "t͡ʃ>ʃ": "Start with your tongue touching the roof of your mouth, like t, then release: ch.",
+  "d͡ʒ>j": "Start with a d: tongue touching just behind your upper teeth, then release into a buzzing sh.",
+  "d͡ʒ>ʒ": "Start with a d: tongue touching just behind your upper teeth, then release.",
+  "d͡ʒ>t͡ʃ": "Add your voice: a ch with buzz.",
+  "j>d͡ʒ": "Too strong, almost a 'j'. Don't let your tongue touch the roof of your mouth: a soft y.",
+  "j>ʒ": "Too strong. Don't let your tongue touch the roof of your mouth: a soft y.",
+  "z>s": "No buzz. Tongue as for s, but let your voice vibrate: feel it in your throat.",
+  "ʒ>ʃ": "Add your voice: a buzzing sh.",
+  "ʒ>d͡ʒ": "No stop at the start: let the air flow, a buzzing sh.",
+  "θ>t": "Your tongue stopped the air. Put the tip between your teeth and blow, like Spain's z.",
+  "θ>s": "Tongue too far back. Put the tip between your teeth and blow, like Spain's z.",
+  "θ>f": "Use your tongue, not your lip: tip between your teeth, then blow.",
+  "ð>d": "Too hard. Tongue tip lightly on your teeth, air flowing, like the soft d in 'cada'.",
+  "ð>z": "Your tongue is behind your teeth. Move the tip between them.",
+  "ð>θ": "Add your voice: the same sound with a buzz.",
+  "ŋ>n": "Raise the back of your tongue, like the n in 'tengo', and don't add a g after it.",
+  "n>ŋ": "Use the tip of your tongue behind your teeth, not the back of your tongue.",
+  "ɹ>l": "Your tongue touched the roof of your mouth. Curl it back without touching anything.",
+  "ɹ>w": "Don't just round your lips: curl the tip of your tongue back too.",
+  "l>ɹ": "Touch the ridge behind your upper teeth with the tip of your tongue.",
+  "h>*": "Only a soft breath, much softer than Spanish j.",
+  "p>b": "Add a puff of air: hold a hand in front of your mouth and feel it on 'p'.",
+  "t>d": "Add a puff of air: hold a hand in front of your mouth and feel it on 't'.",
+  "k>ɡ": "Add a puff of air: hold a hand in front of your mouth and feel it on 'k'.",
+  "s>z": "Too much buzz here: a plain s, no voice.",
+  "s>ʃ": "Keep your tongue forward and your lips flat: s, not sh."
+};
+/* The tip for one weak sound. Last sounds of a word that came out very weak were probably dropped. */
+function fixTip(sym, heard, last){
+  const t = ipaKey(sym), h = heard ? ipaKey(heard) : "";
+  if (h && h !== t){
+    const tip = FIX[`${t}>${h}`] || FIX[`${t}>*`];
+    if (tip) return tip;
+  }
+  if (last && !VOWELS.test(t))
+    return `Say the final ${sym} clearly: it's easy to drop at the end of a word.`;
+  const info = ipaInfo(sym);
+  return info ? info.tip : "";
+}
 /* ==================== END LOGIC ==================== */
 
 /* ==================== STORAGE ==================== */
@@ -938,9 +1018,9 @@ async function loadModelAudio(){
   await loadScoreBaseline();
   renderCredits();
   if (cur){
-    const unlocked = document.getElementById("listen-first").hidden;   // plays were already unlocked for this card
+    const unlocked = cur.unlocked;   // plays were already unlocked for this card
     renderSources();
-    if (unlocked) document.querySelectorAll("#sources .src").forEach(b => b.disabled = false);
+    if (unlocked) document.querySelectorAll("#sources .src:not(.none)").forEach(b => b.disabled = false);
   }
   pickVoice();
   if (cur) preloadModel(cur.card.de);
@@ -1176,7 +1256,6 @@ let scoreSeq = 0;
 async function scoreTake(pcm, sr, forCard){
   const id = ++scoreSeq;
   const panel = document.getElementById("score");
-  panel.hidden = false;
   panel.innerHTML = `<p class="scoremsg">Scoring…</p>`;
   let result;
   try{
@@ -1197,6 +1276,13 @@ async function scoreTake(pcm, sr, forCard){
   renderScore(result);
 }
 const scoreClass = v => v === null ? "" : v >= 80 ? "hi" : v >= 60 ? "mid" : "lo";
+function scoreIdle(){
+  const panel = document.getElementById("score");
+  const msg = scoringOn() ? "Your score appears here after you record." :
+              store.settings.score ? "Scoring isn't set up yet (Settings → Score my recordings). Until then, listen and rate by ear." :
+              "Scoring is off. Listen and rate by ear.";
+  panel.innerHTML = `<p class="scoremsg">${msg}</p>`;
+}
 function renderScore(r){
   const panel = document.getElementById("score");
   rateBtns.forEach(b => b.classList.remove("suggested"));
@@ -1206,43 +1292,56 @@ function renderScore(r){
     panel.innerHTML = `<p class="scoremsg err">${why}</p>`;
     return;
   }
-  const base = baseline[cur.card.de] || {};
-  const doubtful = r.words.filter(w => w.score !== null && w.score < UNRELIABLE_NOTE && base[normWord(w.word)] !== undefined && base[normWord(w.word)] < UNRELIABLE_NOTE);
-  const doubtSet = new Set(doubtful.map(w => normWord(w.word)));
   const sug = suggestRating(r.overall);
   if (sug) rateBtns.forEach(b => b.classList.toggle("suggested", +b.dataset.r === sug));
-  const words = r.words.map(w => {
-    const tag = w.error === "Omission" ? `<span class="wtag">missing</span>` : w.error === "Insertion" ? `<span class="wtag">extra</span>` : "";
-    const bars = w.phones.length ? `<span class="phones" aria-label="Sound scores ${w.phones.join(", ")}">${w.phones.map(p => `<i class="${scoreClass(p)}" style="height:${Math.max(12, p)}%"></i>`).join("")}</span>` : "";
-    const mark = doubtSet.has(normWord(w.word)) ? `<span class="unrel" title="The scorer is unreliable on this word">*</span>` : "";
-    return `<span class="wchip ${w.error === "Omission" ? "omit" : scoreClass(w.score)}"><b>${w.word}</b>${mark}${w.score !== null && w.error !== "Omission" ? `<span class="wsc">${w.score}</span>` : ""}${tag}${bars}</span>`;
-  }).join("");
-  const stat = (l, v) => v === null ? "" : `<span><b>${v}</b>${l}</span>`;
+  // colour the card's IPA sound by sound
+  const e = ipaCards[cur.card.de];
+  const azure = [];
+  for (const w of r.words) if (w.error !== "Insertion") for (const ph of (w.sounds || [])) if (ph.sym) azure.push({ key: ipaKey(ph.sym), score: ph.score, heard: ph.heard });
+  cur.phScores = e ? alignSounds(tokenizeIpa(e.ipa).filter(t => !t.mark && !t.space).map(t => ipaKey(t.sym)), azure) : [];
+  if (cur.revealed) renderIpa();
+  cur.issues = soundIssues(r);
+  cur.issueAt = 0;
+  const stat = (l, v) => `<span><b>${v ?? "–"}</b><small>${l}</small></span>`;
   panel.innerHTML = `
     <div class="shead">
-      <span class="sbig ${scoreClass(r.overall)}" title="Overall score. The dot above a rating button is the suggested rating; your rating decides.">${r.overall ?? "–"}</span>
-      <div class="sbody">
-        <span class="sstats">${stat("accuracy", r.accuracy)}${stat("fluency", r.fluency)}${stat("complete", r.completeness)}</span>
-        <div class="words" title="Bars = each sound in order">${words}</div>
-      </div>
+      <span class="sbig ${scoreClass(r.overall)}" title="Overall score. The dot on a rating button is the suggested rating; your rating decides.">${r.overall ?? "–"}</span>
+      <span class="sstats">${stat("Accuracy", r.accuracy)}${stat("Fluency", r.fluency)}${stat("Complete", r.completeness)}</span>
     </div>
-    ${doubtful.length ? `<p class="scorewarn">* Azure's score is doubtful here: even its own model voice only gets ${doubtful.map(w => `${w.word} ${base[normWord(w.word)]}`).join(", ")}. Trust your ear, and treat the suggested rating as too low.</p>` : ""}
-    ${soundTips(r)}`;
+    <div class="issue" id="issue"></div>`;
+  renderIssue();
 }
-/* The weakest sounds, and what Azure heard instead: "In very, [v] sounded like [b]". */
-function soundTips(r){
-  const tips = [];
-  for (const w of r.words) for (const ph of (w.sounds || [])){
-    if (ph.score === null || ph.score >= 60 || !ph.sym) continue;
-    tips.push({ w: w.word, ...ph, same: ipaKey(ph.heard) === ipaKey(ph.sym) });
+/* What to work on: missing words first, then the weakest sounds (below 60), each with a tip. */
+function soundIssues(r){
+  const out = [];
+  for (const w of r.words) if (w.error === "Omission") out.push({ score: -1, line: `Azure didn't hear <b>${w.word}</b>.`, fix: "Say every word, even the short ones." });
+  const weak = [];
+  for (const w of r.words){
+    const snd = (w.sounds || []).filter(ph => ph.sym);
+    snd.forEach((ph, i) => {
+      if (ph.score === null || ph.score >= 60) return;
+      const heard = ph.heard && ipaKey(ph.heard) !== ipaKey(ph.sym) ? ph.heard : "";
+      const info = ipaInfo(ph.sym);
+      weak.push({ score: ph.score,
+        line: `<b>${w.word}</b>: <span class="ipa-s">[${ph.sym}]</span>${info && info.name !== ph.sym ? ` ${info.name}` : ""} ` +
+              (heard ? `sounded like <span class="ipa-s">[${heard}]</span>` : "was unclear"),
+        fix: fixTip(ph.sym, heard, i === snd.length - 1 && ph.score < 40) });
+    });
   }
-  if (!tips.length) return "";
-  tips.sort((a, b) => a.score - b.score);
-  const name = sym => { const i = ipaInfo(sym); return i && i.name !== sym ? ` (${i.name})` : ""; };
-  const items = tips.slice(0, 2).map(t => t.heard && !t.same
-    ? `<li>In <b>${t.w}</b>, <span class="ipa-s">[${t.sym}]</span>${name(t.sym)} sounded like <span class="ipa-s">[${t.heard}]</span>${name(t.heard)}.</li>`
-    : `<li>In <b>${t.w}</b>, <span class="ipa-s">[${t.sym}]</span>${name(t.sym)} was unclear.</li>`);
-  return `<ul class="soundtips">${items.join("")}</ul>`;
+  weak.sort((a, b) => a.score - b.score);
+  return out.concat(weak);
+}
+function renderIssue(){
+  const box = document.getElementById("issue");
+  if (!box || !cur) return;
+  const list = cur.issues || [];
+  box.classList.toggle("clear", !list.length);
+  if (!list.length){ box.innerHTML = `<div class="il"><span class="txt">Every sound was clear.</span></div>`; return; }
+  const it = list[cur.issueAt % list.length];
+  box.innerHTML = `<div class="il"><span class="txt">${it.line}</span>${list.length > 1 ? `<button type="button" class="pager" aria-label="Next tip">${cur.issueAt % list.length + 1}/${list.length} ›</button>` : ""}</div>
+    <div class="fix">${it.fix}</div>`;
+  const pg = box.querySelector(".pager");
+  if (pg) pg.onclick = () => { cur.issueAt++; renderIssue(); };
 }
 const ipaKey = sym => { const i = sym && ipaInfo(sym); return i ? i.key : sym; };
 function stopRecording(){
@@ -1284,7 +1383,7 @@ function playMe(){
 }
 const wait = ms => new Promise(r => setTimeout(r, ms));
 /* ---- Model sources: native US speaker (Wiktionary), Azure, Phone ---- */
-const SOURCE_LABEL = { us: "US speaker", ca: "Canadian", uk: "British", azure: "AI" };   // only recordings: no phone voice
+const SOURCE_LABEL = { us: "US speaker", ca: "Canadian", uk: "British", azure: "AI voice" };   // only recordings: no phone voice
 /* A card has at most one native recording: American, else Canadian, else British (tools/build_cards.py).
    Auto-compare plays an American or Canadian one; a British one only plays when tapped, and the AI voice
    (American) plays by itself instead, since the app teaches the American accent. */
@@ -1325,15 +1424,24 @@ function playFileOn(el, url){
 function renderSources(){
   const box = document.getElementById("sources");
   box.innerHTML = "";
-  for (const id of sourcesFor(cur.card)){
+  const ids = sourcesFor(cur.card);
+  if (ids.length === 1 && ids[0] === "azure"){   // keep the native slot, so the buttons never change size or place
+    const none = document.createElement("button");
+    none.type = "button"; none.className = "src none"; none.disabled = true;
+    none.innerHTML = `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>No native</span>`;
+    none.title = "No native recording of this word on Wiktionary";
+    box.appendChild(none);
+  }
+  for (const id of ids){
     const b = document.createElement("button");
     b.type = "button"; b.className = "src"; b.dataset.src = id; b.disabled = true;
     const n = (nativeCards[cur.card.de] || {})[id];
-    b.innerHTML = `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>${SOURCE_LABEL[id]}` +
-                  (n && nativeCards[cur.card.de].word !== cur.card.de ? ` <small>${nativeCards[cur.card.de].word}</small>` : "");
+    const said = n && nativeCards[cur.card.de].word !== cur.card.de ? nativeCards[cur.card.de].word : "";
+    b.innerHTML = `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>${SOURCE_LABEL[id]}</span>` +
+                  (said ? `<small class="doubt" style="color:var(--muted)">says “${said}”</small>` : "");
     b.title = n ? `${{ us: "American", ca: "Canadian", uk: "British" }[id]} speaker (${n.artist}, ${n.license}), word only` : "AI voice (Microsoft Azure)";
     if (id === "azure" && azureWeak[cur.card.de] && autoSource(cur.card) !== "azure"){
-      b.innerHTML += ` <small style="color:var(--warn)">doubtful</small>`;
+      b.innerHTML += `<small class="doubt">doubtful</small>`;
       b.title = "The AI voice scored low on this card, while the native speaker scored high: trust the native recording";
     }
     b.onclick = () => runSeq([id]);
@@ -1398,10 +1506,10 @@ function showNext(){
   document.getElementById("done").hidden = true;
   const item = queue[0];
   const card = CARDS.find(c => c.id === item.id);
-  cur = { item, card, rating: 0, recorded: 0, revealed: false };
+  cur = { item, card, rating: 0, recorded: 0, revealed: false, unlocked: false, phScores: null, issues: null };
   preloadModel(card.de);
   if (queue[1]) preloadModel(queue[1].id);
-  document.getElementById("ipa").hidden = true; document.getElementById("phtip").hidden = true;
+  document.getElementById("ipa").hidden = true; hideSoundTip();
   document.getElementById("c-group").textContent = card.group;
   document.getElementById("c-badge").textContent = item.isNew ? "New" : (item.failed ? "Again" : "Review");
   updateCardFlag();
@@ -1410,7 +1518,7 @@ function showNext(){
   cur.article = m ? m[1] : null;
   // hide the article until the first recording, so it isn't given away
   p.innerHTML = m ? `<span class="artslot" id="artslot" aria-label="article">?</span> ${m[2]}` : card.de;
-  p.classList.toggle("long", card.de.length > 18);
+  fitText(p, 34, 18);
   document.getElementById("meaning").textContent = "";
   recBtn.setAttribute("aria-label", "Record your pronunciation");
   setRecStatus("Tap the mic and say the word");
@@ -1419,12 +1527,11 @@ function showNext(){
   document.getElementById("listen-first").hidden = false;
   rateBtns.forEach(b => b.setAttribute("aria-pressed", "false"));
   document.getElementById("rubric").textContent = "How close was your pronunciation?";
-  document.getElementById("after").hidden = true;
   scoreSeq++;
-  const sp = document.getElementById("score"); sp.hidden = true; sp.innerHTML = "";
+  scoreIdle();
   rateBtns.forEach(b => b.classList.remove("suggested"));
   nextBtn.disabled = true;
-  nextBtn.textContent = "Next";
+  document.getElementById("nsched").textContent = "";
 }
 function revealArticle(){
   const slot = document.getElementById("artslot");
@@ -1441,12 +1548,14 @@ function ipaHtml(text, interactive){
   if (!e) return "";
   // group symbols into words so a word never breaks across lines and word gaps stay clear
   const words = [[]];
+  let k = 0;
   for (const t of tokenizeIpa(e.ipa)){
     if (t.space){ if (words[words.length-1].length) words.push([]); continue; }
     const info = ipaInfo(t.sym);
+    const idx = t.mark ? "" : ` data-i="${k++}"`;
     words[words.length-1].push(!interactive || !info
-      ? `<span class="${t.mark ? "ph mark" : ""}">${t.sym}</span>`
-      : `<button type="button" class="ph${t.mark ? " mark" : ""}" data-sym="${t.sym}">${t.sym}</button>`);
+      ? `<span class="${t.mark ? "ph mark" : "ph"}"${idx}>${t.sym}</span>`
+      : `<button type="button" class="ph${t.mark ? " mark" : ""}" data-sym="${t.sym}"${idx}>${t.sym}</button>`);
   }
   const ws = words.filter(w => w.length);
   if (!ws.length) return "";
@@ -1455,18 +1564,54 @@ function ipaHtml(text, interactive){
   return approx + ws.map(w => `<span class="w">${w.join("")}</span>`).join(interactive ? `<span class="gap"> </span>` : " ");
 }
 function renderIpa(){
-  const el = document.getElementById("ipa"), tip = document.getElementById("phtip");
+  const el = document.getElementById("ipa");
   const html = cur ? ipaHtml(cur.card.de, true) : "";
   el.innerHTML = html; el.hidden = !html;
-  tip.hidden = true; tip.innerHTML = "";
-  el.querySelectorAll(".ph").forEach(b => b.onclick = () => {
-    const info = ipaInfo(b.dataset.sym);
-    el.querySelectorAll(".ph.on").forEach(x => x.classList.remove("on"));
-    b.classList.add("on");
-    tip.innerHTML = info ? `<b>[${b.dataset.sym}] ${info.name}</b>: ${info.tip}` : "";
-    tip.hidden = !info;
+  hideSoundTip();
+  const scores = (cur && cur.phScores) || [];
+  el.querySelectorAll(".ph[data-i]").forEach(b => {
+    const a = scores[+b.dataset.i];
+    if (a && a.score !== null) b.classList.add("s-" + scoreClass(a.score));
   });
+  el.querySelectorAll("button.ph").forEach(b => b.onclick = ev => { ev.stopPropagation(); showSoundTip(b); });
+  fitText(el, 26, 15);
 }
+function showSoundTip(b){
+  const el = document.getElementById("ipa"), tip = document.getElementById("phtip");
+  if (b.classList.contains("on")){ hideSoundTip(); return; }
+  const info = ipaInfo(b.dataset.sym);
+  if (!info) return;
+  el.querySelectorAll(".ph.on").forEach(x => x.classList.remove("on"));
+  b.classList.add("on");
+  const a = b.dataset.i !== undefined && cur && cur.phScores ? cur.phScores[+b.dataset.i] : null;
+  let extra = "";
+  if (a && a.score !== null){
+    const heard = a.heard && ipaKey(a.heard) !== ipaKey(a.key) ? a.heard : "";
+    if (a.score < 80) extra = `<div class="heard">${heard ? `Sounded like <span class="ipa-s">[${heard}]</span>. ` : ""}${fixTip(b.dataset.sym, heard, false)}</div>`;
+  }
+  tip.innerHTML = `<button type="button" class="x" aria-label="Close">×</button>
+    <div class="t"><b><span class="ipa-s">[${b.dataset.sym}]</span> ${info.name}</b>${a && a.score !== null ? `<span class="sc" style="color:var(--s-${scoreClass(a.score)})">${a.score}</span>` : ""}</div>
+    <div>${info.tip}</div>${extra}`;
+  tip.querySelector(".x").onclick = hideSoundTip;
+  tip.hidden = false;
+}
+function hideSoundTip(){
+  const tip = document.getElementById("phtip");
+  tip.hidden = true; tip.innerHTML = "";
+  document.querySelectorAll("#ipa .ph.on").forEach(x => x.classList.remove("on"));
+}
+document.addEventListener("click", ev => { if (!ev.target.closest("#phtip")) hideSoundTip(); });
+/* Shrink one line of text until it fits its box, so long words never wrap or push things down. */
+function fitText(el, max, min){
+  el.style.fontSize = max + "px";
+  let size = max;
+  while (size > min && el.scrollWidth > el.clientWidth + 1){ size -= 1; el.style.fontSize = size + "px"; }
+}
+window.addEventListener("resize", () => {
+  if (!cur) return;
+  fitText(document.getElementById("prompt"), 34, 18);
+  if (!document.getElementById("ipa").hidden) fitText(document.getElementById("ipa"), 26, 15);
+});
 function renderSounds(){
   const groups = [
     ["Vowels", ["iː","ɪ","eɪ","ɛ","æ","ɑ","ʌ","ɔ","oʊ","ʊ","uː","ə","ɚ","ɝ"]],
@@ -1498,9 +1643,10 @@ function renderSounds(){
 }
 function unlockPlays(){
   revealArticle();
-  document.querySelectorAll("#sources .src").forEach(b => b.disabled = false);
+  document.querySelectorAll("#sources .src:not(.none)").forEach(b => b.disabled = false);
   playMeBtn.disabled = !myAudio;
   document.getElementById("listen-first").hidden = true;
+  if (cur) cur.unlocked = true;
 }
 const RUBRIC = {
   1: "Couldn't say it, or way off.",
@@ -1523,11 +1669,8 @@ function rate(r){
   const preview = schedule(store.cards[cur.card.id], r, today, cur.item.failed);
   document.getElementById("rubric").textContent = RUBRIC[r];
   const iv = preview.again ? 0 : preview.state.iv;
-  nextBtn.innerHTML = `Next <span class="nsched">· this card comes back ${iv <= 0 ? "later today" : fmtInterval(iv)}</span>`;
+  document.getElementById("nsched").textContent = "Back " + (iv <= 0 ? "later today" : fmtInterval(iv));
   document.getElementById("meaning").textContent = cur.card.en;
-  const hints = findHints(cur.card.de);
-  document.getElementById("hints").innerHTML = hints.map(h => `<li><span>${h}</span></li>`).join("");
-  document.getElementById("after").hidden = !hints.length;
   if (playMeBtn.disabled && !document.querySelector("#sources .src:not(:disabled)")) unlockPlays();
   nextBtn.disabled = false;
 }
@@ -1718,7 +1861,7 @@ document.getElementById("new-per-day").onchange = e => {
 };
 document.getElementById("autoplay").onchange = e => { store.settings.autoplay = e.target.checked; save(); };
 document.getElementById("trim").onchange = e => { store.settings.trim = e.target.checked; save(); };
-document.getElementById("score-on").onchange = e => { store.settings.score = e.target.checked; save(); };
+document.getElementById("score-on").onchange = e => { store.settings.score = e.target.checked; save(); if (cur && !cur.recorded) scoreIdle(); };
 document.getElementById("score-url").onchange = e => { store.settings.scoreUrl = e.target.value.trim(); save(); };
 document.getElementById("score-pass").onchange = e => { store.settings.scorePass = e.target.value; save(); };
 document.getElementById("score-test").onclick = async () => {
@@ -1779,6 +1922,7 @@ function show(view){
   if (view === "words") renderWords();
   if (view === "sounds") renderSounds();
   if (view === "settings"){ pickVoice(); renderStoreStatus(); }
+  if (view === "study") window.dispatchEvent(new Event("resize"));   // re-fit the word and IPA
 }
 document.querySelectorAll("nav.tabs button").forEach(b => {
   b.onclick = () => { const v = b.dataset.view; show(v); try{ history.replaceState(null, "", "#" + v); }catch(e){} window.scrollTo(0, 0); };
