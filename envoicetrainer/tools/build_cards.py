@@ -41,6 +41,11 @@ MANUAL_IPA = {"a record": "ə ˈɹɛkɚd", "to record": "tə ɹɪˈkɔɹd",
               "a present": "ə ˈpɹɛzənt", "to present": "tə pɹɪˈzɛnt"}
 # single words whose American IPA is only inside Wiktionary's audio template
 MANUAL_IPA_ONLY = {"hotel": "hoʊˈtɛl"}
+# cards whose US recording is filed under one sense of a word: card -> (Wiktionary page, sense in the file name)
+SENSE = {"live": ("live", "verb"), "does": ("does", "todo"),
+         "a record": ("record", "noun"), "to record": ("record", "verb"),
+         "a present": ("present", "noun"), "to present": ("present", "verb")}
+SENSE_KW = {"noun": "noun|n", "verb": "verb|v", "todo": "todo"}
 
 def cards():
     html = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
@@ -135,11 +140,12 @@ def us_ipa(section):
 def pron_lines(section):
     return [l.strip()[:220] for l in section.splitlines() if "{{IPA|" in l or "{{audio|" in l][:6]
 
-def us_audio(section, word):
-    """Commons file names of US recordings of exactly this word."""
+def us_audio(section, word, sense=None):
+    """Commons file names of US recordings of exactly this word (or of word-<sense>, like en-us-live-verb.ogg)."""
     files = []
     for line in section.splitlines():
-        for args in template_args(line, "audio"):
+        flat = re.sub(r"\{\{a\|[^{}]*\}\}", "", line)      # {{audio|…|3={{a|en|GA}}}}: drop the inner template
+        for args in template_args(flat, "audio"):
             vals = [a for a in args if a and a != "en"]
             if not vals: continue
             f = vals[0]
@@ -151,7 +157,9 @@ def us_audio(section, word):
             base = re.sub(r"\.(ogg|oga|wav|mp3|flac|opus)$", "", f, flags=re.I)
             base = re.sub(r"(?i)^(en-us-|LL-Q1860 \(eng\)-[^-]+-)", "", base)
             base = re.sub(r"\d+$", "", base).strip().replace("_", " ")
-            if base.casefold() == word.casefold() and f not in files: files.append(f)
+            same = base.casefold() == word.casefold() or (sense and re.fullmatch(
+                rf"{re.escape(word)}[\s_\-(]+(?:{SENSE_KW[sense]})\)?", base, re.I))
+            if same and f not in files: files.append(f)
     return sorted(files, key=lambda f: 0 if f.lower().startswith("en-us-") else 1)
 
 # ---------- Azure ----------
@@ -256,7 +264,7 @@ def pick_native(word, st, info, key, region):
             mp3 = to_mp3(raw, f)
             d = duration(mp3)
             if not 0.2 <= d <= 4: tried[f] = f"rejected: {d:.1f} s long"; continue
-            score = assess(word, to_wav16k(mp3), key, region)
+            score = assess(st.get("say", word), to_wav16k(mp3), key, region)
         except Exception as e:
             tried[f] = f"error: {e}"; continue
         if score is None or score < PASS:
@@ -286,16 +294,19 @@ def main():
 
     # 1. Wiktionary: IPA and the US audio files (re-read on a run's first round; reused while it loops)
     if not (os.environ.get("REUSE_WIKT") and all("ipa" in state[w] for w in words)):
-        single = [w for w in words if w not in MANUAL_IPA]
+        single = sorted({w for w in words if w not in MANUAL_IPA} | {SENSE[w][0] for w in words if w in SENSE})
         pages = {}
         for i in range(0, len(single), 20):
             pages.update(wikitext(single[i:i + 20])); time.sleep(1)
         for w in words:
+            page, sense = SENSE.get(w, (w, None))
+            if page != w: state[w]["say"] = page        # the recording says only "record"
+            else: state[w].pop("say", None)
             if w in MANUAL_IPA:
-                state[w].update(ipa=MANUAL_IPA[w], cands=[]); continue
+                state[w].update(ipa=MANUAL_IPA[w], cands=us_audio(english_section(pages.get(page)), page, sense)); continue
             sec = english_section(pages.get(w))
             state[w]["ipa"] = MANUAL_IPA_ONLY.get(w) or us_ipa(sec)
-            state[w]["cands"] = us_audio(sec, w)
+            state[w]["cands"] = us_audio(sec, w, sense)
             state[w]["pron"] = pron_lines(sec)       # raw Wiktionary lines, to check the choice
     print(f"IPA for {sum(1 for w in words if state[w]['ipa'])} of {len(words)} cards", flush=True)
 
@@ -331,7 +342,7 @@ def main():
     json.dump({"voice": VOICE, "files": {w: state[w]["azure"] for w in words}},
               open(os.path.join(AUDIO, "manifest.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump({"source": "Wiktionary / Wikimedia Commons, US recordings", "cards":
-               {w: {"word": w, "us": state[w]["native"]} for w in words if state[w].get("native")}},
+               {w: {"word": state[w].get("say", w), "us": state[w]["native"]} for w in words if state[w].get("native")}},
               open(os.path.join(NATIVE, "manifest.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump({"source": "en.wiktionary.org (CC BY-SA), General American", "cards":
                {w: {"ipa": state[w]["ipa"], "approx": False} for w in words if state[w].get("ipa")}},
