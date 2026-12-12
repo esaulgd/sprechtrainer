@@ -31,6 +31,7 @@
   --warn:#b45309; --warn-soft:#fdf0e1;
   --r1:#c42640; --r2:#d9622b; --r3:#b8860b; --r4:#4f9a3c; --r5:#1c7547;
   --s-hi:#1c7547; --s-mid:#c27a00; --s-lo:#c42640;
+  --me:#6a4fb6; --me-soft:#f2eefb; --me-line:#ddd3f3;
   --display:"Source Sans 3", -apple-system, "Helvetica Neue", Arial, sans-serif;
   --body:"Source Sans 3", -apple-system, "Helvetica Neue", Arial, sans-serif;
   --ipafont:"Source Sans 3","Doulos SIL","Charis SIL","Noto Sans","Segoe UI",sans-serif;
@@ -44,6 +45,7 @@
     --warn:#f2a54a; --warn-soft:#3a2914;
     --r1:#ff6b80; --r2:#ff9a5c; --r3:#e8c547; --r4:#8fd473; --r5:#4cc488;
     --s-hi:#4cc488; --s-mid:#f0b43c; --s-lo:#ff6b80;
+    --me:#b8a4ff; --me-soft:#231f33; --me-line:#3a3254;
     color-scheme: dark;
   }
 }
@@ -53,6 +55,7 @@
   --warn:#f2a54a; --warn-soft:#3a2914;
   --r1:#ff6b80; --r2:#ff9a5c; --r3:#e8c547; --r4:#8fd473; --r5:#4cc488;
   --s-hi:#4cc488; --s-mid:#f0b43c; --s-lo:#ff6b80;
+  --me:#b8a4ff; --me-soft:#231f33; --me-line:#3a3254;
   color-scheme: dark;
 }
 *{box-sizing:border-box}
@@ -140,6 +143,12 @@ section.view{padding:10px 0 32px}
 .src.last{border-color:var(--accent);background:var(--accent-soft)}
 .pbtn.playing,.src.playing{box-shadow:inset 0 0 0 2px var(--accent)}
 .src.none{border-style:dashed;background:none}
+/* your own recording: a soft violet, so it reads differently from the model recordings */
+#play-me{background:var(--me-soft);border-color:var(--me-line);color:var(--me)}
+#play-me svg{color:var(--me)}
+#play-me:disabled{background:var(--bg);border-color:var(--line);color:var(--ink)}
+#play-me:disabled svg{color:var(--muted)}
+#play-me.playing{box-shadow:inset 0 0 0 2px var(--me)}
 .recstatus{font-size:13px;color:var(--muted);margin:6px 0 0;height:18px;line-height:18px;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-variant-numeric:tabular-nums}
 .recstatus.err{color:var(--warn);font-weight:600}
 
@@ -429,7 +438,7 @@ input[type=checkbox]{width:20px;height:20px;accent-color:var(--accent)}
    The word is the card's id: fixing a typo resets that card.
    (Inside the app a card is { id, group, de: the word, en: the note }: the field names come from Sprechtrainer.)
    tools/build_cards.py reads this list to fetch the IPA and the recordings. */
-const APP_VERSION = "0.8";
+const APP_VERSION = "0.9";
 
 const VOCAB_RAW = `Vowels: ee vs i|ship|Short, relaxed i, a little toward e. Not "sheep".
 Vowels: ee vs i|sheep|Long, tense ee: smile and hold it.
@@ -1162,9 +1171,8 @@ async function startRecording(){
       myUrl = URL.createObjectURL(playable);
       myAudio = new Audio(myUrl);
       cur.recorded = (cur.recorded || 0) + 1;
-      const take = cur.recorded > 1 ? `Take ${cur.recorded}. ` : "";
-      if (silent) setRecStatus(`${take}That sounded silent. Check your mic, or tap to try again.`, true);
-      else setRecStatus(`${take}Tap the mic to try again.`);
+      if (silent) setRecStatus("That sounded silent. Check your mic, or tap to try again.", true);
+      else setRecStatus("Tap the mic to try again.");
       unlockPlays();
       if (store.settings.autoplay && !silent) runSeq(["me", autoSource(cur.card)]);
       if (scoringOn() && pcm && !silent) scoreTake(pcm, sr, forCard);
@@ -1288,7 +1296,7 @@ function renderScore(r){
   rateBtns.forEach(b => b.classList.remove("suggested"));
   if (!r.ok){
     const why = { NoMatch: "Azure couldn't make out the words. Try again a bit louder or closer.",
-                  InitialSilenceTimeout: "Azure heard only silence.", BabbleTimeout: "Too much background noise." }[r.reason] || "Azure couldn't score this take.";
+                  InitialSilenceTimeout: "Azure heard only silence.", BabbleTimeout: "Too much background noise." }[r.reason] || "Azure couldn't score this recording.";
     panel.innerHTML = `<p class="scoremsg err">${why}</p>`;
     return;
   }
