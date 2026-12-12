@@ -56,15 +56,25 @@
    "en-us-live-verb.ogg"
   ],
   "azure": "0571a3d762fd.mp3",
-  "tried": {},
-  "native_done": true,
+  "tried": {
+   "en-us-live-verb.ogg": "ok: 100"
+  },
   "pron": [
    "* {{IPA|en|/ˈlɪv/|[ˈlɪv]}}",
    "** {{audio|en|en-us-live-verb.ogg|a=US}}",
    "* {{IPA|en|/ˈlaɪ̯v/|[ˈlaɪ̯v]}}",
    "** {{audio|en|en-us-live-adj.ogg|a=US}}",
    "** {{IPA|en|/ˈlaːv/|[ˈlaːv]|a=Southern US,ZA}}"
-  ]
+  ],
+  "native": {
+   "file": "native/5498490b50fa.mp3",
+   "source": "en-us-live-verb.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-live-verb.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "leave": {
   "ipa": "ˈliːv",
@@ -524,7 +534,6 @@
    "en-us-does-todo.ogg"
   ],
   "azure": "14b921d6f5d3.mp3",
-  "native_done": true,
   "pron": [
    "* {{IPA|en|/dəz/|/dz/|q=weak form}}",
    "* {{IPA|en|/dʌz/|q=strong form}}, {{enPR|dŭz}}",
@@ -532,7 +541,19 @@
    "* {{IPA|en|/dʊz/|a=Northern England,Dublin}}",
    "* {{enPR|dōz|a=RP}}, {{IPA|en|/dəʊz/}}",
    "* {{enPR|dōz|a=GA}}, {{IPA|en|/doʊz/}}"
-  ]
+  ],
+  "tried": {
+   "en-us-does-todo.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/09e1f577df64.mp3",
+   "source": "en-us-does-todo.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-does-todo.ogg",
+   "artist": "Dvortygirl",
+   "license": "Public domain",
+   "score": 100
+  },
+  "native_done": true
  },
  "full": {
   "ipa": "fʊl",
@@ -2304,7 +2325,6 @@
    "en-us-hotel.ogg"
   ],
   "azure": "79a66157b224.mp3",
-  "native_done": true,
   "pron": [
    "** {{IPA|en|a=RP|/həʊˈtɛl/|/əʊˈtɛl/}}",
    "** {{IPA|en|/hɒˈtɛl/|a=Northumbria}}",
@@ -2312,7 +2332,19 @@
    "* {{IPA|en|a=Southern US|/ˈhoʊ.tɛl/}}",
    "* {{IPA|en|a=Canada|/hoːˈtɛl/}}",
    "* {{IPA|en|a=North India|/ˈhoː.ʈəl/|/hoːˈʈɛːl/|/hoːˈʈeːl/}}"
-  ]
+  ],
+  "tried": {
+   "en-us-hotel.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/5b72cdb34125.mp3",
+   "source": "en-us-hotel.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-hotel.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 100
+  },
+  "native_done": true
  },
  "hour": {
   "ipa": "aʊɚ",
@@ -3024,8 +3056,19 @@
    "en-us-record-noun.ogg"
   ],
   "azure": "86a3f8bcbb3a.mp3",
-  "native_done": true,
-  "say": "record"
+  "say": "record",
+  "tried": {
+   "en-us-record-noun.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/b2ffdd3aad19.mp3",
+   "source": "en-us-record-noun.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-record-noun.ogg",
+   "artist": "Dvortygirl",
+   "license": "Public domain",
+   "score": 100
+  },
+  "native_done": true
  },
  "to record": {
   "ipa": "tə ɹɪˈkɔɹd",
@@ -3033,8 +3076,19 @@
    "en-us-record-verb.ogg"
   ],
   "azure": "99f20792376b.mp3",
-  "native_done": true,
-  "say": "record"
+  "say": "record",
+  "tried": {
+   "en-us-record-verb.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/e4b195a81335.mp3",
+   "source": "en-us-record-verb.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-record-verb.ogg",
+   "artist": "Dvortygirl",
+   "license": "Public domain",
+   "score": 100
+  },
+  "native_done": true
  },
  "a present": {
   "ipa": "ə ˈpɹɛzənt",
@@ -3050,8 +3104,19 @@
    "en-us-present-verb2.ogg"
   ],
   "azure": "bcfaf6059a57.mp3",
-  "native_done": true,
-  "say": "present"
+  "say": "present",
+  "tried": {
+   "en-us-present-verb1.ogg": "ok: 98"
+  },
+  "native": {
+   "file": "native/f49c3c5beaac.mp3",
+   "source": "en-us-present-verb1.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-us-present-verb1.ogg",
+   "artist": "Dvortygirl",
+   "license": "CC BY-SA 3.0",
+   "score": 98
+  },
+  "native_done": true
  },
  "economy": {
   "ipa": "iˈkɑ.nə.mi",

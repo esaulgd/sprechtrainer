@@ -23,6 +23,17 @@
     "score": 100
    }
   },
+  "live": {
+   "word": "live",
+   "us": {
+    "file": "native/5498490b50fa.mp3",
+    "source": "en-us-live-verb.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-live-verb.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
   "leave": {
    "word": "leave",
    "us": {
@@ -207,6 +218,17 @@
     "page": "https://commons.wikimedia.org/wiki/File:En-us-country.ogg",
     "artist": "Dvortygirl",
     "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
+  "does": {
+   "word": "does",
+   "us": {
+    "file": "native/09e1f577df64.mp3",
+    "source": "en-us-does-todo.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-does-todo.ogg",
+    "artist": "Dvortygirl",
+    "license": "Public domain",
     "score": 100
    }
   },
@@ -925,6 +947,17 @@
     "score": 99
    }
   },
+  "hotel": {
+   "word": "hotel",
+   "us": {
+    "file": "native/5b72cdb34125.mp3",
+    "source": "en-us-hotel.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-hotel.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 100
+   }
+  },
   "hour": {
    "word": "hour",
    "us": {
@@ -1220,6 +1253,39 @@
     "artist": "Dvortygirl",
     "license": "CC BY-SA 3.0",
     "score": 99
+   }
+  },
+  "a record": {
+   "word": "record",
+   "us": {
+    "file": "native/b2ffdd3aad19.mp3",
+    "source": "en-us-record-noun.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-record-noun.ogg",
+    "artist": "Dvortygirl",
+    "license": "Public domain",
+    "score": 100
+   }
+  },
+  "to record": {
+   "word": "record",
+   "us": {
+    "file": "native/e4b195a81335.mp3",
+    "source": "en-us-record-verb.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-record-verb.ogg",
+    "artist": "Dvortygirl",
+    "license": "Public domain",
+    "score": 100
+   }
+  },
+  "to present": {
+   "word": "present",
+   "us": {
+    "file": "native/f49c3c5beaac.mp3",
+    "source": "en-us-present-verb1.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-us-present-verb1.ogg",
+    "artist": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "score": 98
    }
   },
   "economy": {

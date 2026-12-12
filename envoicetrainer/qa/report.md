@@ -1,12 +1,12 @@
 # EnVoice Trainer card data
 
-157 cards. IPA for 157. 137 have a native US recording, 20 have none (Azure only), 0 still pending.
+157 cards. IPA for 157. 143 have a native US recording, 14 have none (Azure only), 0 still pending.
 
 | Card | IPA | Native |
 |---|---|---|
 | ship | ʃɪp | 100 |
 | sheep | ˈʃiːp | 100 |
-| live | ˈlɪv | none on Wiktionary |
+| live | ˈlɪv | 100 |
 | leave | ˈliːv | 100 |
 | sit | sɪt | 99 |
 | seat | siːt | 100 |
@@ -25,7 +25,7 @@
 | money | ˈmʌn.i | 100 |
 | love | lʌv | 100 |
 | country | ˈkʌntɹi | 100 |
-| does | doʊz | none on Wiktionary |
+| does | doʊz | 100 |
 | full | fʊl | 100 |
 | fool | ful | none on Wiktionary |
 | pull | pʊl | 100 |
@@ -97,7 +97,7 @@
 | who | hu | 100 |
 | whole | hoʊl | 100 |
 | hungry | ˈhʌŋ.ɡɹi | 99 |
-| hotel | hoʊˈtɛl | none on Wiktionary |
+| hotel | hoʊˈtɛl | 100 |
 | hour | aʊɚ | 98 |
 | honest | ˈɑ.nɪst | 100 |
 | walked | wɔkt | 100 |
@@ -126,10 +126,10 @@
 | photograph | ˈfoʊ.təˌɡɹæf | 100 |
 | photography | fəˈtɑ.ɡɹə.fi | 99 |
 | photographer | fəˈtɑ.ɡɹə.fɚ | none on Wiktionary |
-| a record | ə ˈɹɛkɚd | none on Wiktionary |
-| to record | tə ɹɪˈkɔɹd | none on Wiktionary |
+| a record | ə ˈɹɛkɚd | 100 |
+| to record | tə ɹɪˈkɔɹd | 100 |
 | a present | ə ˈpɹɛzənt | none on Wiktionary |
-| to present | tə pɹɪˈzɛnt | none on Wiktionary |
+| to present | tə pɹɪˈzɛnt | 98 |
 | economy | iˈkɑ.nə.mi | 97 |
 | economic | ˌɛkəˈnɑmɪk | 100 |
 | determine | dɪˈtɝmɪn | 100 |
