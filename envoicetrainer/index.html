@@ -380,7 +380,7 @@ section.view{padding-top:2px}
         </select>
       </div>
       <div class="setrow">
-        <label for="autoplay">Auto-compare after recording<small>Plays your recording, then the US speaker (or the AI voice)</small></label>
+        <label for="autoplay">Auto-compare after recording<small>Plays your recording, then the US or Canadian speaker (else the AI voice)</small></label>
         <input type="checkbox" id="autoplay">
       </div>
       <div class="setrow">
@@ -425,7 +425,7 @@ section.view{padding-top:2px}
 
     <div class="panel">
       <h2>Keyboard shortcuts</h2>
-      <p class="status" style="margin:0">R record · M play me · O play the US speaker (or AI) · 1–5 rate · Enter next</p>
+      <p class="status" style="margin:0">R record · M play me · O play the native speaker (or AI) · 1–5 rate · Enter next</p>
     </div>
 
     <p class="foot">
@@ -442,7 +442,7 @@ section.view{padding-top:2px}
    The word is the card's id: fixing a typo resets that card.
    (Inside the app a card is { id, group, de: the word, en: the note }: the field names come from Sprechtrainer.)
    tools/build_cards.py reads this list to fetch the IPA and the recordings. */
-const APP_VERSION = "0.6";
+const APP_VERSION = "0.7";
 
 const VOCAB_RAW = `Vowels: ee vs i|ship|Short, relaxed i, a little toward e. Not "sheep".
 Vowels: ee vs i|sheep|Long, tense ee: smile and hold it.
@@ -964,7 +964,7 @@ async function loadScoreBaseline(){
       // A native recording that scores well shows the scorer handles the word fine:
       // the low score came from Azure's voice, so the word stops counting as unreliable.
       const n = nativeCards[r.text];
-      const ns = n && Math.max(...["us"].filter(k => n[k]).map(k => n[k].score || 0));
+      const ns = n && Math.max(...NATIVE_IDS.filter(k => n[k]).map(k => n[k].score || 0));
       if (ns) for (const w of n.word.split(/\s+/))
         if (words[normWord(w)] !== undefined) words[normWord(w)] = Math.max(words[normWord(w)], ns);
     }
@@ -992,12 +992,14 @@ function renderCredits(){
   if (!list) return;
   const rows = [];
   for (const [card, n] of Object.entries(nativeCards))
-    for (const id of ["us"]) if (n[id])
+    for (const id of NATIVE_IDS) if (n[id])
       rows.push(`<li>${n.word} (${SOURCE_LABEL[id]}): ${n[id].artist}, <a href="${n[id].page}">${n[id].license}</a></li>`);
   list.innerHTML = rows.join("");
   const c = Object.keys(nativeCards).length;
   document.getElementById("native-summary").textContent = c
-    ? `${c} cards have a recording by an American speaker from Wiktionary / Wikimedia Commons, used under these licenses:`
+    ? `${c} cards have a recording by a native speaker from Wiktionary / Wikimedia Commons (` +
+      NATIVE_IDS.map(id => [id, Object.values(nativeCards).filter(n => n[id]).length]).filter(([, k]) => k)
+        .map(([id, k]) => `${k} ${{ us: "American", ca: "Canadian", uk: "British" }[id]}`).join(", ") + `), used under these licenses:`
     : "No native recordings loaded yet.";
 }
 /* Audio files are downloaded ahead of time (the current and the next card) and kept in memory,
@@ -1014,7 +1016,7 @@ const readyUrl = url => { const v = audioBlobs.get(url); return typeof v === "st
 function preloadModel(text){
   if (modelFiles[text]) prefetchAudio("audio/" + modelFiles[text]);
   const n = nativeCards[text] || {};
-  if (n.us) prefetchAudio("audio/" + n.us.file);
+  for (const id of NATIVE_IDS) if (n[id]) prefetchAudio("audio/" + n[id].file);
 }
 function playModelFile(file){ return playFileOn(modelEl, "audio/" + file); }
 function speakModel(text){   // recorded Azure voice only; the phone's voice is never used
@@ -1282,17 +1284,21 @@ function playMe(){
 }
 const wait = ms => new Promise(r => setTimeout(r, ms));
 /* ---- Model sources: native US speaker (Wiktionary), Azure, Phone ---- */
-const SOURCE_LABEL = { us: "US speaker", azure: "AI" };   // only recordings: no phone voice
+const SOURCE_LABEL = { us: "US speaker", ca: "Canadian", uk: "British", azure: "AI" };   // only recordings: no phone voice
+/* A card has at most one native recording: American, else Canadian, else British (tools/build_cards.py).
+   Auto-compare plays an American or Canadian one; a British one only plays when tapped, and the AI voice
+   (American) plays by itself instead, since the app teaches the American accent. */
+const NATIVE_IDS = ["us", "ca", "uk"], AUTO_IDS = ["us", "ca"];
 function sourcesFor(card){
   const n = nativeCards[card.de] || {}, list = [];
-  for (const id of ["us"]) if (n[id]) list.push(id);
+  for (const id of NATIVE_IDS) if (n[id]) list.push(id);
   if (modelFiles[card.de]) list.push("azure");
   return list;
 }
-/* What plays by itself after a recording: the native US speaker; Azure only if there is no native one. */
+/* What plays by itself after a recording: the US (or Canadian) speaker; else the AI voice. */
 function autoSource(card){
   const n = nativeCards[card.de] || {};
-  return ["us"].find(id => n[id]) || "azure";
+  return AUTO_IDS.find(id => n[id]) || "azure";
 }
 function playSource(id, card){
   const n = nativeCards[card.de] || {};
@@ -1325,7 +1331,7 @@ function renderSources(){
     const n = (nativeCards[cur.card.de] || {})[id];
     b.innerHTML = `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>${SOURCE_LABEL[id]}` +
                   (n && nativeCards[cur.card.de].word !== cur.card.de ? ` <small>${nativeCards[cur.card.de].word}</small>` : "");
-    b.title = n ? `Native speaker (${n.artist}, ${n.license}), word only` : "AI voice (Microsoft Azure)";
+    b.title = n ? `${{ us: "American", ca: "Canadian", uk: "British" }[id]} speaker (${n.artist}, ${n.license}), word only` : "AI voice (Microsoft Azure)";
     if (id === "azure" && azureWeak[cur.card.de] && autoSource(cur.card) !== "azure"){
       b.innerHTML += ` <small style="color:var(--warn)">doubtful</small>`;
       b.title = "The AI voice scored low on this card, while the native speaker scored high: trust the native recording";
@@ -1484,7 +1490,7 @@ function renderSounds(){
       row.innerHTML = `<span class="sym">${k}</span><span class="txt"><b>${info.name}</b><span>${info.tip}</span></span>` +
         (ex ? `<button type="button" class="ex" data-card="${ex}">${ex}</button>` : "<span></span>");
       const btn = row.querySelector(".ex");
-      if (btn) btn.onclick = () => { const n = nativeCards[ex] || {}; n.us ? playFileOn(nativeEl, "audio/" + n.us.file) : speakModel(ex); };
+      if (btn) btn.onclick = () => { const n = nativeCards[ex] || {}; const src = AUTO_IDS.find(k => n[k]); src ? playFileOn(nativeEl, "audio/" + n[src].file) : speakModel(ex); };
       box.appendChild(row);
     }
     list.append(h, box);
@@ -1667,7 +1673,7 @@ function renderWords(){
       const ipa = ipaCards[c.de];
       r.innerHTML = `<span><span class="de" lang="en">${c.de}</span><span class="en">${c.en}${ipa ? ` · <span class="ipa-s">${ipa.approx ? "≈" : ""}[${ipa.ipa}]</span>` : ""}</span></span>${pill}`;
       r.setAttribute("aria-label", `${c.de}, ${c.en}. Tap to hear it.`);
-      r.onclick = () => { const n = nativeCards[c.de] || {}; const src = ["us"].find(k => n[k]); src ? playFileOn(nativeEl, "audio/" + n[src].file) : speakModel(c.de); };
+      r.onclick = () => { const n = nativeCards[c.de] || {}; const src = AUTO_IDS.find(k => n[k]); src ? playFileOn(nativeEl, "audio/" + n[src].file) : speakModel(c.de); };
       box.appendChild(r);
     });
     list.append(h, box);

@@ -140,9 +140,15 @@ def us_ipa(section):
 def pron_lines(section):
     return [l.strip()[:220] for l in section.splitlines() if "{{IPA|" in l or "{{audio|" in l][:6]
 
-def us_audio(section, word, sense=None):
-    """Commons file names of US recordings of exactly this word (or of word-<sense>, like en-us-live-verb.ogg)."""
-    files = []
+CA_LABELS = {"ca", "canada", "canadian"}
+UK_LABELS = {"uk", "rp", "gb", "british", "ssb", "london", "england", "southern england", "northern england",
+             "received pronunciation", "standard southern british", "gloucestershire", "estuary english"}
+ACCENT_ORDER = ["us", "ca", "uk"]    # a card gets one native recording: American, else Canadian, else British
+
+def native_audio(section, word, sense=None):
+    """Recordings of exactly this word (or word-<sense>, like en-us-live-verb.ogg, or "a restaurant"),
+    as [{file, accent, say}] in the order US, Canadian, British. Other accents are left out."""
+    found = []
     for line in section.splitlines():
         flat = re.sub(r"\{\{a\|[^{}]*\}\}", "", line)      # {{audio|…|3={{a|en|GA}}}}: drop the inner template
         for args in template_args(flat, "audio"):
@@ -151,16 +157,26 @@ def us_audio(section, word, sense=None):
             f = vals[0]
             named = dict(a.split("=", 1) for a in args if "=" in a)
             labs = {x.strip().lower() for x in named.get("a", "").split(",") if x.strip()} | set(accents(line))
-            us = f.lower().startswith("en-us-") or bool(labs & US_LABELS)
-            uk = re.match(r"(?i)en-(uk|gb|au|ca|nz|ie|in|za|sc)-", f) or bool(labs & NON_US)
-            if not us or uk: continue
-            base = re.sub(r"\.(ogg|oga|wav|mp3|flac|opus)$", "", f, flags=re.I)
-            base = re.sub(r"(?i)^(en-us-|LL-Q1860 \(eng\)-[^-]+-)", "", base)
-            base = re.sub(r"\d+$", "", base).strip().replace("_", " ")
-            same = base.casefold() == word.casefold() or (sense and re.fullmatch(
-                rf"{re.escape(word)}[\s_\-(]+(?:{SENSE_KW[sense]})\)?", base, re.I))
-            if same and f not in files: files.append(f)
-    return sorted(files, key=lambda f: 0 if f.lower().startswith("en-us-") else 1)
+            code = re.match(r"(?i)en-([a-z]{2})-", f)
+            if code:
+                accent = {"us": "us", "ca": "ca", "uk": "uk", "gb": "uk"}.get(code.group(1).lower())
+            else:
+                hits = [a for a, ls in (("us", US_LABELS), ("ca", CA_LABELS), ("uk", UK_LABELS)) if labs & ls]
+                accent = hits[0] if len(hits) == 1 else None
+            if not accent: continue
+            base = re.sub(r"\.(ogg|oga|wav|mp3|flac|opus)$", "", f, flags=re.I).replace("_", " ")
+            base = re.sub(r"(?i)^(en-[a-z]{2}-|LL-Q1860 \(eng\)-[^-]+-)", "", base)
+            base = re.sub(r"\d+$", "", base).strip()
+            say = None
+            if base.casefold() == word.casefold(): pass
+            elif sense and re.fullmatch(rf"{re.escape(word)}[\s\-(]+(?:{SENSE_KW[sense]})\)?", base, re.I): pass
+            elif base.casefold() == f"a {word}".casefold(): say = base       # the speaker says "a restaurant"
+            else: continue
+            if f not in [x["file"] for x in found]: found.append({"file": f, "accent": accent, "say": say})
+    return sorted(found, key=lambda x: (ACCENT_ORDER.index(x["accent"]), 0 if re.match(r"(?i)en-", x["file"]) else 1))
+
+def us_audio(section, word, sense=None):
+    return [x["file"] for x in native_audio(section, word, sense) if x["accent"] == "us"]
 
 # ---------- Azure ----------
 def synth(text, key, region):
@@ -264,7 +280,8 @@ def pick_native(word, st, info, key, region):
             mp3 = to_mp3(raw, f)
             d = duration(mp3)
             if not 0.2 <= d <= 4: tried[f] = f"rejected: {d:.1f} s long"; continue
-            score = assess(st.get("say", word), to_wav16k(mp3), key, region)
+            ci = st.get("cand_info", {}).get(f, {})
+            score = assess(ci.get("say") or st.get("say", word), to_wav16k(mp3), key, region)
         except Exception as e:
             tried[f] = f"error: {e}"; continue
         if score is None or score < PASS:
@@ -273,7 +290,8 @@ def pick_native(word, st, info, key, region):
         open(os.path.join(AUDIO, name), "wb").write(mp3)
         tried[f] = f"ok: {round(score)}"
         st["native"] = {"file": name, "source": f, "page": meta["page"], "artist": meta["artist"],
-                        "license": meta["license"], "score": round(score)}
+                        "license": meta["license"], "score": round(score), "accent": ci.get("accent", "us")}
+        if ci.get("say"): st["native"]["say"] = ci["say"]
         return False
     return False
 
@@ -303,10 +321,13 @@ def main():
             if page != w: state[w]["say"] = page        # the recording says only "record"
             else: state[w].pop("say", None)
             if w in MANUAL_IPA:
-                state[w].update(ipa=MANUAL_IPA[w], cands=us_audio(english_section(pages.get(page)), page, sense)); continue
+                found = native_audio(english_section(pages.get(page)), page, sense)
+                state[w].update(ipa=MANUAL_IPA[w], cands=[x["file"] for x in found], cand_info={x["file"]: x for x in found}); continue
             sec = english_section(pages.get(w))
             state[w]["ipa"] = MANUAL_IPA_ONLY.get(w) or us_ipa(sec)
-            state[w]["cands"] = us_audio(sec, w, sense)
+            found = native_audio(sec, w, sense)
+            state[w]["cands"] = [x["file"] for x in found]
+            state[w]["cand_info"] = {x["file"]: x for x in found}
             state[w]["pron"] = pron_lines(sec)       # raw Wiktionary lines, to check the choice
         for w in words:                              # new candidates found: try them
             if not state[w].get("native") and any(f not in state[w].get("tried", {}) for f in state[w].get("cands", [])):
@@ -344,8 +365,8 @@ def main():
             if f.endswith(".mp3") and f not in used: os.remove(os.path.join(d, f))
     json.dump({"voice": VOICE, "files": {w: state[w]["azure"] for w in words}},
               open(os.path.join(AUDIO, "manifest.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    json.dump({"source": "Wiktionary / Wikimedia Commons, US recordings", "cards":
-               {w: {"word": state[w].get("say", w), "us": state[w]["native"]} for w in words if state[w].get("native")}},
+    json.dump({"source": "Wiktionary / Wikimedia Commons: US recordings, else Canadian, else British", "cards":
+               {w: {"word": state[w]["native"].get("say") or state[w].get("say", w), state[w]["native"].get("accent", "us"): state[w]["native"]} for w in words if state[w].get("native")}},
               open(os.path.join(NATIVE, "manifest.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump({"source": "en.wiktionary.org (CC BY-SA), General American", "cards":
                {w: {"ipa": state[w]["ipa"], "approx": False} for w in words if state[w].get("ipa")}},
@@ -353,8 +374,11 @@ def main():
     json.dump(state, open(STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     pending = [w for w in words if not state[w].get("native") and not state[w].get("native_done")]
     nat = sum(1 for w in words if state[w].get("native"))
+    by_accent = ", ".join(f"{sum(1 for w in words if state[w].get('native') and state[w]['native'].get('accent', 'us') == a)} {a.upper()}"
+                          for a in ACCENT_ORDER)
     lines = ["# EnVoice Trainer card data", "",
-             f"{len(words)} cards. IPA for {sum(1 for w in words if state[w].get('ipa'))}. {nat} have a native US recording, "
+             f"{len(words)} cards. IPA for {sum(1 for w in words if state[w].get('ipa'))}. {nat} have a native recording "
+             f"({by_accent}), "
              f"{len(words) - nat - len(pending)} have none (Azure only), {len(pending)} still pending.", "",
              "| Card | IPA | Native |", "|---|---|---|"] + \
             [f"| {w} | {state[w].get('ipa') or '—'} | " + (f"{state[w]['native']['score']}" if state[w].get("native")
