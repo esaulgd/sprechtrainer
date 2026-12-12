@@ -87,7 +87,7 @@
 | zero | ˈzɪɹoʊ | 100 |
 | easy | ˈiːzi | 100 |
 | music | ˈmju.zɪk | 98 |
-| president | ˈpɹɛz.ɪ.dənt | 99 |
+| president | ˈpɹɛzədənt | 99 |
 | lose | luz | 100 |
 | loose | lus | 100 |
 | cousin | ˈkʌzn | 89 |

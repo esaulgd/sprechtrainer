@@ -2030,17 +2030,18 @@
   "native_done": true
  },
  "president": {
-  "ipa": "ˈpɹɛz.ɪ.dənt",
+  "ipa": "ˈpɹɛzədənt",
   "cands": [
    "en-us-president.ogg"
   ],
   "azure": "5d36d402c691.mp3",
   "pron": [
-   "* {{IPA|en|/ˈpɹɛz.ɪ.dənt/|a=RP,GA,CA}}",
+   "* {{IPA|en|/ˈpɹɛzɪdənt/|a=RP}}",
    "** {{audio|en|En-uk-the president.ogg|a=UK|text=the president}}",
+   "* {{IPA|en|/ˈpɹɛzədənt/|a=GA,CA}}",
    "** {{audio|en|en-us-president.ogg|a=US}}",
-   "* {{IPA|en|/ˈpɹez.ɪ.dənt/|a=AU}}",
-   "* {{IPA|en|/ˈpɹe̝z.ɘ.dɘnt/|a=NZ}}"
+   "* {{IPA|en|/ˈpɹezədənt/|a=AU,NZ}}",
+   "* {{IPA|en|/ˈpɾɛzɪdənt/|a=Scotland,Wales}}"
   ],
   "tried": {
    "en-us-president.ogg": "ok: 99"
