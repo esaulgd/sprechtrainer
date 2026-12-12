@@ -1,6 +1,6 @@
 # EnVoice Trainer card data
 
-157 cards. IPA for 157. 143 have a native US recording, 14 have none (Azure only), 0 still pending.
+157 cards. IPA for 157. 150 have a native recording (143 US, 1 CA, 6 UK), 2 have none (Azure only), 5 still pending.
 
 | Card | IPA | Native |
 |---|---|---|
@@ -15,7 +15,7 @@
 | beach | biːt͡ʃ | 100 |
 | sheet | ʃit | 97 |
 | busy | ˈbɪz.i | 100 |
-| women | ˈwɪmɪn | none on Wiktionary |
+| women | ˈwɪmɪn | 98 |
 | cat | ˈkæt | 100 |
 | cut | kʌt | 100 |
 | hot | hɑt | 100 |
@@ -27,11 +27,11 @@
 | country | ˈkʌntɹi | 100 |
 | does | doʊz | 100 |
 | full | fʊl | 100 |
-| fool | ful | none on Wiktionary |
+| fool | ful | 94 |
 | pull | pʊl | 100 |
-| pool | pul | none on Wiktionary |
+| pool | pul | 92 |
 | good | ɡʊd | 100 |
-| food | fu̟d | none on Wiktionary |
+| food | fu̟d | 100 |
 | could | kʊd | 100 |
 | woman | ˈwʊmən | 98 |
 | comfortable | ˈkʌmf.tə.bəl | 100 |
@@ -42,7 +42,7 @@
 | every | ˈɛv.ɹi | 95 |
 | family | ˈfæmli | 100 |
 | temperature | ˈtɛm.pəɹ.ə.t͡ʃə | 98 |
-| restaurant | ˈɹɛs.tɹɑnt | none on Wiktionary |
+| restaurant | ˈɹɛs.tɹɑnt | 98 |
 | business | ˈbɪz.nɪs | 99 |
 | favorite | ˈfeɪv.ɹɪt | 98 |
 | camera | ˈkæməɹə | 100 |
@@ -55,7 +55,7 @@
 | sky | skaɪ | 100 |
 | small | smɔl | 100 |
 | snow | snoʊ̯ | 100 |
-| strategy | ˈstɹæt.ɪ.d͡ʒi | none on Wiktionary |
+| strategy | ˈstɹæt.ɪ.d͡ʒi | 99 |
 | months | mʌnθs | 100 |
 | sixth | sɪksθ | 99 |
 | sixths | sɪksθs | 97 |
@@ -125,17 +125,17 @@
 | Wednesday | ˈwɛnz.deɪ | 99 |
 | photograph | ˈfoʊ.təˌɡɹæf | 100 |
 | photography | fəˈtɑ.ɡɹə.fi | 99 |
-| photographer | fəˈtɑ.ɡɹə.fɚ | none on Wiktionary |
+| photographer | fəˈtɑ.ɡɹə.fɚ | 98 |
 | a record | ə ˈɹɛkɚd | 100 |
 | to record | tə ɹɪˈkɔɹd | 100 |
-| a present | ə ˈpɹɛzənt | none on Wiktionary |
+| a present | ə ˈpɹɛzənt | pending |
 | to present | tə pɹɪˈzɛnt | 98 |
 | economy | iˈkɑ.nə.mi | 97 |
 | economic | ˌɛkəˈnɑmɪk | 100 |
 | determine | dɪˈtɝmɪn | 100 |
 | analysis | əˈnælɪsɪs | 99 |
 | Canada | ˈkænədə | 100 |
-| Canadian | kəˈneɪ.di.ən | none on Wiktionary |
+| Canadian | kəˈneɪ.di.ən | pending |
 | water | ˈwɔ.tɚ | 96 |
 | better | ˈbɛɾ.ɚ | 97 |
 | little | ˈlɪ.tl̩ | 95 |
@@ -145,15 +145,15 @@
 | red | ɹɛd | 100 |
 | girl | ˈɡɜɹl | 100 |
 | mirror | ˈmiɹɚ | 99 |
-| rural | ˈɹʊɹəl | none on Wiktionary |
-| squirrel | ˈskwɝl | none on Wiktionary |
+| rural | ˈɹʊɹəl | pending |
+| squirrel | ˈskwɝl | pending |
 | colonel | ˈkɝnəl | 94 |
 | specifically | spɪˈsɪf.ɪ.kli | 98 |
 | particularly | pɚˈtɪkjəlɚli | 100 |
 | entrepreneur | ˌɑn.tɹə.pɹəˈnɝ | 99 |
 | thoroughly | ˈθʌɹ.ə.li | 99 |
 | anonymous | əˈnɑ.nə.məs | 99 |
-| phenomenon | fəˈnɑ.məˌnɑn | none on Wiktionary |
+| phenomenon | fəˈnɑ.məˌnɑn | pending |
 | hierarchy | ˈhaɪ.ə.ɹɑː.ki | 99 |
 | recipe | ˈɹɛs.ɪ.pi | 99 |
 | February | ˈfɛb.ɹuˌɛɹi | 100 |

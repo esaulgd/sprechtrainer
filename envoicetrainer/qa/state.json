@@ -2,7 +2,8 @@
  "ship": {
   "ipa": "ʃɪp",
   "cands": [
-   "en-us-ship.ogg"
+   "en-us-ship.ogg",
+   "en-uk-a ship.ogg"
   ],
   "azure": "96e4079f76cc.mp3",
   "tried": {
@@ -22,13 +23,26 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-ship.ogg": {
+    "file": "en-us-ship.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "en-uk-a ship.ogg": {
+    "file": "en-uk-a ship.ogg",
+    "accent": "uk",
+    "say": "a ship"
+   }
+  }
  },
  "sheep": {
   "ipa": "ˈʃiːp",
   "cands": [
    "En-us-sheep.ogg",
-   "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-sheep.wav"
+   "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-sheep.wav",
+   "En-uk-a sheep.ogg"
   ],
   "azure": "ddf35473b764.mp3",
   "tried": {
@@ -48,7 +62,24 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-sheep.ogg": {
+    "file": "En-us-sheep.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-sheep.wav": {
+    "file": "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-sheep.wav",
+    "accent": "us",
+    "say": null
+   },
+   "En-uk-a sheep.ogg": {
+    "file": "En-uk-a sheep.ogg",
+    "accent": "uk",
+    "say": "a sheep"
+   }
+  }
  },
  "live": {
   "ipa": "ˈlɪv",
@@ -74,7 +105,14 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-live-verb.ogg": {
+    "file": "en-us-live-verb.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "leave": {
   "ipa": "ˈliːv",
@@ -100,7 +138,14 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-leave.ogg": {
+    "file": "en-us-leave.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "sit": {
   "ipa": "sɪt",
@@ -124,7 +169,14 @@
    "license": "CC BY-SA 3.0",
    "score": 99
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-sit.ogg": {
+    "file": "en-us-sit.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "seat": {
   "ipa": "siːt",
@@ -147,7 +199,14 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-seat.ogg": {
+    "file": "en-us-seat.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "fill": {
   "ipa": "fɪl",
@@ -171,12 +230,20 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-fill.ogg": {
+    "file": "en-us-fill.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "feel": {
   "ipa": "fiːl",
   "cands": [
-   "en-us-feel.ogg"
+   "en-us-feel.ogg",
+   "LL-Q1860 (eng)-Vealhurl-feel.wav"
   ],
   "azure": "fa5c33c06959.mp3",
   "pron": [
@@ -195,12 +262,25 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-feel.ogg": {
+    "file": "en-us-feel.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "LL-Q1860 (eng)-Vealhurl-feel.wav": {
+    "file": "LL-Q1860 (eng)-Vealhurl-feel.wav",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "beach": {
   "ipa": "biːt͡ʃ",
   "cands": [
-   "en-us-beach.ogg"
+   "en-us-beach.ogg",
+   "En-uk-beach.ogg"
   ],
   "azure": "834dcf39a870.mp3",
   "pron": [
@@ -219,12 +299,25 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-beach.ogg": {
+    "file": "en-us-beach.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "En-uk-beach.ogg": {
+    "file": "En-uk-beach.ogg",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "sheet": {
   "ipa": "ʃit",
   "cands": [
-   "En-us-sheet.ogg"
+   "En-us-sheet.ogg",
+   "En-uk-sheet.ogg"
   ],
   "azure": "661ae6a88290.mp3",
   "pron": [
@@ -244,12 +337,26 @@
    "license": "CC BY-SA 3.0",
    "score": 97
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-sheet.ogg": {
+    "file": "En-us-sheet.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "En-uk-sheet.ogg": {
+    "file": "En-uk-sheet.ogg",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "busy": {
   "ipa": "ˈbɪz.i",
   "cands": [
-   "en-us-busy.ogg"
+   "en-us-busy.ogg",
+   "En-uk-busy.ogg",
+   "LL-Q1860 (eng)-Vealhurl-busy.wav"
   ],
   "azure": "1fb031ad9645.mp3",
   "pron": [
@@ -269,26 +376,71 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-busy.ogg": {
+    "file": "en-us-busy.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "En-uk-busy.ogg": {
+    "file": "En-uk-busy.ogg",
+    "accent": "uk",
+    "say": null
+   },
+   "LL-Q1860 (eng)-Vealhurl-busy.wav": {
+    "file": "LL-Q1860 (eng)-Vealhurl-busy.wav",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "women": {
   "ipa": "ˈwɪmɪn",
-  "cands": [],
+  "cands": [
+   "en-ca-women.opus",
+   "en-uk-women.ogg"
+  ],
   "azure": "68db6b474306.mp3",
-  "native_done": true,
   "pron": [
    "* {{IPA|en|/ˈwɪmɪn/|/ˈwɪmən/|a=RP,GA,CA}}",
    "** {{audio|en|en-uk-women.ogg|a=SSB|IPA=/ˈwɪmɪn/}}",
    "** {{audio|en|en-ca-women.opus|a=CA}}",
    "* {{IPA|en|/ˈwʊmən/|/ˈwəmən/|a=NZ}}",
    "* {{IPA|en|/ʋɪmen/|/ʋɪmɛːn/|a=India}}"
-  ]
+  ],
+  "cand_info": {
+   "en-ca-women.opus": {
+    "file": "en-ca-women.opus",
+    "accent": "ca",
+    "say": null
+   },
+   "en-uk-women.ogg": {
+    "file": "en-uk-women.ogg",
+    "accent": "uk",
+    "say": null
+   }
+  },
+  "tried": {
+   "en-ca-women.opus": "ok: 98"
+  },
+  "native": {
+   "file": "native/4a789260cd0c.mp3",
+   "source": "en-ca-women.opus",
+   "page": "https://commons.wikimedia.org/wiki/File:En-ca-women.opus",
+   "artist": "Justinrleung",
+   "license": "CC BY-SA 3.0",
+   "score": 98,
+   "accent": "ca"
+  },
+  "native_done": true
  },
  "cat": {
   "ipa": "ˈkæt",
   "cands": [
    "En-us-cat.ogg",
-   "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-cat.wav"
+   "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-cat.wav",
+   "En-uk-a cat.ogg"
   ],
   "azure": "a069dda6b6c9.mp3",
   "pron": [
@@ -310,12 +462,30 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-cat.ogg": {
+    "file": "En-us-cat.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-cat.wav": {
+    "file": "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-cat.wav",
+    "accent": "us",
+    "say": null
+   },
+   "En-uk-a cat.ogg": {
+    "file": "En-uk-a cat.ogg",
+    "accent": "uk",
+    "say": "a cat"
+   }
+  }
  },
  "cut": {
   "ipa": "kʌt",
   "cands": [
-   "En-us-cut.ogg"
+   "En-us-cut.ogg",
+   "LL-Q1860 (eng)-Vealhurl-cut.wav"
   ],
   "azure": "fc0e5cbc9a0b.mp3",
   "pron": [
@@ -337,12 +507,25 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-cut.ogg": {
+    "file": "En-us-cut.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "LL-Q1860 (eng)-Vealhurl-cut.wav": {
+    "file": "LL-Q1860 (eng)-Vealhurl-cut.wav",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "hot": {
   "ipa": "hɑt",
   "cands": [
-   "en-us-hot.ogg"
+   "en-us-hot.ogg",
+   "en-uk-hot.ogg"
   ],
   "azure": "7aaffc76ba24.mp3",
   "pron": [
@@ -364,12 +547,25 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-hot.ogg": {
+    "file": "en-us-hot.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "en-uk-hot.ogg": {
+    "file": "en-uk-hot.ogg",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "bad": {
   "ipa": "bæd",
   "cands": [
-   "en-us-bad.ogg"
+   "en-us-bad.ogg",
+   "en-uk-bad.ogg"
   ],
   "azure": "6f4ceb4225f7.mp3",
   "pron": [
@@ -391,12 +587,25 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-bad.ogg": {
+    "file": "en-us-bad.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "en-uk-bad.ogg": {
+    "file": "en-uk-bad.ogg",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "bed": {
   "ipa": "bɛd",
   "cands": [
-   "En-us-bed.ogg"
+   "En-us-bed.ogg",
+   "En-uk-bed.ogg"
   ],
   "azure": "1e7a94527607.mp3",
   "pron": [
@@ -417,12 +626,25 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-bed.ogg": {
+    "file": "En-us-bed.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "En-uk-bed.ogg": {
+    "file": "En-uk-bed.ogg",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "man": {
   "ipa": "ˈmæn",
   "cands": [
-   "en-us-man.ogg"
+   "en-us-man.ogg",
+   "en-uk-man.ogg"
   ],
   "azure": "96c41ba2f674.mp3",
   "pron": [
@@ -444,12 +666,25 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-man.ogg": {
+    "file": "en-us-man.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "en-uk-man.ogg": {
+    "file": "en-uk-man.ogg",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "money": {
   "ipa": "ˈmʌn.i",
   "cands": [
-   "en-us-money.ogg"
+   "en-us-money.ogg",
+   "En-uk-money.ogg"
   ],
   "azure": "c49e2ebba1f0.mp3",
   "pron": [
@@ -471,12 +706,26 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-money.ogg": {
+    "file": "en-us-money.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "En-uk-money.ogg": {
+    "file": "En-uk-money.ogg",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "love": {
   "ipa": "lʌv",
   "cands": [
-   "En-us-love.ogg"
+   "En-us-love.ogg",
+   "En-uk-love.ogg",
+   "LL-Q1860 (eng)-Vealhurl-love.wav"
   ],
   "azure": "763029124271.mp3",
   "pron": [
@@ -498,13 +747,31 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-love.ogg": {
+    "file": "En-us-love.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "En-uk-love.ogg": {
+    "file": "En-uk-love.ogg",
+    "accent": "uk",
+    "say": null
+   },
+   "LL-Q1860 (eng)-Vealhurl-love.wav": {
+    "file": "LL-Q1860 (eng)-Vealhurl-love.wav",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "country": {
   "ipa": "ˈkʌntɹi",
   "cands": [
    "en-us-country.ogg",
-   "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-country.wav"
+   "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-country.wav",
+   "en-uk-country.ogg"
   ],
   "azure": "08cb637f3b4f.mp3",
   "pron": [
@@ -526,7 +793,24 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-country.ogg": {
+    "file": "en-us-country.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-country.wav": {
+    "file": "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-country.wav",
+    "accent": "us",
+    "say": null
+   },
+   "en-uk-country.ogg": {
+    "file": "en-uk-country.ogg",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "does": {
   "ipa": "doʊz",
@@ -553,7 +837,14 @@
    "license": "Public domain",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-does-todo.ogg": {
+    "file": "en-us-does-todo.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "full": {
   "ipa": "fʊl",
@@ -578,13 +869,21 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-full.ogg": {
+    "file": "en-us-full.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "fool": {
   "ipa": "ful",
-  "cands": [],
+  "cands": [
+   "LL-Q1860 (eng)-Vealhurl-fool.wav"
+  ],
   "azure": "8b0e73f960e7.mp3",
-  "native_done": true,
   "pron": [
    "* {{IPA|en|/fuːl/|a=RP}}",
    "** {{audio|en|LL-Q1860 (eng)-Vealhurl-fool.wav|a=Southern England}}",
@@ -592,7 +891,27 @@
    "** {{IPA|en|/foːl/|a=fool-fall}}",
    "** {{audio|en|LL-Q1860 (eng)-Nattes à chat-fool.wav}}",
    "* {{IPA|en|/ful/|a=GA}}"
-  ]
+  ],
+  "cand_info": {
+   "LL-Q1860 (eng)-Vealhurl-fool.wav": {
+    "file": "LL-Q1860 (eng)-Vealhurl-fool.wav",
+    "accent": "uk",
+    "say": null
+   }
+  },
+  "tried": {
+   "LL-Q1860 (eng)-Vealhurl-fool.wav": "ok: 94"
+  },
+  "native": {
+   "file": "native/6d794296adc2.mp3",
+   "source": "LL-Q1860 (eng)-Vealhurl-fool.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Vealhurl-fool.wav",
+   "artist": "Speaker: Vealhurl\nRecorder: Vealhurl",
+   "license": "CC BY-SA 4.0",
+   "score": 94,
+   "accent": "uk"
+  },
+  "native_done": true
  },
  "pull": {
   "ipa": "pʊl",
@@ -619,13 +938,21 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-pull.ogg": {
+    "file": "En-us-pull.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "pool": {
   "ipa": "pul",
-  "cands": [],
+  "cands": [
+   "LL-Q1860 (eng)-Vealhurl-pool.wav"
+  ],
   "azure": "133a0091bf3c.mp3",
-  "native_done": true,
   "pron": [
    "* {{IPA|en|/puːl/|a=RP}}",
    "** {{audio|en|LL-Q1860 (eng)-Vealhurl-pool.wav|a=Southern England}}",
@@ -633,12 +960,33 @@
    "** {{IPA|en|/poːl/|a=fool-fall}}",
    "* {{IPA|en|/pul/|a=US,Canada}}",
    "** {{audio|en|LL-Q7976 (mis)-Le Rêveur0316-pool.wav|a=Western Pennsylvania}}"
-  ]
+  ],
+  "cand_info": {
+   "LL-Q1860 (eng)-Vealhurl-pool.wav": {
+    "file": "LL-Q1860 (eng)-Vealhurl-pool.wav",
+    "accent": "uk",
+    "say": null
+   }
+  },
+  "tried": {
+   "LL-Q1860 (eng)-Vealhurl-pool.wav": "ok: 92"
+  },
+  "native": {
+   "file": "native/17bf28b7db45.mp3",
+   "source": "LL-Q1860 (eng)-Vealhurl-pool.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Vealhurl-pool.wav",
+   "artist": "Speaker: Vealhurl\nRecorder: Vealhurl",
+   "license": "CC BY-SA 4.0",
+   "score": 92,
+   "accent": "uk"
+  },
+  "native_done": true
  },
  "good": {
   "ipa": "ɡʊd",
   "cands": [
-   "En-us-good.ogg"
+   "En-us-good.ogg",
+   "En-uk-good.ogg"
   ],
   "azure": "9f2c6ea3221f.mp3",
   "pron": [
@@ -659,13 +1007,26 @@
    "license": "Public domain",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-good.ogg": {
+    "file": "En-us-good.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "En-uk-good.ogg": {
+    "file": "En-uk-good.ogg",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "food": {
   "ipa": "fu̟d",
-  "cands": [],
+  "cands": [
+   "En-uk-food.ogg"
+  ],
   "azure": "087e3c32f7b9.mp3",
-  "native_done": true,
   "pron": [
    "* {{enPR|fōōd}}, {{IPA|en|/fuːd/}}, {{rhymes|en|uːd|s=1}}",
    "** {{IPA|en|[fuːd]|[fʊwd]|a=RP}}",
@@ -673,7 +1034,27 @@
    "** {{IPA|en|[fʉwd]|a=SSBE}}",
    "** {{IPA|en|[fʉːd]|[fyːd]|a=South Africa}}",
    "** {{audio|en|En-uk-food.ogg|a=London|IPA=[fɵ̝ʉ̯d]}}"
-  ]
+  ],
+  "cand_info": {
+   "En-uk-food.ogg": {
+    "file": "En-uk-food.ogg",
+    "accent": "uk",
+    "say": null
+   }
+  },
+  "tried": {
+   "En-uk-food.ogg": "ok: 100"
+  },
+  "native": {
+   "file": "native/ecc5c43869a9.mp3",
+   "source": "En-uk-food.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-uk-food.ogg",
+   "artist": "Association Shtooka, Judith Franck",
+   "license": "CC BY 3.0 us",
+   "score": 100,
+   "accent": "uk"
+  },
+  "native_done": true
  },
  "could": {
   "ipa": "kʊd",
@@ -700,12 +1081,20 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-could.ogg": {
+    "file": "en-us-could.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "woman": {
   "ipa": "ˈwʊmən",
   "cands": [
-   "en-us-woman.ogg"
+   "en-us-woman.ogg",
+   "En-uk-woman.ogg"
   ],
   "azure": "7a1a17c65510.mp3",
   "pron": [
@@ -727,7 +1116,19 @@
    "license": "CC BY-SA 3.0",
    "score": 98
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-woman.ogg": {
+    "file": "en-us-woman.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "En-uk-woman.ogg": {
+    "file": "En-uk-woman.ogg",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "comfortable": {
   "ipa": "ˈkʌmf.tə.bəl",
@@ -754,12 +1155,20 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-comfortable.ogg": {
+    "file": "En-us-comfortable.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "vegetable": {
   "ipa": "ˈvɛd͡ʒ.tə.bəl",
   "cands": [
-   "en-us-vegetable.ogg"
+   "en-us-vegetable.ogg",
+   "En-uk-vegetable.ogg"
   ],
   "azure": "e9fbfed4dc46.mp3",
   "pron": [
@@ -781,12 +1190,27 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-vegetable.ogg": {
+    "file": "en-us-vegetable.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "En-uk-vegetable.ogg": {
+    "file": "En-uk-vegetable.ogg",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "chocolate": {
   "ipa": "ˈtʃɔklət",
   "cands": [
-   "En-us-chocolate.ogg"
+   "En-us-chocolate.ogg",
+   "En-ca-chocolate.ogg",
+   "En-uk-chocolate.ogg",
+   "LL-Q1860 (eng)-Vealhurl-chocolate.wav"
   ],
   "azure": "62c97cb20d22.mp3",
   "pron": [
@@ -808,7 +1232,29 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-chocolate.ogg": {
+    "file": "En-us-chocolate.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "En-ca-chocolate.ogg": {
+    "file": "En-ca-chocolate.ogg",
+    "accent": "ca",
+    "say": null
+   },
+   "En-uk-chocolate.ogg": {
+    "file": "En-uk-chocolate.ogg",
+    "accent": "uk",
+    "say": null
+   },
+   "LL-Q1860 (eng)-Vealhurl-chocolate.wav": {
+    "file": "LL-Q1860 (eng)-Vealhurl-chocolate.wav",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "interesting": {
   "ipa": "ˈɪntəɹəstɪŋ",
@@ -833,7 +1279,14 @@
    "license": "CC BY-SA 3.0",
    "score": 98
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-interesting.ogg": {
+    "file": "en-us-interesting.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "different": {
   "ipa": "ˈdɪf.ɚ.ənt",
@@ -857,7 +1310,14 @@
    "license": "CC BY-SA 3.0",
    "score": 98
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-different.ogg": {
+    "file": "en-us-different.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "every": {
   "ipa": "ˈɛv.ɹi",
@@ -881,12 +1341,20 @@
    "license": "CC BY-SA 3.0",
    "score": 95
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-every.ogg": {
+    "file": "En-us-every.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "family": {
   "ipa": "ˈfæmli",
   "cands": [
-   "en-us-family.ogg"
+   "en-us-family.ogg",
+   "en-uk-family.ogg"
   ],
   "azure": "245624efee7a.mp3",
   "pron": [
@@ -908,7 +1376,19 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-family.ogg": {
+    "file": "en-us-family.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "en-uk-family.ogg": {
+    "file": "en-uk-family.ogg",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "temperature": {
   "ipa": "ˈtɛm.pəɹ.ə.t͡ʃə",
@@ -931,23 +1411,53 @@
    "license": "CC BY-SA 3.0",
    "score": 98
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-temperature.ogg": {
+    "file": "en-us-temperature.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "restaurant": {
   "ipa": "ˈɹɛs.tɹɑnt",
-  "cands": [],
+  "cands": [
+   "En-uk-a restaurant.ogg"
+  ],
   "azure": "f0023160d9fa.mp3",
-  "native_done": true,
   "pron": [
    "* {{IPA|en|/ˈɹɛs.t(ə.)ɹɒnt/|/ˈɹɛs.t(ə.)ɹɒ̃/|/ˈɹɛst.(ə.)ɹənt/|a=UK}}",
    "* {{audio|en|En-uk-a restaurant.ogg|a=RP|text=a restaurant}}",
    "* {{IPA|en|/ˈɹɛs.t(əˌ)ɹɑnt/|/ˈɹɛs.t(ə.)ɹənt/|a=US}}"
-  ]
+  ],
+  "cand_info": {
+   "En-uk-a restaurant.ogg": {
+    "file": "En-uk-a restaurant.ogg",
+    "accent": "uk",
+    "say": "a restaurant"
+   }
+  },
+  "tried": {
+   "En-uk-a restaurant.ogg": "ok: 98"
+  },
+  "native": {
+   "file": "native/4bde86fb7c5f.mp3",
+   "source": "En-uk-a restaurant.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:En-uk-a_restaurant.ogg",
+   "artist": "Association Shtooka, Judith Franck",
+   "license": "CC BY 3.0 us",
+   "score": 98,
+   "accent": "uk",
+   "say": "a restaurant"
+  },
+  "native_done": true
  },
  "business": {
   "ipa": "ˈbɪz.nɪs",
   "cands": [
-   "en-us-business.ogg"
+   "en-us-business.ogg",
+   "LL-Q1860 (eng)-Vealhurl-business.wav"
   ],
   "azure": "3d9dd06c83b9.mp3",
   "pron": [
@@ -968,12 +1478,25 @@
    "license": "CC BY-SA 3.0",
    "score": 99
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-business.ogg": {
+    "file": "en-us-business.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "LL-Q1860 (eng)-Vealhurl-business.wav": {
+    "file": "LL-Q1860 (eng)-Vealhurl-business.wav",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "favorite": {
   "ipa": "ˈfeɪv.ɹɪt",
   "cands": [
-   "En-us-favorite.ogg"
+   "En-us-favorite.ogg",
+   "LL-Q1860 (eng)-Vealhurl-favorite.wav"
   ],
   "azure": "e317690645c9.mp3",
   "pron": [
@@ -995,7 +1518,19 @@
    "license": "CC BY-SA 3.0",
    "score": 98
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-favorite.ogg": {
+    "file": "En-us-favorite.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "LL-Q1860 (eng)-Vealhurl-favorite.wav": {
+    "file": "LL-Q1860 (eng)-Vealhurl-favorite.wav",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "camera": {
   "ipa": "ˈkæməɹə",
@@ -1023,7 +1558,19 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-camera.ogg": {
+    "file": "en-us-camera.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-camera.wav": {
+    "file": "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-camera.wav",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "Spanish": {
   "ipa": "ˈspænɪʃ",
@@ -1046,12 +1593,20 @@
    "license": "Public domain",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-Spanish.ogg": {
+    "file": "En-us-Spanish.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "school": {
   "ipa": "skul",
   "cands": [
-   "LL-Q1860 (eng)-Qwertygiy-school.wav"
+   "LL-Q1860 (eng)-Qwertygiy-school.wav",
+   "En-uk-school.ogg"
   ],
   "azure": "bd6431f8b2c2.mp3",
   "pron": [
@@ -1073,12 +1628,26 @@
    "license": "CC0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "LL-Q1860 (eng)-Qwertygiy-school.wav": {
+    "file": "LL-Q1860 (eng)-Qwertygiy-school.wav",
+    "accent": "us",
+    "say": null
+   },
+   "En-uk-school.ogg": {
+    "file": "En-uk-school.ogg",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "street": {
   "ipa": "stɹit",
   "cands": [
-   "En-us-street.ogg"
+   "En-us-street.ogg",
+   "En-uk-a street.ogg",
+   "LL-Q1860 (eng)-Xavier hillier-street.wav"
   ],
   "azure": "1b39cd8b919c.mp3",
   "pron": [
@@ -1100,7 +1669,24 @@
    "license": "CC BY-SA 3.0",
    "score": 99
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-street.ogg": {
+    "file": "En-us-street.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "En-uk-a street.ogg": {
+    "file": "En-uk-a street.ogg",
+    "accent": "uk",
+    "say": "a street"
+   },
+   "LL-Q1860 (eng)-Xavier hillier-street.wav": {
+    "file": "LL-Q1860 (eng)-Xavier hillier-street.wav",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "strength": {
   "ipa": "st̠͡ɹ̠ɛŋkθ",
@@ -1128,7 +1714,19 @@
    "license": "Public domain",
    "score": 99
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-strength.ogg": {
+    "file": "en-us-strength.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "strength.wav": {
+    "file": "strength.wav",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "study": {
   "ipa": "ˈstʌd.i",
@@ -1155,7 +1753,14 @@
    "license": "CC BY-SA 3.0",
    "score": 99
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-study.ogg": {
+    "file": "en-us-study.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "special": {
   "ipa": "ˈspɛʃ.əl",
@@ -1179,12 +1784,20 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-special.ogg": {
+    "file": "En-us-special.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "sky": {
   "ipa": "skaɪ",
   "cands": [
-   "En-us-sky.ogg"
+   "En-us-sky.ogg",
+   "En-uk-sky.ogg"
   ],
   "azure": "5f82d6c80442.mp3",
   "pron": [
@@ -1203,12 +1816,26 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-sky.ogg": {
+    "file": "En-us-sky.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "En-uk-sky.ogg": {
+    "file": "En-uk-sky.ogg",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "small": {
   "ipa": "smɔl",
   "cands": [
-   "en-us-small.ogg"
+   "en-us-small.ogg",
+   "en-uk-small.ogg",
+   "LL-Q1860 (eng)-Back ache-small.wav"
   ],
   "azure": "59aa2cdcd72e.mp3",
   "pron": [
@@ -1230,12 +1857,30 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-small.ogg": {
+    "file": "en-us-small.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "en-uk-small.ogg": {
+    "file": "en-uk-small.ogg",
+    "accent": "uk",
+    "say": null
+   },
+   "LL-Q1860 (eng)-Back ache-small.wav": {
+    "file": "LL-Q1860 (eng)-Back ache-small.wav",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "snow": {
   "ipa": "snoʊ̯",
   "cands": [
-   "En-us-snow.ogg"
+   "En-us-snow.ogg",
+   "En-uk-snow.ogg"
   ],
   "azure": "ee63a7e4d900.mp3",
   "pron": [
@@ -1257,20 +1902,53 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-snow.ogg": {
+    "file": "En-us-snow.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "En-uk-snow.ogg": {
+    "file": "En-uk-snow.ogg",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "strategy": {
   "ipa": "ˈstɹæt.ɪ.d͡ʒi",
-  "cands": [],
+  "cands": [
+   "LL-Q1860 (eng)-Vealhurl-strategy.wav"
+  ],
   "azure": "d47bc229cf7d.mp3",
-  "native_done": true,
   "pron": [
    "* {{IPA|en|/ˈstɹæt.ɪ.d͡ʒɪ/|a=RP}}",
    "** {{audio|en|LL-Q1860 (eng)-Vealhurl-strategy.wav|a=Southern England}}",
    "* {{IPA|en|/ˈstɹæt.ɪ.d͡ʒi/|[ˈstɹæɾ.ɪ.d͡ʒi]|/ˈstɹæt.ə.d͡ʒi/|[ˈstɹæɾ.ə.d͡ʒi]|a=GA,CA}}",
    "* {{IPA|en|/ˈstɹæt.ɪ.d͡ʒi/|[ˈstɹæɾ.ɪ.d͡ʒi]|a=AU}}",
    "* {{IPA|en|/ˈstɹɛt.ɪ.d͡ʒi/|[ˈstɹɛɾ.ɪ.d͡ʒi]|a=NZ}}"
-  ]
+  ],
+  "cand_info": {
+   "LL-Q1860 (eng)-Vealhurl-strategy.wav": {
+    "file": "LL-Q1860 (eng)-Vealhurl-strategy.wav",
+    "accent": "uk",
+    "say": null
+   }
+  },
+  "tried": {
+   "LL-Q1860 (eng)-Vealhurl-strategy.wav": "ok: 99"
+  },
+  "native": {
+   "file": "native/acfe09a53775.mp3",
+   "source": "LL-Q1860 (eng)-Vealhurl-strategy.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Vealhurl-strategy.wav",
+   "artist": "Speaker: Vealhurl\nRecorder: Vealhurl",
+   "license": "CC BY-SA 4.0",
+   "score": 99,
+   "accent": "uk"
+  },
+  "native_done": true
  },
  "months": {
   "ipa": "mʌnθs",
@@ -1294,12 +1972,20 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-months.ogg": {
+    "file": "en-us-months.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "sixth": {
   "ipa": "sɪksθ",
   "cands": [
-   "en-us-sixth.ogg"
+   "en-us-sixth.ogg",
+   "LL-Q1860 (eng)-Back ache-Sixth.wav"
   ],
   "azure": "a36dfde760b5.mp3",
   "pron": [
@@ -1319,7 +2005,19 @@
    "license": "CC BY-SA 3.0",
    "score": 99
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-sixth.ogg": {
+    "file": "en-us-sixth.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "LL-Q1860 (eng)-Back ache-Sixth.wav": {
+    "file": "LL-Q1860 (eng)-Back ache-Sixth.wav",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "sixths": {
   "ipa": "sɪksθs",
@@ -1343,12 +2041,21 @@
    "license": "CC BY-SA 3.0",
    "score": 97
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-sixths.ogg": {
+    "file": "en-us-sixths.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "clothes": {
   "ipa": "kloʊz",
   "cands": [
-   "en-us-clothes.ogg"
+   "en-us-clothes.ogg",
+   "En-uk-clothes.ogg",
+   "en-uk-Clothes.ogg"
   ],
   "azure": "cb0a6aacda53.mp3",
   "pron": [
@@ -1370,7 +2077,24 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-clothes.ogg": {
+    "file": "en-us-clothes.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "En-uk-clothes.ogg": {
+    "file": "En-uk-clothes.ogg",
+    "accent": "uk",
+    "say": null
+   },
+   "en-uk-Clothes.ogg": {
+    "file": "en-uk-Clothes.ogg",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "texts": {
   "ipa": "tɛksts",
@@ -1379,7 +2103,8 @@
   "native_done": true,
   "pron": [
    "* {{IPA|en|/tɛksts/|/tɛks/}}"
-  ]
+  ],
+  "cand_info": {}
  },
  "asked": {
   "ipa": "ˈæskt",
@@ -1403,7 +2128,14 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-asked.ogg": {
+    "file": "en-us-asked.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "fifth": {
   "ipa": "fɪfθ",
@@ -1429,7 +2161,14 @@
    "license": "Public domain",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-fifth.ogg": {
+    "file": "en-us-fifth.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "twelfth": {
   "ipa": "twəlfθ",
@@ -1453,12 +2192,20 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-twelfth.ogg": {
+    "file": "en-us-twelfth.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "world": {
   "ipa": "wɝld",
   "cands": [
-   "En-us-world.oga"
+   "En-us-world.oga",
+   "En-ca-world.ogg"
   ],
   "azure": "53047e5b66f7.mp3",
   "pron": [
@@ -1479,7 +2226,19 @@
    "license": "CC BY-SA 4.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-world.oga": {
+    "file": "En-us-world.oga",
+    "accent": "us",
+    "say": null
+   },
+   "En-ca-world.ogg": {
+    "file": "En-ca-world.ogg",
+    "accent": "ca",
+    "say": null
+   }
+  }
  },
  "three": {
   "ipa": "θɹiː",
@@ -1506,12 +2265,20 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-three.ogg": {
+    "file": "en-us-three.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "think": {
   "ipa": "ˈθɪŋk",
   "cands": [
-   "en-us-think.ogg"
+   "en-us-think.ogg",
+   "LL-Q1860 (eng)-Back ache-think.wav"
   ],
   "azure": "e5901a79d01d.mp3",
   "pron": [
@@ -1533,12 +2300,25 @@
    "license": "CC BY-SA 3.0",
    "score": 99
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-think.ogg": {
+    "file": "en-us-think.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "LL-Q1860 (eng)-Back ache-think.wav": {
+    "file": "LL-Q1860 (eng)-Back ache-think.wav",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "thought": {
   "ipa": "θɔt",
   "cands": [
-   "en-us-thought.ogg"
+   "en-us-thought.ogg",
+   "LL-Q1860 (eng)-Back ache-thought.wav"
   ],
   "azure": "138e12084390.mp3",
   "pron": [
@@ -1560,12 +2340,25 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-thought.ogg": {
+    "file": "en-us-thought.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "LL-Q1860 (eng)-Back ache-thought.wav": {
+    "file": "LL-Q1860 (eng)-Back ache-thought.wav",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "through": {
   "ipa": "θɹu",
   "cands": [
-   "en-us-through.ogg"
+   "en-us-through.ogg",
+   "LL-Q1860 (eng)-Vealhurl-through.wav"
   ],
   "azure": "c15444da56ea.mp3",
   "pron": [
@@ -1587,7 +2380,19 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-through.ogg": {
+    "file": "en-us-through.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "LL-Q1860 (eng)-Vealhurl-through.wav": {
+    "file": "LL-Q1860 (eng)-Vealhurl-through.wav",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "though": {
   "ipa": "ðoʊ",
@@ -1611,12 +2416,20 @@
    "license": "CC BY-SA 3.0",
    "score": 98
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-though.ogg": {
+    "file": "En-us-though.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "thorough": {
   "ipa": "ˈθʌɹoʊ",
   "cands": [
-   "en-us-thorough.ogg"
+   "en-us-thorough.ogg",
+   "en-uk-thorough.ogg"
   ],
   "azure": "145f412c6507.mp3",
   "pron": [
@@ -1638,7 +2451,19 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-thorough.ogg": {
+    "file": "en-us-thorough.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "en-uk-thorough.ogg": {
+    "file": "en-uk-thorough.ogg",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "breathe": {
   "ipa": "bɹið",
@@ -1665,7 +2490,14 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-breathe.ogg": {
+    "file": "En-us-breathe.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "breath": {
   "ipa": "bɹɛθ",
@@ -1691,12 +2523,20 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-breath.ogg": {
+    "file": "en-us-breath.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "birthday": {
   "ipa": "ˈbɝθˌdeɪ",
   "cands": [
-   "En-us-birthday.ogg"
+   "En-us-birthday.ogg",
+   "En-uk-birthday.ogg"
   ],
   "azure": "c5b3996241b2.mp3",
   "pron": [
@@ -1717,12 +2557,25 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-birthday.ogg": {
+    "file": "En-us-birthday.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "En-uk-birthday.ogg": {
+    "file": "En-uk-birthday.ogg",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "Thursday": {
   "ipa": "ˈθɝz.deɪ",
   "cands": [
-   "En-us-Thursday.ogg"
+   "En-us-Thursday.ogg",
+   "En-uk-Thursday.ogg"
   ],
   "azure": "253e7db3498a.mp3",
   "pron": [
@@ -1744,12 +2597,25 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-Thursday.ogg": {
+    "file": "En-us-Thursday.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "En-uk-Thursday.ogg": {
+    "file": "En-uk-Thursday.ogg",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "mouth": {
   "ipa": "maʊθ",
   "cands": [
-   "en-us-mouth.ogg"
+   "en-us-mouth.ogg",
+   "En-uk-mouth.ogg"
   ],
   "azure": "fde8a4da48ae.mp3",
   "pron": [
@@ -1771,12 +2637,25 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-mouth.ogg": {
+    "file": "en-us-mouth.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "En-uk-mouth.ogg": {
+    "file": "En-uk-mouth.ogg",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "very": {
   "ipa": "ˈvɛɹi",
   "cands": [
-   "en-us-very.ogg"
+   "en-us-very.ogg",
+   "En-uk-very.ogg"
   ],
   "azure": "8fc4f2e15850.mp3",
   "pron": [
@@ -1798,7 +2677,19 @@
    "license": "Public domain",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-very.ogg": {
+    "file": "en-us-very.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "En-uk-very.ogg": {
+    "file": "En-uk-very.ogg",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "vote": {
   "ipa": "voʊt",
@@ -1824,7 +2715,14 @@
    "license": "CC BY-SA 3.0",
    "score": 99
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-vote.ogg": {
+    "file": "en-us-vote.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "voice": {
   "ipa": "vɔɪs",
@@ -1848,12 +2746,20 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-voice.ogg": {
+    "file": "en-us-voice.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "never": {
   "ipa": "ˈnɛv.ɚ",
   "cands": [
-   "en-us-never.ogg"
+   "en-us-never.ogg",
+   "En-uk-never.ogg"
   ],
   "azure": "f53396f97cc2.mp3",
   "pron": [
@@ -1873,7 +2779,19 @@
    "license": "CC BY-SA 3.0",
    "score": 98
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-never.ogg": {
+    "file": "en-us-never.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "En-uk-never.ogg": {
+    "file": "En-uk-never.ogg",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "believe": {
   "ipa": "bɪˈliv",
@@ -1898,7 +2816,14 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-believe.ogg": {
+    "file": "En-us-believe.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "nervous": {
   "ipa": "ˈnɝvəs",
@@ -1925,7 +2850,14 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-nervous.ogg": {
+    "file": "en-us-nervous.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "visit": {
   "ipa": "ˈvɪzɪt",
@@ -1948,7 +2880,14 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-visit.ogg": {
+    "file": "en-us-visit.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "obvious": {
   "ipa": "ˈɑb.vi.əs",
@@ -1972,7 +2911,14 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-obvious.ogg": {
+    "file": "en-us-obvious.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "zero": {
   "ipa": "ˈzɪɹoʊ",
@@ -1999,12 +2945,21 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-zero.ogg": {
+    "file": "En-us-zero.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "easy": {
   "ipa": "ˈiːzi",
   "cands": [
-   "En-us-easy.ogg"
+   "En-us-easy.ogg",
+   "En-uk-easy.ogg",
+   "LL-Q1860 (eng)-Vealhurl-easy.wav"
   ],
   "azure": "0921536d568a.mp3",
   "pron": [
@@ -2025,12 +2980,30 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-easy.ogg": {
+    "file": "En-us-easy.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "En-uk-easy.ogg": {
+    "file": "En-uk-easy.ogg",
+    "accent": "uk",
+    "say": null
+   },
+   "LL-Q1860 (eng)-Vealhurl-easy.wav": {
+    "file": "LL-Q1860 (eng)-Vealhurl-easy.wav",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "music": {
   "ipa": "ˈmju.zɪk",
   "cands": [
-   "En-us-music.ogg"
+   "En-us-music.ogg",
+   "En-uk-music.ogg"
   ],
   "azure": "edab45554daa.mp3",
   "pron": [
@@ -2052,7 +3025,19 @@
    "license": "CC BY-SA 3.0",
    "score": 98
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-music.ogg": {
+    "file": "En-us-music.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "En-uk-music.ogg": {
+    "file": "En-uk-music.ogg",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "president": {
   "ipa": "ˈpɹɛzədənt",
@@ -2079,7 +3064,14 @@
    "license": "CC BY-SA 3.0",
    "score": 99
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-president.ogg": {
+    "file": "en-us-president.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "lose": {
   "ipa": "luz",
@@ -2106,7 +3098,14 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-lose.ogg": {
+    "file": "en-us-lose.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "loose": {
   "ipa": "lus",
@@ -2133,7 +3132,14 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-loose.ogg": {
+    "file": "en-us-loose.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "cousin": {
   "ipa": "ˈkʌzn",
@@ -2159,7 +3165,14 @@
    "license": "CC BY-SA 3.0",
    "score": 89
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-cousin.ogg": {
+    "file": "En-us-cousin.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "is": {
   "ipa": "ɪz",
@@ -2185,7 +3198,14 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-is.ogg": {
+    "file": "en-us-is.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "hold": {
   "ipa": "hoʊld",
@@ -2212,12 +3232,20 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-hold.ogg": {
+    "file": "en-us-hold.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "behind": {
   "ipa": "ˈbiˌhaɪnd",
   "cands": [
-   "en-us-behind.ogg"
+   "en-us-behind.ogg",
+   "En-uk-behind.ogg"
   ],
   "azure": "a2dae4258df5.mp3",
   "pron": [
@@ -2238,12 +3266,26 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-behind.ogg": {
+    "file": "en-us-behind.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "En-uk-behind.ogg": {
+    "file": "En-uk-behind.ogg",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "who": {
   "ipa": "hu",
   "cands": [
-   "En-us-who.ogg"
+   "En-us-who.ogg",
+   "En-uk-who.ogg",
+   "LL-Q1860 (eng)-Back ache-who.wav"
   ],
   "azure": "740f1bffa7c8.mp3",
   "pron": [
@@ -2265,7 +3307,24 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-who.ogg": {
+    "file": "En-us-who.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "En-uk-who.ogg": {
+    "file": "En-uk-who.ogg",
+    "accent": "uk",
+    "say": null
+   },
+   "LL-Q1860 (eng)-Back ache-who.wav": {
+    "file": "LL-Q1860 (eng)-Back ache-who.wav",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "whole": {
   "ipa": "hoʊl",
@@ -2291,7 +3350,14 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-whole.ogg": {
+    "file": "En-us-whole.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "hungry": {
   "ipa": "ˈhʌŋ.ɡɹi",
@@ -2317,7 +3383,14 @@
    "license": "CC BY-SA 3.0",
    "score": 99
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-hungry.ogg": {
+    "file": "en-us-hungry.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "hotel": {
   "ipa": "hoʊˈtɛl",
@@ -2344,7 +3417,14 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-hotel.ogg": {
+    "file": "en-us-hotel.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "hour": {
   "ipa": "aʊɚ",
@@ -2372,7 +3452,19 @@
    "license": "CC BY-SA 3.0",
    "score": 98
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-hour.ogg": {
+    "file": "En-us-hour.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-hour.wav": {
+    "file": "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-hour.wav",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "honest": {
   "ipa": "ˈɑ.nɪst",
@@ -2399,7 +3491,14 @@
    "license": "Public domain",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-honest.ogg": {
+    "file": "En-us-honest.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "walked": {
   "ipa": "wɔkt",
@@ -2425,12 +3524,20 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-walked.ogg": {
+    "file": "en-us-walked.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "wanted": {
   "ipa": "ˈwɑn.tɪd",
   "cands": [
-   "en-us-wanted.ogg"
+   "en-us-wanted.ogg",
+   "en-gb-wanted.ogg"
   ],
   "azure": "ed9993fe3132.mp3",
   "pron": [
@@ -2450,7 +3557,19 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-wanted.ogg": {
+    "file": "en-us-wanted.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "en-gb-wanted.ogg": {
+    "file": "en-gb-wanted.ogg",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "called": {
   "ipa": "kɔld",
@@ -2477,7 +3596,14 @@
    "license": "CC BY-SA 3.0",
    "score": 99
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-called.ogg": {
+    "file": "en-us-called.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "laughed": {
   "ipa": "læft",
@@ -2501,7 +3627,14 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-laughed.ogg": {
+    "file": "en-us-laughed.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "needed": {
   "ipa": "ˈni.dɪd",
@@ -2525,12 +3658,20 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-needed.ogg": {
+    "file": "En-us-needed.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "washed": {
   "ipa": "wɑʃt",
   "cands": [
-   "en-us-washed.ogg"
+   "en-us-washed.ogg",
+   "en-gb-washed.ogg"
   ],
   "azure": "368fd6c0f46a.mp3",
   "pron": [
@@ -2551,7 +3692,19 @@
    "license": "CC BY-SA 3.0",
    "score": 99
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-washed.ogg": {
+    "file": "en-us-washed.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "en-gb-washed.ogg": {
+    "file": "en-gb-washed.ogg",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "stopped": {
   "ipa": "stɑpt",
@@ -2578,7 +3731,14 @@
    "license": "CC BY-SA 3.0",
    "score": 99
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-stopped.ogg": {
+    "file": "en-us-stopped.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "played": {
   "ipa": "pleɪd",
@@ -2601,7 +3761,14 @@
    "license": "CC BY-SA 3.0",
    "score": 99
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-played.ogg": {
+    "file": "en-us-played.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "finished": {
   "ipa": "ˈfɪnɪʃt",
@@ -2624,7 +3791,14 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-finished.ogg": {
+    "file": "en-us-finished.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "decided": {
   "ipa": "dɪˈsaɪ̯.dɪd",
@@ -2648,7 +3822,14 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-decided.ogg": {
+    "file": "en-us-decided.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "debt": {
   "ipa": "ˈdɛt",
@@ -2671,7 +3852,14 @@
    "license": "CC BY-SA 3.0",
    "score": 98
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-debt.ogg": {
+    "file": "en-us-debt.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "doubt": {
   "ipa": "daʊt",
@@ -2697,7 +3885,19 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-doubt.ogg": {
+    "file": "En-us-doubt.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-doubt.wav": {
+    "file": "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-doubt.wav",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "salmon": {
   "ipa": "ˈsæmən",
@@ -2724,12 +3924,20 @@
    "license": "CC BY-SA 3.0",
    "score": 95
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-salmon.ogg": {
+    "file": "En-us-salmon.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "island": {
   "ipa": "ˈaɪ.lənd",
   "cands": [
-   "En-us-island.ogg"
+   "En-us-island.ogg",
+   "En-uk-island.ogg"
   ],
   "azure": "f849ce497400.mp3",
   "pron": [
@@ -2748,7 +3956,19 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-island.ogg": {
+    "file": "En-us-island.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "En-uk-island.ogg": {
+    "file": "En-uk-island.ogg",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "receipt": {
   "ipa": "ɹɪˈsit",
@@ -2776,12 +3996,25 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-receipt.ogg": {
+    "file": "en-us-receipt.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-receipt.wav": {
+    "file": "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-receipt.wav",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "knife": {
   "ipa": "ˈnaɪ̯f",
   "cands": [
-   "En-us-knife.ogg"
+   "En-us-knife.ogg",
+   "En-uk-a knife.ogg"
   ],
   "azure": "021e68524151.mp3",
   "pron": [
@@ -2803,7 +4036,19 @@
    "license": "Public domain",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-knife.ogg": {
+    "file": "En-us-knife.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "En-uk-a knife.ogg": {
+    "file": "En-uk-a knife.ogg",
+    "accent": "uk",
+    "say": "a knife"
+   }
+  }
  },
  "know": {
   "ipa": "noʊ",
@@ -2830,7 +4075,14 @@
    "license": "Public domain",
    "score": 95
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-know.ogg": {
+    "file": "en-us-know.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "listen": {
   "ipa": "ˈlɪsən",
@@ -2855,7 +4107,14 @@
    "license": "CC BY-SA 3.0",
    "score": 98
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-listen.ogg": {
+    "file": "en-us-listen.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "castle": {
   "ipa": "ˈkæsəl",
@@ -2880,12 +4139,20 @@
    "license": "CC BY-SA 3.0",
    "score": 99
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-castle.ogg": {
+    "file": "En-us-castle.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "walk": {
   "ipa": "wɔk",
   "cands": [
-   "en-us-walk.ogg"
+   "en-us-walk.ogg",
+   "en-uk-walk.ogg"
   ],
   "azure": "431212339ecf.mp3",
   "pron": [
@@ -2907,7 +4174,19 @@
    "license": "CC BY-SA 3.0",
    "score": 99
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-walk.ogg": {
+    "file": "en-us-walk.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "en-uk-walk.ogg": {
+    "file": "en-uk-walk.ogg",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "subtle": {
   "ipa": "ˈsʌtəl",
@@ -2931,12 +4210,20 @@
    "license": "Public domain",
    "score": 98
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-subtle.ogg": {
+    "file": "En-us-subtle.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "foreign": {
   "ipa": "ˈfɔɹɪn",
   "cands": [
-   "En-us-foreign.ogg"
+   "En-us-foreign.ogg",
+   "En-uk-foreign.ogg"
   ],
   "azure": "132954ce4336.mp3",
   "pron": [
@@ -2958,13 +4245,26 @@
    "license": "CC BY-SA 3.0",
    "score": 99
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-foreign.ogg": {
+    "file": "En-us-foreign.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "En-uk-foreign.ogg": {
+    "file": "En-uk-foreign.ogg",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "Wednesday": {
   "ipa": "ˈwɛnz.deɪ",
   "cands": [
    "en-us-Wednesday.ogg",
-   "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-Wednesday.wav"
+   "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-Wednesday.wav",
+   "En-uk-Wednesday.ogg"
   ],
   "azure": "4ac2a053ca27.mp3",
   "pron": [
@@ -2986,7 +4286,24 @@
    "license": "CC BY-SA 3.0",
    "score": 99
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-Wednesday.ogg": {
+    "file": "en-us-Wednesday.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-Wednesday.wav": {
+    "file": "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-Wednesday.wav",
+    "accent": "us",
+    "say": null
+   },
+   "En-uk-Wednesday.ogg": {
+    "file": "En-uk-Wednesday.ogg",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "photograph": {
   "ipa": "ˈfoʊ.təˌɡɹæf",
@@ -3010,7 +4327,14 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-photograph.ogg": {
+    "file": "en-us-photograph.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "photography": {
   "ipa": "fəˈtɑ.ɡɹə.fi",
@@ -3037,18 +4361,46 @@
    "license": "CC BY-SA 3.0",
    "score": 99
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-photography.ogg": {
+    "file": "En-us-photography.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "photographer": {
   "ipa": "fəˈtɑ.ɡɹə.fɚ",
-  "cands": [],
+  "cands": [
+   "LL-Q1860 (eng)-Vealhurl-photographer.wav"
+  ],
   "azure": "793e504cbaf3.mp3",
-  "native_done": true,
   "pron": [
    "* {{IPA|en|/fəˈtɒɡ.ɹə.fə/|a=RP}}",
    "** {{audio|en|LL-Q1860 (eng)-Vealhurl-photographer.wav|a=Southern England}}",
    "* {{IPA|en|/fəˈtɑ.ɡɹə.fɚ/|a=GA}}"
-  ]
+  ],
+  "cand_info": {
+   "LL-Q1860 (eng)-Vealhurl-photographer.wav": {
+    "file": "LL-Q1860 (eng)-Vealhurl-photographer.wav",
+    "accent": "uk",
+    "say": null
+   }
+  },
+  "tried": {
+   "LL-Q1860 (eng)-Vealhurl-photographer.wav": "ok: 98"
+  },
+  "native": {
+   "file": "native/275bf371d796.mp3",
+   "source": "LL-Q1860 (eng)-Vealhurl-photographer.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Vealhurl-photographer.wav",
+   "artist": "Speaker: Vealhurl\nRecorder: Vealhurl",
+   "license": "CC BY-SA 4.0",
+   "score": 98,
+   "accent": "uk"
+  },
+  "native_done": true
  },
  "a record": {
   "ipa": "ə ˈɹɛkɚd",
@@ -3068,7 +4420,14 @@
    "license": "Public domain",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-record-noun.ogg": {
+    "file": "en-us-record-noun.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "to record": {
   "ipa": "tə ɹɪˈkɔɹd",
@@ -3088,20 +4447,51 @@
    "license": "Public domain",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-record-verb.ogg": {
+    "file": "en-us-record-verb.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "a present": {
   "ipa": "ə ˈpɹɛzənt",
-  "cands": [],
+  "cands": [
+   "LL-Q1860 (eng)-Vealhurl-present.wav",
+   "LL-Q1860 (eng)-Vealhurl-present2.wav",
+   "LL-Q1860 (eng)-Vealhurl-present3.wav"
+  ],
   "azure": "1e13e29e7b70.mp3",
-  "native_done": true,
-  "say": "present"
+  "say": "present",
+  "cand_info": {
+   "LL-Q1860 (eng)-Vealhurl-present.wav": {
+    "file": "LL-Q1860 (eng)-Vealhurl-present.wav",
+    "accent": "uk",
+    "say": null
+   },
+   "LL-Q1860 (eng)-Vealhurl-present2.wav": {
+    "file": "LL-Q1860 (eng)-Vealhurl-present2.wav",
+    "accent": "uk",
+    "say": null
+   },
+   "LL-Q1860 (eng)-Vealhurl-present3.wav": {
+    "file": "LL-Q1860 (eng)-Vealhurl-present3.wav",
+    "accent": "uk",
+    "say": null
+   }
+  },
+  "tried": {}
  },
  "to present": {
   "ipa": "tə pɹɪˈzɛnt",
   "cands": [
    "en-us-present-verb1.ogg",
-   "en-us-present-verb2.ogg"
+   "en-us-present-verb2.ogg",
+   "LL-Q1860 (eng)-Vealhurl-present.wav",
+   "LL-Q1860 (eng)-Vealhurl-present2.wav",
+   "LL-Q1860 (eng)-Vealhurl-present3.wav"
   ],
   "azure": "bcfaf6059a57.mp3",
   "say": "present",
@@ -3116,7 +4506,34 @@
    "license": "CC BY-SA 3.0",
    "score": 98
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-present-verb1.ogg": {
+    "file": "en-us-present-verb1.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "en-us-present-verb2.ogg": {
+    "file": "en-us-present-verb2.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "LL-Q1860 (eng)-Vealhurl-present.wav": {
+    "file": "LL-Q1860 (eng)-Vealhurl-present.wav",
+    "accent": "uk",
+    "say": null
+   },
+   "LL-Q1860 (eng)-Vealhurl-present2.wav": {
+    "file": "LL-Q1860 (eng)-Vealhurl-present2.wav",
+    "accent": "uk",
+    "say": null
+   },
+   "LL-Q1860 (eng)-Vealhurl-present3.wav": {
+    "file": "LL-Q1860 (eng)-Vealhurl-present3.wav",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "economy": {
   "ipa": "iˈkɑ.nə.mi",
@@ -3143,12 +4560,20 @@
    "license": "CC BY-SA 3.0",
    "score": 97
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-economy.ogg": {
+    "file": "en-us-economy.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "economic": {
   "ipa": "ˌɛkəˈnɑmɪk",
   "cands": [
-   "En-us-economic.ogg"
+   "En-us-economic.ogg",
+   "LL-Q1860 (eng)-Vealhurl-economic.wav"
   ],
   "azure": "cf401caadcf4.mp3",
   "pron": [
@@ -3170,12 +4595,26 @@
    "license": "CC BY-SA 4.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-economic.ogg": {
+    "file": "En-us-economic.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "LL-Q1860 (eng)-Vealhurl-economic.wav": {
+    "file": "LL-Q1860 (eng)-Vealhurl-economic.wav",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "determine": {
   "ipa": "dɪˈtɝmɪn",
   "cands": [
-   "en-us-determine.ogg"
+   "en-us-determine.ogg",
+   "en-ca-determine.ogg",
+   "en-uk-determine.ogg"
   ],
   "azure": "ca13570bc38d.mp3",
   "pron": [
@@ -3197,7 +4636,24 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-determine.ogg": {
+    "file": "en-us-determine.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "en-ca-determine.ogg": {
+    "file": "en-ca-determine.ogg",
+    "accent": "ca",
+    "say": null
+   },
+   "en-uk-determine.ogg": {
+    "file": "en-uk-determine.ogg",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "analysis": {
   "ipa": "əˈnælɪsɪs",
@@ -3224,12 +4680,21 @@
    "license": "CC BY-SA 4.0",
    "score": 99
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-analysis.ogg": {
+    "file": "en-us-analysis.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "Canada": {
   "ipa": "ˈkænədə",
   "cands": [
-   "En-us-Canada.ogg"
+   "En-us-Canada.ogg",
+   "En-ca-Canada.ogg",
+   "LL-Q1860 (eng)-Soundguys-Canada.wav"
   ],
   "azure": "f242f3e7b596.mp3",
   "pron": [
@@ -3251,13 +4716,31 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-Canada.ogg": {
+    "file": "En-us-Canada.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "En-ca-Canada.ogg": {
+    "file": "En-ca-Canada.ogg",
+    "accent": "ca",
+    "say": null
+   },
+   "LL-Q1860 (eng)-Soundguys-Canada.wav": {
+    "file": "LL-Q1860 (eng)-Soundguys-Canada.wav",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "Canadian": {
   "ipa": "kəˈneɪ.di.ən",
-  "cands": [],
+  "cands": [
+   "en-ca-Canadian.oga"
+  ],
   "azure": "46ed921598d6.mp3",
-  "native_done": true,
   "pron": [
    "* {{IPA|en|/kəˈneɪ.di.ən/|[kʰəˈneɪ.ɾi.ən]|a=GA,Canada}}",
    "** {{audio|en|en-ca-Canadian.oga|a=CA}}",
@@ -3265,13 +4748,22 @@
    "* {{IPA|en|/kəˈnɛjdɪjən/|a=SSB}}",
    "* {{IPA|en|/kəˈnæɪ.di.ən/|a=AU,NZ}}",
    "* {{IPA|en|/kəˈne.de.ən/|/-dɪ-/|/-di-/|a=Scotland}}"
-  ]
+  ],
+  "cand_info": {
+   "en-ca-Canadian.oga": {
+    "file": "en-ca-Canadian.oga",
+    "accent": "ca",
+    "say": null
+   }
+  }
  },
  "water": {
   "ipa": "ˈwɔ.tɚ",
   "cands": [
    "En-us-water.ogg",
-   "LL-Q1860 (eng)-Nail123Real-water.wav"
+   "LL-Q1860 (eng)-Nail123Real-water.wav",
+   "En-uk-water.ogg",
+   "LL-Q1860 (eng)-Back ache-water.wav"
   ],
   "azure": "6a56ca95dafa.mp3",
   "pron": [
@@ -3293,7 +4785,29 @@
    "license": "CC BY-SA 3.0",
    "score": 96
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-water.ogg": {
+    "file": "En-us-water.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "LL-Q1860 (eng)-Nail123Real-water.wav": {
+    "file": "LL-Q1860 (eng)-Nail123Real-water.wav",
+    "accent": "us",
+    "say": null
+   },
+   "En-uk-water.ogg": {
+    "file": "En-uk-water.ogg",
+    "accent": "uk",
+    "say": null
+   },
+   "LL-Q1860 (eng)-Back ache-water.wav": {
+    "file": "LL-Q1860 (eng)-Back ache-water.wav",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "better": {
   "ipa": "ˈbɛɾ.ɚ",
@@ -3320,13 +4834,21 @@
    "license": "CC BY-SA 3.0",
    "score": 97
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-better.ogg": {
+    "file": "en-us-better.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "little": {
   "ipa": "ˈlɪ.tl̩",
   "cands": [
    "en-us-little.ogg",
-   "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-little.wav"
+   "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-little.wav",
+   "En-uk-little.ogg"
   ],
   "azure": "dd03c04352bd.mp3",
   "pron": [
@@ -3348,12 +4870,30 @@
    "license": "CC BY-SA 3.0",
    "score": 95
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-little.ogg": {
+    "file": "en-us-little.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-little.wav": {
+    "file": "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-little.wav",
+    "accent": "us",
+    "say": null
+   },
+   "En-uk-little.ogg": {
+    "file": "En-uk-little.ogg",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "city": {
   "ipa": "ˈsɪt.i/ [ˈsɪɾ.i",
   "cands": [
-   "en-us-city.ogg"
+   "en-us-city.ogg",
+   "En-uk-city.ogg"
   ],
   "azure": "6880ea3c2454.mp3",
   "pron": [
@@ -3375,12 +4915,25 @@
    "license": "Public domain",
    "score": 93
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-city.ogg": {
+    "file": "en-us-city.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "En-uk-city.ogg": {
+    "file": "En-uk-city.ogg",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "party": {
   "ipa": "ˈpɑɹti",
   "cands": [
-   "en-us-party.ogg"
+   "en-us-party.ogg",
+   "en-ca-party.ogg"
   ],
   "azure": "b88d5661cac5.mp3",
   "pron": [
@@ -3402,7 +4955,19 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-party.ogg": {
+    "file": "en-us-party.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "en-ca-party.ogg": {
+    "file": "en-ca-party.ogg",
+    "accent": "ca",
+    "say": null
+   }
+  }
  },
  "button": {
   "ipa": "ˈbʌt.ən",
@@ -3429,12 +4994,20 @@
    "license": "CC BY-SA 3.0",
    "score": 98
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-button.ogg": {
+    "file": "En-us-button.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "red": {
   "ipa": "ɹɛd",
   "cands": [
-   "en-us-red.ogg"
+   "en-us-red.ogg",
+   "En-uk-red.ogg"
   ],
   "azure": "e1bf261e3516.mp3",
   "pron": [
@@ -3455,12 +5028,25 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-red.ogg": {
+    "file": "en-us-red.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "En-uk-red.ogg": {
+    "file": "En-uk-red.ogg",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "girl": {
   "ipa": "ˈɡɜɹl",
   "cands": [
-   "en-us-girl.ogg"
+   "en-us-girl.ogg",
+   "LL-Q1860 (eng)-Vealhurl-girl.wav"
   ],
   "azure": "a0c41db29c9f.mp3",
   "pron": [
@@ -3482,12 +5068,25 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-girl.ogg": {
+    "file": "en-us-girl.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "LL-Q1860 (eng)-Vealhurl-girl.wav": {
+    "file": "LL-Q1860 (eng)-Vealhurl-girl.wav",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "mirror": {
   "ipa": "ˈmiɹɚ",
   "cands": [
-   "En-us-mirror.ogg"
+   "En-us-mirror.ogg",
+   "En-uk-mirror.ogg"
   ],
   "azure": "2af32abb7394.mp3",
   "pron": [
@@ -3509,13 +5108,26 @@
    "license": "CC BY-SA 3.0",
    "score": 99
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-mirror.ogg": {
+    "file": "En-us-mirror.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "En-uk-mirror.ogg": {
+    "file": "En-uk-mirror.ogg",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "rural": {
   "ipa": "ˈɹʊɹəl",
-  "cands": [],
+  "cands": [
+   "LL-Q1860 (eng)-Back ache-Rural.wav"
+  ],
   "azure": "8b4fa26973a3.mp3",
-  "native_done": true,
   "pron": [
    "* {{IPA|en|/ˈɹʊəɹəl/|/ˈɹɔːɹəl/|a=RP}}",
    "* {{IPA|en|/ˈɹɵːɹəl/|/ˈɹoːɹəl/|a=SSB}}",
@@ -3523,13 +5135,22 @@
    "* {{IPA|en|/ˈɹʊɹəl/|/ˈɹɝəl/|a=GA}}",
    "* {{IPA|en|/ˈɾʉɾəl/|[ˈɾʉːɾəl]|a=Scotland}}",
    "* {{IPA|en|/ˈɹuːɹəl/|a=Ireland}}"
-  ]
+  ],
+  "cand_info": {
+   "LL-Q1860 (eng)-Back ache-Rural.wav": {
+    "file": "LL-Q1860 (eng)-Back ache-Rural.wav",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "squirrel": {
   "ipa": "ˈskwɝl",
-  "cands": [],
+  "cands": [
+   "En-ca-squirrel.ogg",
+   "LL-Q1860 (eng)-Pvanp7-squirrel.wav"
+  ],
   "azure": "b397ebcd7185.mp3",
-  "native_done": true,
   "pron": [
    "** {{IPA|en|/ˈskwɪ.ɹ(ə)l/|a=RP,Aus}}",
    "*** {{audio|en|LL-Q1860 (eng)-Pvanp7-squirrel.wav|a=UK}}",
@@ -3537,7 +5158,19 @@
    "** {{IPA|en|/ˈskwɪ.ɹəl/|a=New England,very dated}}",
    "** {{IPA|en|/ˈskwɪrᵻl/|a=Indic}}",
    "** {{IPA|en|/ˈskwɝ(ə)l/|a=Canada,US}}"
-  ]
+  ],
+  "cand_info": {
+   "En-ca-squirrel.ogg": {
+    "file": "En-ca-squirrel.ogg",
+    "accent": "ca",
+    "say": null
+   },
+   "LL-Q1860 (eng)-Pvanp7-squirrel.wav": {
+    "file": "LL-Q1860 (eng)-Pvanp7-squirrel.wav",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "colonel": {
   "ipa": "ˈkɝnəl",
@@ -3565,7 +5198,19 @@
    "license": "CC BY-SA 3.0",
    "score": 94
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-colonel.ogg": {
+    "file": "en-us-colonel.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-colonel.wav": {
+    "file": "LL-Q1860 (eng)-Naomi Persephone Amethyst (NaomiAmethyst)-colonel.wav",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "specifically": {
   "ipa": "spɪˈsɪf.ɪ.kli",
@@ -3589,7 +5234,14 @@
    "license": "CC0",
    "score": 98
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-specifically.ogg": {
+    "file": "en-us-specifically.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "particularly": {
   "ipa": "pɚˈtɪkjəlɚli",
@@ -3616,7 +5268,14 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-particularly.ogg": {
+    "file": "en-us-particularly.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "entrepreneur": {
   "ipa": "ˌɑn.tɹə.pɹəˈnɝ",
@@ -3642,7 +5301,14 @@
    "license": "Public domain",
    "score": 99
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-entrepreneur.ogg": {
+    "file": "en-us-entrepreneur.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "thoroughly": {
   "ipa": "ˈθʌɹ.ə.li",
@@ -3666,7 +5332,14 @@
    "license": "CC BY-SA 3.0",
    "score": 99
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-thoroughly.ogg": {
+    "file": "en-us-thoroughly.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "anonymous": {
   "ipa": "əˈnɑ.nə.məs",
@@ -3691,13 +5364,22 @@
    "license": "CC BY-SA 4.0",
    "score": 99
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-anonymous.ogg": {
+    "file": "en-us-anonymous.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "phenomenon": {
   "ipa": "fəˈnɑ.məˌnɑn",
-  "cands": [],
+  "cands": [
+   "en-uk-phenomenon.ogg",
+   "LL-Q1860_(eng)-Back_ache-Phenomenon.wav"
+  ],
   "azure": "93ef828ff2f2.mp3",
-  "native_done": true,
   "pron": [
    "* {{IPA|en|/fɪˈnɒm.ɪ.nən/|a=RP}}",
    "* {{IPA|en|/fəˈnɒm.ɪ.nən/|/fɪ-/|a=SSB}}",
@@ -3705,7 +5387,19 @@
    "** {{audio|en|LL-Q1860_(eng)-Back_ache-Phenomenon.wav|a=London}}",
    "* {{IPA|en|/fəˈnɑ.məˌnɑn/|/-nən/|a=GA,Atlantic Canada}}",
    "* {{IPA|en|/fəˈnɒm.ə.nən/|a=CA,Boston,Maine}}"
-  ]
+  ],
+  "cand_info": {
+   "en-uk-phenomenon.ogg": {
+    "file": "en-uk-phenomenon.ogg",
+    "accent": "uk",
+    "say": null
+   },
+   "LL-Q1860_(eng)-Back_ache-Phenomenon.wav": {
+    "file": "LL-Q1860_(eng)-Back_ache-Phenomenon.wav",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "hierarchy": {
   "ipa": "ˈhaɪ.ə.ɹɑː.ki",
@@ -3728,7 +5422,14 @@
    "license": "Public domain",
    "score": 99
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-hierarchy.ogg": {
+    "file": "en-us-hierarchy.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "recipe": {
   "ipa": "ˈɹɛs.ɪ.pi",
@@ -3755,12 +5456,21 @@
    "license": "CC BY-SA 3.0",
    "score": 99
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-recipe.ogg": {
+    "file": "En-us-recipe.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "February": {
   "ipa": "ˈfɛb.ɹuˌɛɹi",
   "cands": [
-   "en-us-February.ogg"
+   "en-us-February.ogg",
+   "LL-Q1860_(eng)-Commonsense1776-February.wav",
+   "en-uk-february.ogg"
   ],
   "azure": "b86a09443876.mp3",
   "pron": [
@@ -3782,7 +5492,24 @@
    "license": "CC BY-SA 3.0",
    "score": 100
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-February.ogg": {
+    "file": "en-us-February.ogg",
+    "accent": "us",
+    "say": null
+   },
+   "LL-Q1860_(eng)-Commonsense1776-February.wav": {
+    "file": "LL-Q1860_(eng)-Commonsense1776-February.wav",
+    "accent": "us",
+    "say": null
+   },
+   "en-uk-february.ogg": {
+    "file": "en-uk-february.ogg",
+    "accent": "uk",
+    "say": null
+   }
+  }
  },
  "pronunciation": {
   "ipa": "pɹəˌnʌn.siˈeɪ.ʃən",
@@ -3807,7 +5534,14 @@
    "license": "CC BY-SA 3.0",
    "score": 98
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-pronunciation.ogg": {
+    "file": "En-us-pronunciation.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "queue": {
   "ipa": "kju",
@@ -3834,7 +5568,14 @@
    "license": "CC BY-SA 3.0",
    "score": 98
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "en-us-queue.ogg": {
+    "file": "en-us-queue.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  },
  "jewelry": {
   "ipa": "ˈd͡ʒuːlɹi",
@@ -3843,7 +5584,8 @@
   "native_done": true,
   "pron": [
    "* {{IPA|en|/ˈd͡ʒuː(ə)lɹi/|a=GA,CA}}"
-  ]
+  ],
+  "cand_info": {}
  },
  "epitome": {
   "ipa": "ɪˈpɪt.ə.mi",
@@ -3870,6 +5612,13 @@
    "license": "CC BY-SA 3.0",
    "score": 95
   },
-  "native_done": true
+  "native_done": true,
+  "cand_info": {
+   "En-us-epitome.ogg": {
+    "file": "En-us-epitome.ogg",
+    "accent": "us",
+    "say": null
+   }
+  }
  }
 }

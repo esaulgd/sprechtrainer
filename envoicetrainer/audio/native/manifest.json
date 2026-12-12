@@ -1,5 +1,5 @@
 {
- "source": "Wiktionary / Wikimedia Commons, US recordings",
+ "source": "Wiktionary / Wikimedia Commons: US recordings, else Canadian, else British",
  "cards": {
   "ship": {
    "word": "ship",
@@ -120,6 +120,18 @@
     "artist": "Dvortygirl",
     "license": "CC BY-SA 3.0",
     "score": 100
+   }
+  },
+  "women": {
+   "word": "women",
+   "ca": {
+    "file": "native/4a789260cd0c.mp3",
+    "source": "en-ca-women.opus",
+    "page": "https://commons.wikimedia.org/wiki/File:En-ca-women.opus",
+    "artist": "Justinrleung",
+    "license": "CC BY-SA 3.0",
+    "score": 98,
+    "accent": "ca"
    }
   },
   "cat": {
@@ -243,6 +255,18 @@
     "score": 100
    }
   },
+  "fool": {
+   "word": "fool",
+   "uk": {
+    "file": "native/6d794296adc2.mp3",
+    "source": "LL-Q1860 (eng)-Vealhurl-fool.wav",
+    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Vealhurl-fool.wav",
+    "artist": "Speaker: Vealhurl\nRecorder: Vealhurl",
+    "license": "CC BY-SA 4.0",
+    "score": 94,
+    "accent": "uk"
+   }
+  },
   "pull": {
    "word": "pull",
    "us": {
@@ -254,6 +278,18 @@
     "score": 100
    }
   },
+  "pool": {
+   "word": "pool",
+   "uk": {
+    "file": "native/17bf28b7db45.mp3",
+    "source": "LL-Q1860 (eng)-Vealhurl-pool.wav",
+    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Vealhurl-pool.wav",
+    "artist": "Speaker: Vealhurl\nRecorder: Vealhurl",
+    "license": "CC BY-SA 4.0",
+    "score": 92,
+    "accent": "uk"
+   }
+  },
   "good": {
    "word": "good",
    "us": {
@@ -263,6 +299,18 @@
     "artist": "unknown",
     "license": "Public domain",
     "score": 100
+   }
+  },
+  "food": {
+   "word": "food",
+   "uk": {
+    "file": "native/ecc5c43869a9.mp3",
+    "source": "En-uk-food.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-uk-food.ogg",
+    "artist": "Association Shtooka, Judith Franck",
+    "license": "CC BY 3.0 us",
+    "score": 100,
+    "accent": "uk"
    }
   },
   "could": {
@@ -373,6 +421,19 @@
     "artist": "Dvortygirl",
     "license": "CC BY-SA 3.0",
     "score": 98
+   }
+  },
+  "restaurant": {
+   "word": "a restaurant",
+   "uk": {
+    "file": "native/4bde86fb7c5f.mp3",
+    "source": "En-uk-a restaurant.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:En-uk-a_restaurant.ogg",
+    "artist": "Association Shtooka, Judith Franck",
+    "license": "CC BY 3.0 us",
+    "score": 98,
+    "accent": "uk",
+    "say": "a restaurant"
    }
   },
   "business": {
@@ -505,6 +566,18 @@
     "artist": "Dvortygirl",
     "license": "CC BY-SA 3.0",
     "score": 100
+   }
+  },
+  "strategy": {
+   "word": "strategy",
+   "uk": {
+    "file": "native/acfe09a53775.mp3",
+    "source": "LL-Q1860 (eng)-Vealhurl-strategy.wav",
+    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Vealhurl-strategy.wav",
+    "artist": "Speaker: Vealhurl\nRecorder: Vealhurl",
+    "license": "CC BY-SA 4.0",
+    "score": 99,
+    "accent": "uk"
    }
   },
   "months": {
@@ -1253,6 +1326,18 @@
     "artist": "Dvortygirl",
     "license": "CC BY-SA 3.0",
     "score": 99
+   }
+  },
+  "photographer": {
+   "word": "photographer",
+   "uk": {
+    "file": "native/275bf371d796.mp3",
+    "source": "LL-Q1860 (eng)-Vealhurl-photographer.wav",
+    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Vealhurl-photographer.wav",
+    "artist": "Speaker: Vealhurl\nRecorder: Vealhurl",
+    "license": "CC BY-SA 4.0",
+    "score": 98,
+    "accent": "uk"
    }
   },
   "a record": {
